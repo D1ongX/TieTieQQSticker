@@ -1,0 +1,12 @@
+chromium 161.0.8219.4
+322 436 grid 316 samples 4
+Settings PASS: persisted pack and sticker order, cover, labels, 0/2/4 modes, scroll, path, single tap send.
+ARM64 replay: decoded 4 bundled and 5 imported pictures, covers, UTF-8, 3-part PNG and hold preview.
+Faults: E01-E09, timeout, per-item retry repaired tile and cover, no sends, stale callback rejected on refresh.
+Large pack: 2400 indexed, 30 initial requests, at most 2 in flight, 64 cached after scrolling.
+GIF preview: multiple distinct rendered frames.
+410 516 grid 396 samples 4
+Settings PASS: persisted pack and sticker order, cover, labels, 0/2/4 modes, scroll, path, single tap send.
+296 268 grid 148 samples 4
+246 191 grid 93 samples 4
+PASS: tap/hold/cancel/pan, four actions, callback outcomes, stale IDs, 40 recents, pack tabs, 3-8 columns, search, UTF-8, imports, empty state, overflow. No external requests.

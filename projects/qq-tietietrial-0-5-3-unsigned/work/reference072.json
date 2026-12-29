@@ -1,0 +1,103 @@
+{
+  "scope": "Static inspection of the user-provided IPA. No iOS device attached.",
+  "originalIPA": {
+    "name": "QQ_9.1.25_图层1.1.2.ipa",
+    "sha256": "cbd4de8e4529c577a0842715231d3fc8577688cee8e5a470b447fd647fab22da"
+  },
+  "mainExecutableSHA256": "4cc123b64c5fff3b84bb947689c33f4f9234c26ccc60b0e2f14d4e5ef3b7c4b9",
+  "originalHook": {
+    "name": "QQHookByX.dylib",
+    "size": 2528944,
+    "sha256": "04a5eea3333aa62ad43cf263d8f313d569fd4d57f039e180f3488d8b351b877e"
+  },
+  "observations": [
+    {
+      "subject": "userInterfaceIdiom hook registration",
+      "selectorReference": "0x1fe4d8",
+      "instructions": [
+        {
+          "address": "0xa4bc",
+          "instruction": "adrp",
+          "operands": "x8, #0x1fe000"
+        },
+        {
+          "address": "0xa4c0",
+          "instruction": "ldr",
+          "operands": "x1, [x8, #0x4d8]"
+        },
+        {
+          "address": "0xa4c4",
+          "instruction": "adrp",
+          "operands": "x2, #0x2a000"
+        },
+        {
+          "address": "0xa4c8",
+          "instruction": "add",
+          "operands": "x2, x2, #0xb44"
+        },
+        {
+          "address": "0xa4cc",
+          "instruction": "adrp",
+          "operands": "x3, #0x259000"
+        },
+        {
+          "address": "0xa4d0",
+          "instruction": "add",
+          "operands": "x3, x3, #0xbe0"
+        },
+        {
+          "address": "0xa4d4",
+          "instruction": "bl",
+          "operands": "#0x195a14"
+        }
+      ],
+      "replacementImplementation": "0x2ab44",
+      "originalImplementationStorage": "0x259be0",
+      "registrationStub": [
+        {
+          "address": "0x195a14",
+          "instruction": "adrp",
+          "operands": "x16, #0x1fc000"
+        },
+        {
+          "address": "0x195a18",
+          "instruction": "ldr",
+          "operands": "x16, [x16, #0x170]"
+        },
+        {
+          "address": "0x195a1c",
+          "instruction": "br",
+          "operands": "x16"
+        }
+      ],
+      "registrationImport": "_MSHookMessageEx",
+      "importSlot": "0x1fc170",
+      "limitation": "The target class string was not decoded. This proves a replacement is registered for this selector. It does not establish its value on the user device or the sole cause of the missing entry."
+    },
+    {
+      "subject": "Visible window APIs in the original hook",
+      "references": [
+        {
+          "selector": "windows",
+          "load": "0x586b0"
+        },
+        {
+          "selector": "keyWindow",
+          "load": "0x59290"
+        },
+        {
+          "selector": "setWindowLevel:",
+          "load": "0x57ae8"
+        }
+      ],
+      "limitation": "References establish API usage, without proving a particular device runtime window hierarchy."
+    }
+  ],
+  "changesIn072": [
+    "Use iPad model and window traits alongside device idiom.",
+    "Search existing foreground QQ content windows without requiring a unique key window.",
+    "Show a fallback library entry when a toolbar or chat owner is unavailable.",
+    "Write local structural diagnostics and expose them from the entry."
+  ],
+  "validationBoundary": "Compiled ARM64 checks use simulated UIKit and QQ objects. Device installation, layout and message delivery remain unverified."
+}

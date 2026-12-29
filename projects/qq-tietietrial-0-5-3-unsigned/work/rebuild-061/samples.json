@@ -1,0 +1,282 @@
+[
+ {
+  "pack": "00 传图测试",
+  "name": "01 蓝色静图.png",
+  "id": "p1_0",
+  "frames": 1,
+  "sha256": "efb6cf5543648c501f536a9fa1d3616aeda79b0f321994718d4ea5c1643f35bf"
+ },
+ {
+  "pack": "00 传图测试",
+  "name": "02 跳跳动图.gif",
+  "id": "p1_1",
+  "frames": 16,
+  "sha256": "2291dc2cd5b5021c18a001f744aef5de19c98d1202570a819a83ec587818bad6"
+ },
+ {
+  "pack": "00 传图测试",
+  "name": "03 粉色静图.jpg",
+  "id": "p1_2",
+  "frames": 1,
+  "sha256": "136090ffa8c284efd6bd29a7b20dbb24a87365cf0bfd9a4ee237532872860232"
+ },
+ {
+  "pack": "00 传图测试",
+  "name": "04 绿色静图.webp",
+  "id": "p1_3",
+  "frames": 1,
+  "sha256": "4c0fa08d3c834f02eb533b11ccbb4c21d48e91aa5adf4e505c41494cdc1972a7"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "01 好耶.png",
+  "id": "p1_4",
+  "frames": 1,
+  "sha256": "80cddde7cde8e9c687cf481b74a9ee85c12519bdc7ddb816505575fbade28bcf"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "02 哈哈哈.png",
+  "id": "p1_5",
+  "frames": 1,
+  "sha256": "6dd5f883079e62f24492ae3722fffa9bcea2c61b90ee68bde957ba9b0d3d970f"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "03 啊？.png",
+  "id": "p1_6",
+  "frames": 1,
+  "sha256": "66498c148440ad803263777b8a04a132a7cf1335a92cabffa42a2a8fe84563b8"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "04 无语.png",
+  "id": "p1_7",
+  "frames": 1,
+  "sha256": "c31e412923f89a08955519e989b2e29db0ec35b829e6027ff6ee10843a95cf29"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "05 哼.png",
+  "id": "p1_8",
+  "frames": 1,
+  "sha256": "488d273e0764e180e7d3d4df213543423e6e953f310a57173018e2ab02b46344"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "06 困了.png",
+  "id": "p1_9",
+  "frames": 1,
+  "sha256": "7640f76c89095215ddb030c156faea6c0f1cff9f0f190a204e5368085b95b16b"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "07 爱你.png",
+  "id": "p1_10",
+  "frames": 1,
+  "sha256": "c31319ba0307fc52fff5dadbbf9d64b026deac6d01cf9c21568f15af2aa1455c"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "08 冲鸭.png",
+  "id": "p1_11",
+  "frames": 1,
+  "sha256": "e697a6f01bc87641ce4b08b5c3bda77548a1f8ddd95bf02e40afdd1de2038172"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "09 震惊.png",
+  "id": "p1_12",
+  "frames": 1,
+  "sha256": "b4b10679cdd7e8d2c3d8fbca4808967728526389c6f1dfed75b1672488be48da"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "10 救命.png",
+  "id": "p1_13",
+  "frames": 1,
+  "sha256": "3cbf6e04aabcbbc6cd298f2e2e01703bcf338c63eabdc405f511f5bf1359c3a1"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "11 生气.png",
+  "id": "p1_14",
+  "frames": 1,
+  "sha256": "d6aa85f9c4a642ea45681697add91bd4d3cdf27edcd8b22848ce6e0795f860bd"
+ },
+ {
+  "pack": "01 橘猫",
+  "name": "12 晚安.png",
+  "id": "p1_15",
+  "frames": 1,
+  "sha256": "87cc5668430e3d28bb16c005d0d1d42e4e46453ad6a8c7a49fdf9ce7477e2e91"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "01 收到.png",
+  "id": "p1_16",
+  "frames": 1,
+  "sha256": "44473b9aa925a933ce1ae4f1dcb2a4bc04083bb7da63745be013471a136bc752"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "02 笑死.png",
+  "id": "p1_17",
+  "frames": 1,
+  "sha256": "8faaaa8e9271e88d0b105ce619f10147d1b4d7e6a334620ca1228bb3e6536c86"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "03 真的嘛.png",
+  "id": "p1_18",
+  "frames": 1,
+  "sha256": "6a2ac9c2ddfbeb9f1fe4d0b2700c6b184bd0eedf6b64156500225717b99c907c"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "04 摸鱼.png",
+  "id": "p1_19",
+  "frames": 1,
+  "sha256": "f7c7e2cf4b06017781ec00ca247f3fc55db0d1bd91e149314881ae6b00a45d31"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "05 不行.png",
+  "id": "p1_20",
+  "frames": 1,
+  "sha256": "2d0e7f91c373e16d6efd53cff766ef06a83eaf74f64c2c0ba3d6ebaf3b60db95"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "06 休息.png",
+  "id": "p1_21",
+  "frames": 1,
+  "sha256": "0d38d546af0a0d63f5abebc5824abf2a55a6dc9a4e61b6fbe801f304ce82d674"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "07 抱抱.png",
+  "id": "p1_22",
+  "frames": 1,
+  "sha256": "3eaf7a0e34039681f40d6a9dc20d84cf0dfff1ecb6f54afafdef5999141038c3"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "08 好呀.png",
+  "id": "p1_23",
+  "frames": 1,
+  "sha256": "be7685fc1dc28f71ac5651f397be14d5a5af5d65454563f15f4d9c58bcd881d8"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "09 啥.png",
+  "id": "p1_24",
+  "frames": 1,
+  "sha256": "4aab5e09c897f70aa3471c9cc7a7abb31ee720507842d6b849b9230800343d47"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "10 累了.png",
+  "id": "p1_25",
+  "frames": 1,
+  "sha256": "fa23f7c7e4a57765aa6c64b53d7f59a827888dd31ac37ab277fa00e39ad37076"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "11 凶你.png",
+  "id": "p1_26",
+  "frames": 1,
+  "sha256": "e2825d93b19fc9123e95ff03b8fc47e742c8e310cdb063fcfe3be15d63f291da"
+ },
+ {
+  "pack": "02 小兔",
+  "name": "12 安心.png",
+  "id": "p1_27",
+  "frames": 1,
+  "sha256": "c83f9066a0718836e14c2d074a57869c7dd436b5b1329d5cbbb800113b04346d"
+ },
+ {
+  "pack": "03 团子",
+  "name": "01 开心.png",
+  "id": "p1_28",
+  "frames": 1,
+  "sha256": "8e6c0880bbc1e66e47082570c05fc5925b0e4470f2226806c1a149e8d66cd075"
+ },
+ {
+  "pack": "03 团子",
+  "name": "02 芜湖.png",
+  "id": "p1_29",
+  "frames": 1,
+  "sha256": "e40fbc453c8b66dc8dddc753f0b3cd473d104bebf682724be376f47616487cbf"
+ },
+ {
+  "pack": "03 团子",
+  "name": "03 咦？.png",
+  "id": "p1_30",
+  "frames": 1,
+  "sha256": "291298a502a5295aa761a09b6612b9a3787880d9cd723279aea478b04f606cc0"
+ },
+ {
+  "pack": "03 团子",
+  "name": "04 汗颜.png",
+  "id": "p1_31",
+  "frames": 1,
+  "sha256": "1ad82437ad962ad533519c12bdd92f93f43cbf4ebea5758f636ded31459fdd3b"
+ },
+ {
+  "pack": "03 团子",
+  "name": "05 不服.png",
+  "id": "p1_32",
+  "frames": 1,
+  "sha256": "b178dd256b4927cc2fcde78c019908daceea1c67378d588cfa1e3efbbaaa1779"
+ },
+ {
+  "pack": "03 团子",
+  "name": "06 躺平.png",
+  "id": "p1_33",
+  "frames": 1,
+  "sha256": "ccb0d2ea4e889b15c4911d838bf6fd5d914a3a522f73296b9abce54c9eb037f7"
+ },
+ {
+  "pack": "03 团子",
+  "name": "07 好哒.png",
+  "id": "p1_34",
+  "frames": 1,
+  "sha256": "a9af58f897043998f224f56f6eaf63513899914fd4fcf463f2f7e0ebe7c8522a"
+ },
+ {
+  "pack": "03 团子",
+  "name": "08 出发.png",
+  "id": "p1_35",
+  "frames": 1,
+  "sha256": "b143344b8bce9351059a5188391dcf0379aaa123d5bef21abb0f1bd90b3727fc"
+ },
+ {
+  "pack": "03 团子",
+  "name": "09 吃瓜.png",
+  "id": "p1_36",
+  "frames": 1,
+  "sha256": "475b35c67469bfff8fe4b4b1a68357c09526e00790ce6597d253a9912e3c749e"
+ },
+ {
+  "pack": "03 团子",
+  "name": "10 难绷.png",
+  "id": "p1_37",
+  "frames": 1,
+  "sha256": "c0333a20dff8d902612435c0d2380e083bd3a773378e02f4ad380f8e6ffaab32"
+ },
+ {
+  "pack": "03 团子",
+  "name": "11 抗议.png",
+  "id": "p1_38",
+  "frames": 1,
+  "sha256": "c5f0dbb72ddb2894315f494046f3d824d568bd7f6c57d47967ce816f5d0aa0c2"
+ },
+ {
+  "pack": "03 团子",
+  "name": "12 睡啦.png",
+  "id": "p1_39",
+  "frames": 1,
+  "sha256": "27ac5a98098d0401c8f921e0c66d8806775ebc6e30eacc492900ff6682c2fc99"
+ }
+]

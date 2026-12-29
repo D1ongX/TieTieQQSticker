@@ -1,0 +1,13 @@
+# 构建与复现
+
+仓库保留多个历史工程。先选 snapshots 中相应版本并阅读原 README；projects 另有工作副本、研究脚本和历史检查结果。
+
+0.7.1 原说明记录的 Windows 环境为 Python 3.10、Pillow 11.3.0、ziglang 0.13.0、macholib 1.16.4、LLD 19.1.7；可选验证使用 lief 0.17.6、unicorn 2.1.4、Node.js、Playwright 1.66.1 及对应 Chromium/WebKit。以上为原项目记录，本次未重新安装验证。
+
+TIETIE_TOOLS 指向 ziglang 与 macholib 的共同上级目录，LLD 指向支持 Darwin 的 rust-lld.exe，TRIAL_IPA 指向 build-inputs/TieTieTrial-0.5.3-unsigned.ipa。进入所选版本目录执行 python build.py；测试命令以对应 README 为准。Swift 工程见 TieTieKit 快照。
+
+assets.py 会校验试用 IPA 的完整哈希，并提取图片及旧样例指纹，因此保留自有独立测试应用作为构建输入。已核对包标识为 local.tietie.transfertrial、版本 0.5.3，SHA-256 为 0d507a99b55fdaa45ba7757959129ccdebdaf25b4afbed5053fcc087ccf4a5c3。生成的 Assets.inc 和 fixtures 也随工作源码保留。
+
+原始 QQ IPA、QQ 主程序、其他插件原始动态库与预装编译工具没有纳入仓库。分析脚本需要自行提供有权访问的本地样本，并核对研究笔记的样本哈希。
+
+归档副本中的本地绝对用户目录匿名化为 ARCHIVE_USER，原文件未修改；provenance 同时记录原始和归档哈希。部分历史脚本仍含工作目录或样本地址范围假设，换环境和样本前需调整。已有模拟结果不能代替设备安装、加载、布局和消息送达验证。

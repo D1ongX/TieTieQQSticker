@@ -1,0 +1,3078 @@
+{
+  "plugin": "0.7.3",
+  "referenceQQBuild": "9.1.25.607",
+  "loaded": 1,
+  "status": "toolbar-entry",
+  "lastExceptionClass": "none",
+  "bundle": "com.tencent.mqq",
+  "qqVersion": "9.1.25",
+  "qqBuild": "9.1.25.608",
+  "executable": "QQ",
+  "system": "16.1.1",
+  "model": "iPad",
+  "hardware": "unknown",
+  "deviceIdiom": 1,
+  "hooks": [
+    {
+      "class": "QQAuxiliaryFeatureSettingsProcessor",
+      "method": "setUpFeatureSettingsSectionData",
+      "installed": 1,
+      "currentImplementationMatches": 1,
+      "calls": 2
+    },
+    {
+      "class": "NTQQGeneralSettingsAuxiliaryFunctionProcessor",
+      "method": "setupAuxiliaryFunctionSectionModel",
+      "installed": 1,
+      "currentImplementationMatches": 1,
+      "calls": 2
+    },
+    {
+      "class": "QQSettingsViewProvider",
+      "method": "setupDataSource",
+      "installed": 1,
+      "currentImplementationMatches": 1,
+      "calls": 2
+    },
+    {
+      "class": "QQSplitViewController",
+      "method": "showViewController:forDisplayMode:animated:",
+      "installed": 1,
+      "currentImplementationMatches": 1,
+      "calls": 1
+    },
+    {
+      "class": "AIOLib.AIOBaseChatViewController",
+      "method": "viewDidAppear:",
+      "installed": 1,
+      "currentImplementationMatches": 1,
+      "calls": 0
+    },
+    {
+      "class": "QQBaseChatViewController",
+      "method": "viewDidAppear:",
+      "installed": 1,
+      "currentImplementationMatches": 1,
+      "calls": 0
+    },
+    {
+      "class": "QQSplitViewController",
+      "method": "viewDidAppear:",
+      "installed": 1,
+      "currentImplementationMatches": 1,
+      "calls": 0
+    }
+  ],
+  "settingsRowsCreated": 3,
+  "selectedController": "none",
+  "events": [
+    {
+      "milliseconds": 50000,
+      "event": "recording-started",
+      "details": {}
+    },
+    {
+      "milliseconds": 50000,
+      "event": "entry-state",
+      "details": {
+        "status": "waiting-for-chat-selection",
+        "tablet": 1,
+        "window": "none",
+        "bar": "none",
+        "owner": "none",
+        "selected": "none",
+        "attached": 0,
+        "button": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "milliseconds": 50000,
+      "event": "split-request",
+      "details": {
+        "mode": 2,
+        "animated": 1,
+        "controller": "QQNavigationController"
+      }
+    },
+    {
+      "milliseconds": 50000,
+      "event": "split-selected",
+      "details": {
+        "controller": "QQNavigationController",
+        "window": "none"
+      }
+    },
+    {
+      "milliseconds": 50000,
+      "event": "entry-state",
+      "details": {
+        "status": "waiting-for-selected-chat",
+        "tablet": 1,
+        "window": "none",
+        "bar": "none",
+        "owner": "none",
+        "selected": "QQNavigationController",
+        "attached": 0,
+        "button": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "milliseconds": 50000,
+      "event": "entry-state",
+      "details": {
+        "status": "toolbar-entry",
+        "tablet": 1,
+        "window": "UIWindow",
+        "bar": "NTAIOChat.NTAIOShortcutBarBaseView",
+        "owner": "GroupAIOChat.GroupAIOChatViewController",
+        "selected": "QQNavigationController",
+        "attached": 1,
+        "button": [
+          1054,
+          780,
+          36,
+          34
+        ]
+      }
+    },
+    {
+      "milliseconds": 50000,
+      "event": "entry-state",
+      "details": {
+        "status": "toolbar-entry",
+        "tablet": 1,
+        "window": "UIWindow",
+        "bar": "NTAIOChat.NTAIOShortcutBarBaseView",
+        "owner": "GroupAIOChat.GroupAIOChatViewController",
+        "selected": "QQNavigationController",
+        "attached": 1,
+        "button": [
+          717,
+          1140,
+          36,
+          34
+        ]
+      }
+    },
+    {
+      "milliseconds": 50000,
+      "event": "restored-split",
+      "details": {
+        "controller": "none",
+        "window": "none"
+      }
+    },
+    {
+      "milliseconds": 50000,
+      "event": "entry-state",
+      "details": {
+        "status": "toolbar-entry",
+        "tablet": 1,
+        "window": "UIWindow",
+        "bar": "NTAIOChat.NTAIOShortcutBarBaseView",
+        "owner": "GroupAIOChat.GroupAIOChatViewController",
+        "selected": "none",
+        "attached": 1,
+        "button": [
+          717,
+          1140,
+          36,
+          34
+        ]
+      }
+    },
+    {
+      "milliseconds": 50000,
+      "event": "diagnostics-opened",
+      "details": {
+        "presenter": "QQSplitViewController"
+      }
+    }
+  ],
+  "snapshots": [
+    {
+      "milliseconds": 50000,
+      "status": "waiting-for-chat-selection",
+      "windows": [
+        {
+          "class": "UIWindow",
+          "root": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            1194,
+            834
+          ],
+          "key": 1,
+          "level": 0,
+          "selected": 0,
+          "sceneState": 0,
+          "traitIdiom": 1,
+          "controllers": [
+            {
+              "class": "QQSplitViewController",
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "TTQQDiagnostics",
+              "frame": [
+                0,
+                0,
+                640,
+                700
+              ],
+              "depth": 1,
+              "ordinary": 0,
+              "legacy": 0
+            }
+          ],
+          "views": [
+            {
+              "class": "UIWindow",
+              "superclasses": [
+                "UIWindow",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "none",
+              "depth": 0,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                640,
+                700
+              ],
+              "responder": "TTQQDiagnostics",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITextView",
+              "superclasses": [
+                "UITextView",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                228,
+                616,
+                464
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                220,
+                176,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                176,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                428,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                220,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITextView",
+              "superclasses": [
+                "UITextView",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                8,
+                616,
+                112
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "QQSplitViewController",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "QUIListSingleLineCell",
+              "superclasses": [
+                "QUIListSingleLineCell",
+                "UIView"
+              ],
+              "frame": [
+                390,
+                80,
+                650,
+                44
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITableView",
+              "superclasses": [
+                "UITableView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                375,
+                834
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            }
+          ],
+          "controllerBudgetRemaining": 178,
+          "viewBudgetRemaining": 2588
+        }
+      ]
+    },
+    {
+      "milliseconds": 50000,
+      "status": "waiting-for-chat-selection",
+      "windows": [
+        {
+          "class": "UIWindow",
+          "root": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            1194,
+            834
+          ],
+          "key": 1,
+          "level": 0,
+          "selected": 0,
+          "sceneState": 0,
+          "traitIdiom": 1,
+          "controllers": [
+            {
+              "class": "QQSplitViewController",
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "TTQQDiagnostics",
+              "frame": [
+                0,
+                0,
+                640,
+                700
+              ],
+              "depth": 1,
+              "ordinary": 0,
+              "legacy": 0
+            }
+          ],
+          "views": [
+            {
+              "class": "UIWindow",
+              "superclasses": [
+                "UIWindow",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "none",
+              "depth": 0,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                640,
+                700
+              ],
+              "responder": "TTQQDiagnostics",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITextView",
+              "superclasses": [
+                "UITextView",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                228,
+                616,
+                464
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                220,
+                176,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                176,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                428,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                220,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITextView",
+              "superclasses": [
+                "UITextView",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                8,
+                616,
+                112
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "QQSplitViewController",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "QUIListSingleLineCell",
+              "superclasses": [
+                "QUIListSingleLineCell",
+                "UIView"
+              ],
+              "frame": [
+                390,
+                80,
+                650,
+                44
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITableView",
+              "superclasses": [
+                "UITableView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                375,
+                834
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            }
+          ],
+          "controllerBudgetRemaining": 178,
+          "viewBudgetRemaining": 2588
+        }
+      ]
+    },
+    {
+      "milliseconds": 50000,
+      "status": "waiting-for-chat-selection",
+      "windows": [
+        {
+          "class": "UIWindow",
+          "root": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            1194,
+            834
+          ],
+          "key": 1,
+          "level": 0,
+          "selected": 0,
+          "sceneState": 0,
+          "traitIdiom": 1,
+          "controllers": [
+            {
+              "class": "QQSplitViewController",
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "TTQQDiagnostics",
+              "frame": [
+                0,
+                0,
+                640,
+                700
+              ],
+              "depth": 1,
+              "ordinary": 0,
+              "legacy": 0
+            }
+          ],
+          "views": [
+            {
+              "class": "UIWindow",
+              "superclasses": [
+                "UIWindow",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "none",
+              "depth": 0,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                640,
+                700
+              ],
+              "responder": "TTQQDiagnostics",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITextView",
+              "superclasses": [
+                "UITextView",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                228,
+                616,
+                464
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                220,
+                176,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                176,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                428,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                220,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITextView",
+              "superclasses": [
+                "UITextView",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                8,
+                616,
+                112
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "QQSplitViewController",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "QUIListSingleLineCell",
+              "superclasses": [
+                "QUIListSingleLineCell",
+                "UIView"
+              ],
+              "frame": [
+                390,
+                80,
+                650,
+                44
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITableView",
+              "superclasses": [
+                "UITableView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                375,
+                834
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            }
+          ],
+          "controllerBudgetRemaining": 178,
+          "viewBudgetRemaining": 2588
+        }
+      ]
+    },
+    {
+      "milliseconds": 50000,
+      "status": "waiting-for-selected-chat",
+      "windows": [
+        {
+          "class": "UIWindow",
+          "root": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            1194,
+            834
+          ],
+          "key": 1,
+          "level": 0,
+          "selected": 0,
+          "sceneState": 0,
+          "traitIdiom": 1,
+          "controllers": [
+            {
+              "class": "QQSplitViewController",
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            }
+          ],
+          "views": [
+            {
+              "class": "UIWindow",
+              "superclasses": [
+                "UIWindow",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "none",
+              "depth": 0,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "QQSplitViewController",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "QUIListSingleLineCell",
+              "superclasses": [
+                "QUIListSingleLineCell",
+                "UIView"
+              ],
+              "frame": [
+                390,
+                80,
+                650,
+                44
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITableView",
+              "superclasses": [
+                "UITableView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                375,
+                834
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            }
+          ],
+          "controllerBudgetRemaining": 179,
+          "viewBudgetRemaining": 2596
+        }
+      ]
+    },
+    {
+      "milliseconds": 50000,
+      "status": "waiting-for-selected-chat",
+      "windows": [
+        {
+          "class": "UIWindow",
+          "root": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            1194,
+            834
+          ],
+          "key": 1,
+          "level": 0,
+          "selected": 0,
+          "sceneState": 0,
+          "traitIdiom": 1,
+          "controllers": [
+            {
+              "class": "QQSplitViewController",
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            }
+          ],
+          "views": [
+            {
+              "class": "UIWindow",
+              "superclasses": [
+                "UIWindow",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "none",
+              "depth": 0,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "QQSplitViewController",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "QUIListSingleLineCell",
+              "superclasses": [
+                "QUIListSingleLineCell",
+                "UIView"
+              ],
+              "frame": [
+                390,
+                80,
+                650,
+                44
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITableView",
+              "superclasses": [
+                "UITableView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                375,
+                834
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            }
+          ],
+          "controllerBudgetRemaining": 179,
+          "viewBudgetRemaining": 2596
+        }
+      ]
+    },
+    {
+      "milliseconds": 50000,
+      "status": "toolbar-entry",
+      "windows": [
+        {
+          "class": "UIWindow",
+          "root": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            1194,
+            834
+          ],
+          "key": 1,
+          "level": 0,
+          "selected": 1,
+          "sceneState": 0,
+          "traitIdiom": 1,
+          "controllers": [
+            {
+              "class": "QQSplitViewController",
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "QQNavigationController",
+              "frame": [
+                375,
+                24,
+                819,
+                810
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "GroupAIOChat.GroupAIOChatViewController",
+              "frame": [
+                375,
+                24,
+                819,
+                810
+              ],
+              "depth": 1,
+              "ordinary": 1,
+              "legacy": 0
+            },
+            {
+              "class": "NTAIOChat.NTAIOShortcutBarFlowLayoutViewController",
+              "frame": [
+                375,
+                742,
+                819,
+                72
+              ],
+              "depth": 2,
+              "ordinary": 0,
+              "legacy": 0
+            }
+          ],
+          "views": [
+            {
+              "class": "UIWindow",
+              "superclasses": [
+                "UIWindow",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "none",
+              "depth": 0,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                1054,
+                780,
+                36,
+                34
+              ],
+              "responder": "UIWindow",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                1194,
+                834
+              ],
+              "responder": "QQSplitViewController",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                375,
+                24,
+                819,
+                810
+              ],
+              "responder": "QQNavigationController",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                375,
+                24,
+                819,
+                810
+              ],
+              "responder": "GroupAIOChat.GroupAIOChatViewController",
+              "depth": 3,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UICollectionView",
+              "superclasses": [
+                "UICollectionView",
+                "UIView"
+              ],
+              "frame": [
+                375,
+                24,
+                819,
+                810
+              ],
+              "responder": "UIView",
+              "depth": 4,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "QUIListSingleLineCell",
+              "superclasses": [
+                "QUIListSingleLineCell",
+                "UIView"
+              ],
+              "frame": [
+                390,
+                80,
+                650,
+                44
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITableView",
+              "superclasses": [
+                "UITableView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                375,
+                834
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            }
+          ],
+          "controllerBudgetRemaining": 176,
+          "viewBudgetRemaining": 2592
+        }
+      ]
+    },
+    {
+      "milliseconds": 50000,
+      "status": "toolbar-entry",
+      "windows": [
+        {
+          "class": "UIWindow",
+          "root": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            834,
+            1194
+          ],
+          "key": 1,
+          "level": 0,
+          "selected": 1,
+          "sceneState": 0,
+          "traitIdiom": 1,
+          "controllers": [
+            {
+              "class": "QQSplitViewController",
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "QQNavigationController",
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "GroupAIOChat.GroupAIOChatViewController",
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "depth": 1,
+              "ordinary": 1,
+              "legacy": 0
+            },
+            {
+              "class": "NTAIOChat.NTAIOShortcutBarFlowLayoutViewController",
+              "frame": [
+                0,
+                1102,
+                834,
+                72
+              ],
+              "depth": 2,
+              "ordinary": 0,
+              "legacy": 0
+            }
+          ],
+          "views": [
+            {
+              "class": "UIWindow",
+              "superclasses": [
+                "UIWindow",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "responder": "none",
+              "depth": 0,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                717,
+                1140,
+                36,
+                34
+              ],
+              "responder": "UIWindow",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "responder": "QQSplitViewController",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "QQNavigationController",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "GroupAIOChat.GroupAIOChatViewController",
+              "depth": 3,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UICollectionView",
+              "superclasses": [
+                "UICollectionView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "UIView",
+              "depth": 4,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "QUIListSingleLineCell",
+              "superclasses": [
+                "QUIListSingleLineCell",
+                "UIView"
+              ],
+              "frame": [
+                390,
+                80,
+                444,
+                44
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITableView",
+              "superclasses": [
+                "UITableView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                375,
+                834
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            }
+          ],
+          "controllerBudgetRemaining": 176,
+          "viewBudgetRemaining": 2592
+        }
+      ]
+    },
+    {
+      "milliseconds": 50000,
+      "status": "toolbar-entry",
+      "windows": [
+        {
+          "class": "UIWindow",
+          "root": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            834,
+            1194
+          ],
+          "key": 1,
+          "level": 0,
+          "selected": 1,
+          "sceneState": 0,
+          "traitIdiom": 1,
+          "controllers": [
+            {
+              "class": "QQSplitViewController",
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "QQNavigationController",
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "depth": 1,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "GroupAIOChat.GroupAIOChatViewController",
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "depth": 2,
+              "ordinary": 1,
+              "legacy": 0
+            },
+            {
+              "class": "NTAIOChat.NTAIOShortcutBarFlowLayoutViewController",
+              "frame": [
+                0,
+                1102,
+                834,
+                72
+              ],
+              "depth": 3,
+              "ordinary": 0,
+              "legacy": 0
+            }
+          ],
+          "views": [
+            {
+              "class": "UIWindow",
+              "superclasses": [
+                "UIWindow",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "responder": "none",
+              "depth": 0,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                717,
+                1140,
+                36,
+                34
+              ],
+              "responder": "UIWindow",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "responder": "QQSplitViewController",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "QQNavigationController",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "GroupAIOChat.GroupAIOChatViewController",
+              "depth": 3,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UICollectionView",
+              "superclasses": [
+                "UICollectionView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "UIView",
+              "depth": 4,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "QUIListSingleLineCell",
+              "superclasses": [
+                "QUIListSingleLineCell",
+                "UIView"
+              ],
+              "frame": [
+                390,
+                80,
+                444,
+                44
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITableView",
+              "superclasses": [
+                "UITableView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                375,
+                834
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            }
+          ],
+          "controllerBudgetRemaining": 176,
+          "viewBudgetRemaining": 2592
+        }
+      ]
+    },
+    {
+      "milliseconds": 50000,
+      "status": "toolbar-entry",
+      "windows": [
+        {
+          "class": "UIWindow",
+          "root": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            834,
+            1194
+          ],
+          "key": 1,
+          "level": 0,
+          "selected": 1,
+          "sceneState": 0,
+          "traitIdiom": 1,
+          "controllers": [
+            {
+              "class": "QQSplitViewController",
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "QQNavigationController",
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "depth": 1,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "GroupAIOChat.GroupAIOChatViewController",
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "depth": 2,
+              "ordinary": 1,
+              "legacy": 0
+            },
+            {
+              "class": "NTAIOChat.NTAIOShortcutBarFlowLayoutViewController",
+              "frame": [
+                0,
+                1102,
+                834,
+                72
+              ],
+              "depth": 3,
+              "ordinary": 0,
+              "legacy": 0
+            }
+          ],
+          "views": [
+            {
+              "class": "UIWindow",
+              "superclasses": [
+                "UIWindow",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "responder": "none",
+              "depth": 0,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                717,
+                1140,
+                36,
+                34
+              ],
+              "responder": "UIWindow",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "responder": "QQSplitViewController",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "QQNavigationController",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "GroupAIOChat.GroupAIOChatViewController",
+              "depth": 3,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UICollectionView",
+              "superclasses": [
+                "UICollectionView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "UIView",
+              "depth": 4,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "QUIListSingleLineCell",
+              "superclasses": [
+                "QUIListSingleLineCell",
+                "UIView"
+              ],
+              "frame": [
+                390,
+                80,
+                444,
+                44
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITableView",
+              "superclasses": [
+                "UITableView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                375,
+                834
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            }
+          ],
+          "controllerBudgetRemaining": 176,
+          "viewBudgetRemaining": 2592
+        }
+      ]
+    },
+    {
+      "milliseconds": 50000,
+      "status": "toolbar-entry",
+      "windows": [
+        {
+          "class": "UIWindow",
+          "root": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            834,
+            1194
+          ],
+          "key": 1,
+          "level": 0,
+          "selected": 1,
+          "sceneState": 0,
+          "traitIdiom": 1,
+          "controllers": [
+            {
+              "class": "QQSplitViewController",
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "QQNavigationController",
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "depth": 1,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "GroupAIOChat.GroupAIOChatViewController",
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "depth": 2,
+              "ordinary": 1,
+              "legacy": 0
+            },
+            {
+              "class": "NTAIOChat.NTAIOShortcutBarFlowLayoutViewController",
+              "frame": [
+                0,
+                1102,
+                834,
+                72
+              ],
+              "depth": 3,
+              "ordinary": 0,
+              "legacy": 0
+            }
+          ],
+          "views": [
+            {
+              "class": "UIWindow",
+              "superclasses": [
+                "UIWindow",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "responder": "none",
+              "depth": 0,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                717,
+                1140,
+                36,
+                34
+              ],
+              "responder": "UIWindow",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "responder": "QQSplitViewController",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "QQNavigationController",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "GroupAIOChat.GroupAIOChatViewController",
+              "depth": 3,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UICollectionView",
+              "superclasses": [
+                "UICollectionView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "UIView",
+              "depth": 4,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "QUIListSingleLineCell",
+              "superclasses": [
+                "QUIListSingleLineCell",
+                "UIView"
+              ],
+              "frame": [
+                390,
+                80,
+                444,
+                44
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITableView",
+              "superclasses": [
+                "UITableView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                375,
+                834
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            }
+          ],
+          "controllerBudgetRemaining": 176,
+          "viewBudgetRemaining": 2592
+        }
+      ]
+    },
+    {
+      "milliseconds": 50000,
+      "status": "toolbar-entry",
+      "windows": [
+        {
+          "class": "UIWindow",
+          "root": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            834,
+            1194
+          ],
+          "key": 1,
+          "level": 0,
+          "selected": 1,
+          "sceneState": 0,
+          "traitIdiom": 1,
+          "controllers": [
+            {
+              "class": "QQSplitViewController",
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "depth": 0,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "QQNavigationController",
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "depth": 1,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "GroupAIOChat.GroupAIOChatViewController",
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "depth": 2,
+              "ordinary": 1,
+              "legacy": 0
+            },
+            {
+              "class": "NTAIOChat.NTAIOShortcutBarFlowLayoutViewController",
+              "frame": [
+                0,
+                1102,
+                834,
+                72
+              ],
+              "depth": 3,
+              "ordinary": 0,
+              "legacy": 0
+            },
+            {
+              "class": "TTQQDiagnostics",
+              "frame": [
+                0,
+                0,
+                640,
+                700
+              ],
+              "depth": 1,
+              "ordinary": 0,
+              "legacy": 0
+            }
+          ],
+          "views": [
+            {
+              "class": "UIWindow",
+              "superclasses": [
+                "UIWindow",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "responder": "none",
+              "depth": 0,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                640,
+                700
+              ],
+              "responder": "TTQQDiagnostics",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITextView",
+              "superclasses": [
+                "UITextView",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                228,
+                616,
+                464
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                220,
+                176,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                176,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                428,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                220,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                128,
+                200,
+                42
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITextView",
+              "superclasses": [
+                "UITextView",
+                "UIView"
+              ],
+              "frame": [
+                12,
+                8,
+                616,
+                112
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIButton",
+              "superclasses": [
+                "UIButton",
+                "UIControl",
+                "UIView"
+              ],
+              "frame": [
+                717,
+                1140,
+                36,
+                34
+              ],
+              "responder": "UIWindow",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                834,
+                1194
+              ],
+              "responder": "QQSplitViewController",
+              "depth": 1,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "QQNavigationController",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UIView",
+              "superclasses": [
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "GroupAIOChat.GroupAIOChatViewController",
+              "depth": 3,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UICollectionView",
+              "superclasses": [
+                "UICollectionView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                24,
+                834,
+                1170
+              ],
+              "responder": "UIView",
+              "depth": 4,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "QUIListSingleLineCell",
+              "superclasses": [
+                "QUIListSingleLineCell",
+                "UIView"
+              ],
+              "frame": [
+                390,
+                80,
+                444,
+                44
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            },
+            {
+              "class": "UITableView",
+              "superclasses": [
+                "UITableView",
+                "UIView"
+              ],
+              "frame": [
+                0,
+                0,
+                375,
+                834
+              ],
+              "responder": "UIView",
+              "depth": 2,
+              "hidden": 0,
+              "interactive": 1
+            }
+          ],
+          "controllerBudgetRemaining": 175,
+          "viewBudgetRemaining": 2584
+        }
+      ]
+    }
+  ],
+  "usingPad": 1,
+  "supportedQQVersion": 1,
+  "verifiedContext": 0,
+  "uptimeSeconds": 50,
+  "applicationState": 0,
+  "observedWindows": [
+    {
+      "class": "UIWindow",
+      "root": "QQSplitViewController",
+      "frame": [
+        0,
+        0,
+        834,
+        1194
+      ],
+      "hidden": 0,
+      "key": 1,
+      "level": 0,
+      "eligible": 1,
+      "sceneState": 0
+    },
+    {
+      "class": "UIWindow",
+      "root": "QQSplitViewController",
+      "frame": [
+        0,
+        0,
+        834,
+        1194
+      ],
+      "hidden": 0,
+      "key": 1,
+      "level": 0,
+      "eligible": 1,
+      "sceneState": 0
+    },
+    {
+      "class": "UIWindow",
+      "root": "QQSplitViewController",
+      "frame": [
+        0,
+        0,
+        834,
+        1194
+      ],
+      "hidden": 0,
+      "key": 1,
+      "level": 0,
+      "eligible": 1,
+      "sceneState": 0
+    }
+  ],
+  "bar": "NTAIOChat.NTAIOShortcutBarBaseView",
+  "owner": "GroupAIOChat.GroupAIOChatViewController",
+  "barAncestors": [
+    {
+      "class": "NTAIOChat.NTAIOShortcutBarBaseView",
+      "frame": [
+        0,
+        1102,
+        834,
+        72
+      ],
+      "responder": "NTAIOChat.NTAIOShortcutBarFlowLayoutViewController"
+    },
+    {
+      "class": "UICollectionView",
+      "frame": [
+        0,
+        24,
+        834,
+        1170
+      ],
+      "responder": "UIView"
+    },
+    {
+      "class": "UIView",
+      "frame": [
+        0,
+        24,
+        834,
+        1170
+      ],
+      "responder": "GroupAIOChat.GroupAIOChatViewController"
+    },
+    {
+      "class": "UIView",
+      "frame": [
+        0,
+        24,
+        834,
+        1170
+      ],
+      "responder": "QQNavigationController"
+    },
+    {
+      "class": "UIView",
+      "frame": [
+        0,
+        0,
+        834,
+        1194
+      ],
+      "responder": "QQSplitViewController"
+    },
+    {
+      "class": "UIWindow",
+      "frame": [
+        0,
+        0,
+        834,
+        1194
+      ],
+      "responder": "none"
+    }
+  ],
+  "buttonAttached": 1,
+  "buttonHidden": 0,
+  "buttonFrame": [
+    717,
+    1140,
+    36,
+    34
+  ],
+  "windows": [
+    {
+      "class": "UIWindow",
+      "root": "QQSplitViewController",
+      "frame": [
+        0,
+        0,
+        834,
+        1194
+      ],
+      "key": 1,
+      "level": 0,
+      "selected": 1,
+      "sceneState": 0,
+      "traitIdiom": 1,
+      "controllers": [
+        {
+          "class": "QQSplitViewController",
+          "frame": [
+            0,
+            0,
+            834,
+            1194
+          ],
+          "depth": 0,
+          "ordinary": 0,
+          "legacy": 0
+        },
+        {
+          "class": "QQNavigationController",
+          "frame": [
+            0,
+            24,
+            834,
+            1170
+          ],
+          "depth": 1,
+          "ordinary": 0,
+          "legacy": 0
+        },
+        {
+          "class": "GroupAIOChat.GroupAIOChatViewController",
+          "frame": [
+            0,
+            24,
+            834,
+            1170
+          ],
+          "depth": 2,
+          "ordinary": 1,
+          "legacy": 0
+        },
+        {
+          "class": "NTAIOChat.NTAIOShortcutBarFlowLayoutViewController",
+          "frame": [
+            0,
+            1102,
+            834,
+            72
+          ],
+          "depth": 3,
+          "ordinary": 0,
+          "legacy": 0
+        },
+        {
+          "class": "TTQQDiagnostics",
+          "frame": [
+            0,
+            0,
+            640,
+            700
+          ],
+          "depth": 1,
+          "ordinary": 0,
+          "legacy": 0
+        }
+      ],
+      "views": [
+        {
+          "class": "UIWindow",
+          "superclasses": [
+            "UIWindow",
+            "UIView"
+          ],
+          "frame": [
+            0,
+            0,
+            834,
+            1194
+          ],
+          "responder": "none",
+          "depth": 0,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UIView",
+          "superclasses": [
+            "UIView"
+          ],
+          "frame": [
+            0,
+            0,
+            640,
+            700
+          ],
+          "responder": "TTQQDiagnostics",
+          "depth": 1,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UITextView",
+          "superclasses": [
+            "UITextView",
+            "UIView"
+          ],
+          "frame": [
+            12,
+            228,
+            616,
+            464
+          ],
+          "responder": "UIView",
+          "depth": 2,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UIButton",
+          "superclasses": [
+            "UIButton",
+            "UIControl",
+            "UIView"
+          ],
+          "frame": [
+            220,
+            176,
+            200,
+            42
+          ],
+          "responder": "UIView",
+          "depth": 2,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UIButton",
+          "superclasses": [
+            "UIButton",
+            "UIControl",
+            "UIView"
+          ],
+          "frame": [
+            12,
+            176,
+            200,
+            42
+          ],
+          "responder": "UIView",
+          "depth": 2,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UIButton",
+          "superclasses": [
+            "UIButton",
+            "UIControl",
+            "UIView"
+          ],
+          "frame": [
+            428,
+            128,
+            200,
+            42
+          ],
+          "responder": "UIView",
+          "depth": 2,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UIButton",
+          "superclasses": [
+            "UIButton",
+            "UIControl",
+            "UIView"
+          ],
+          "frame": [
+            220,
+            128,
+            200,
+            42
+          ],
+          "responder": "UIView",
+          "depth": 2,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UIButton",
+          "superclasses": [
+            "UIButton",
+            "UIControl",
+            "UIView"
+          ],
+          "frame": [
+            12,
+            128,
+            200,
+            42
+          ],
+          "responder": "UIView",
+          "depth": 2,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UITextView",
+          "superclasses": [
+            "UITextView",
+            "UIView"
+          ],
+          "frame": [
+            12,
+            8,
+            616,
+            112
+          ],
+          "responder": "UIView",
+          "depth": 2,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UIButton",
+          "superclasses": [
+            "UIButton",
+            "UIControl",
+            "UIView"
+          ],
+          "frame": [
+            717,
+            1140,
+            36,
+            34
+          ],
+          "responder": "UIWindow",
+          "depth": 1,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UIView",
+          "superclasses": [
+            "UIView"
+          ],
+          "frame": [
+            0,
+            0,
+            834,
+            1194
+          ],
+          "responder": "QQSplitViewController",
+          "depth": 1,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UIView",
+          "superclasses": [
+            "UIView"
+          ],
+          "frame": [
+            0,
+            24,
+            834,
+            1170
+          ],
+          "responder": "QQNavigationController",
+          "depth": 2,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UIView",
+          "superclasses": [
+            "UIView"
+          ],
+          "frame": [
+            0,
+            24,
+            834,
+            1170
+          ],
+          "responder": "GroupAIOChat.GroupAIOChatViewController",
+          "depth": 3,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UICollectionView",
+          "superclasses": [
+            "UICollectionView",
+            "UIView"
+          ],
+          "frame": [
+            0,
+            24,
+            834,
+            1170
+          ],
+          "responder": "UIView",
+          "depth": 4,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "QUIListSingleLineCell",
+          "superclasses": [
+            "QUIListSingleLineCell",
+            "UIView"
+          ],
+          "frame": [
+            390,
+            80,
+            444,
+            44
+          ],
+          "responder": "UIView",
+          "depth": 2,
+          "hidden": 0,
+          "interactive": 1
+        },
+        {
+          "class": "UITableView",
+          "superclasses": [
+            "UITableView",
+            "UIView"
+          ],
+          "frame": [
+            0,
+            0,
+            375,
+            834
+          ],
+          "responder": "UIView",
+          "depth": 2,
+          "hidden": 0,
+          "interactive": 1
+        }
+      ],
+      "controllerBudgetRemaining": 175,
+      "viewBudgetRemaining": 2584
+    }
+  ],
+  "privacy": "Local only. Contains class names, geometry and version information. No chat text, contacts, account identifiers, filenames or images."
+}

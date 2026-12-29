@@ -1,0 +1,933 @@
+C2CAIOChat C2CAIOChatViewController 0x10fb71e20 metadata 0x1043ed5b0 extends [NTAIOChatViewController] flags 0xe2010050
+C2CAIOChat NTC2CAIOChatShortcutBarItemViewModel 0x10fb71f34 metadata 0x1043ee260 extends [NTAIOChatShortcutBarItemViewModel] flags 0x62010050
+RobotAIOChat RobotAIOChatViewController 0x10fb74748 metadata 0x104448084 extends [NTAIOChatViewController] flags 0xe2010050
+  dismissCustomView So6UIViewCSg
+RobotAIOChat NTRobotAIOChatShortcutBarItemProvider 0x10fb75080 metadata 0x1044516d4 extends [NTAIOChatShortcutBarItemProvider] flags 0x62010050
+RobotAIOChat NTRobotAIOChatShortcutBarItemViewModel 0x10fb750dc metadata 0x104451b60 extends [NTAIOChatShortcutBarItemViewModel] flags 0xe2010050
+IBootAIOChat NTIBootAIOShortcutBarFlowLayoutViewController 0x10fb76008 metadata 0x104461b38 extends [NTAIOShortcutBarFlowLayoutViewController] flags 0x62010050
+IBootAIOChat NTIBootAIOShortcutBarItemInputBarViewController 0x10fb76058 metadata 0x10446323c extends [NTAIOShortcutBarItemInputBarViewController] flags 0xe2010050
+  $__lazy_storage_$_voiceInputEffectView So18UIVisualEffectViewCSg
+IBootAIOChat NTIBootAIOShortcutBarItemTextView 0x10fb760e0 metadata 0x104462a3c extends [NTAIOShortcutBarItemTextView] flags 0x62010050
+IBootAIOChat NTIBootAIOShortcutBarItemViewModelProvider 0x10fb7618c metadata 0x104463bb0 extends - flags 0x80000050
+  chatShortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+DiscussGroupAIOChat DiscussGroupAIOChatViewController 0x10fb7f33c metadata 0x104563248 extends [NTAIOChatViewController] flags 0x62010050
+ShareSelectAIO NTAIOShareSelectChatViewController 0x10fb7f664 metadata 0x10456d97c extends [NTAIOChatViewController] flags 0xe2010050
+  selectResultBlcok ySaySo11OCMsgRecordCG_Sbtc
+  selectToHereView [NTAIOShareSelectToHereView]
+  selectBottomView [NTAIOShareSelectBottomView]
+  topNavigationView So6UIViewC
+  backButton So8UIButtonC
+GroupTempAIO GroupTempAIOChatViewController 0x10fb7fc64 metadata 0x104573730 extends [BaseTempAIOChatViewController] flags 0xe2010050
+  tmpInfo So14OCTempChatInfoCSg
+GroupTempAIO GroupTempAIOShortcutBarItemViewModel 0x10fb7fd50 metadata 0x1045742cc extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0x62010050
+QiDianTempAIO QiDianTempAIOChatViewController 0x10fb80004 metadata 0x1045771c4 extends [BaseTempAIOChatViewController] flags 0xe2010050
+  tmpInfo So14OCTempChatInfoCSg
+QiDianTempAIO QiDianTempAIOShortcutBarFlowLayoutViewController 0x10fb800d8 metadata 0x1045778d0 extends [NTAIOShortcutBarFlowLayoutViewController] flags 0x62010050
+QiDianTempAIO QiDianTempAIOShortcutBarItemViewModel 0x10fb80128 metadata 0x1045781a8 extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0x62010050
+QiDianTempAIO QiDianTempAIOShortcutBarItemViewModelProvider 0x10fb8019c metadata 0x104578a74 extends - flags 0x80000050
+  chatShortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+QiDianPersonalTempAIO QiDianPersonalTempAIOChatViewController 0x10fb8020c metadata 0x104578d20 extends [BaseTempAIOChatViewController] flags 0xe2010050
+  kConsultTempChatSwitch SS
+QiDianPersonalTempAIO QiDianPersonalTempAIOShortcutBarItemViewModel 0x10fb802a8 metadata 0x10457a624 extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0x62010050
+MContactTempAIO MContactTempAIOChatViewController 0x10fb8043c metadata 0x10457a710 extends [BaseTempAIOChatViewController] flags 0xe2010050
+MContactTempAIO MContactTempAIOShortcutBarItemViewModel 0x10fb804f8 metadata 0x10457c06c extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0x62010050
+PublicAccountTempAIO PublicAccountGameMallTempAIOChatViewController 0x10fb80578 metadata 0x10457cc98 extends [PublicAccountTempAIOChatViewController] flags 0xe2010050
+  gameMallAIOPlugin 24INTPublicAccountProtocol0ab17GameMallAIOPluginC0_pSg
+  gameMallMenuContentView So6UIViewCSg
+  gameMallBarContentView So6UIViewCSg
+PublicAccountTempAIO PublicAccountMobileGameTempAIOChatViewController 0x10fb806a8 metadata 0x10457dbec extends [PublicAccountTempAIOChatViewController] flags 0x62010050
+PublicAccountTempAIO PublicAccountServiceAssistantAIOChatViewController 0x10fb80894 metadata 0x10457de30 extends [PublicAccountTempAIOChatViewController] flags 0xe2010050
+  shouldProcessArkClickNoti Sb
+PublicAccountTempAIO PublicAccountTempAIOChatViewController 0x10fb80ba8 metadata 0x104581c28 extends [BaseTempAIOChatViewController] flags 0xe2010050
+  menuView So6UIViewCSg
+  viewAppearTime Sd
+  shouldShowShortcutBarMenuItem Sb
+PublicAccountTempAIO PublicAccountTempAIOShortcutBarItemViewModel 0x10fb80ce8 metadata 0x104582860 extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0xe2010050
+PublicAccountTempAIO PublicAccountShoppingAIOChatViewController 0x10fb80e38 metadata 0x1045839c8 extends [PublicAccountTempAIOChatViewController] flags 0xe2010050
+  isFirstViewDidAppear Sb
+  hasScrolledByUser Sb
+  isMsgTabPageType Sb
+PublicAccountTempAIO PublicAccountWalletAIOChatViewController 0x10fb8170c metadata 0x10458bc50 extends [PublicAccountTempAIOChatViewController] flags 0xe2010050
+  tabContainerView 24INTPublicAccountProtocol021INTWalletTabContainerC0_So6UIViewCXcSg
+NearbyTempAIO NearbyTempAIOChatViewController 0x10fb81940 metadata 0x10458ccc4 extends [BaseTempAIOChatViewController] flags 0xe2010050
+  nearbyConfig 24INTNearbyTempAIOProtocol32INTQQNearbyChatViewConfiguration_pSg
+  bannerModel [NTAIOTinyBannerViewModel]Sg
+  $__lazy_storage_$_nearbyViewModel 24INTNearbyTempAIOProtocol0A21ChatViewModelProtocol_pSgSg
+ServiceAssistantTempAIO NTServiceAssistantFolderChatViewController 0x10fb81e18 metadata 0x10459058c extends [BaseTempAIOChatViewController] flags 0xe2010050
+GameTempAIO GameTempAIOChatViewController 0x10fb820f8 metadata 0x104594750 extends [BaseTempAIOChatViewController] flags 0xe2010050
+  gameTempAIOPlugin 22INTGameTempAIOProtocol0aB17AIOPluginProtocol_pSg
+GameTempAIO GameTempAIOShortcutBarItemViewModel 0x10fb822b0 metadata 0x1045975a4 extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0x62010050
+GameTempAIO GameTempAIOShortcutBarItemViewModelProvider 0x10fb82324 metadata 0x1045979a0 extends [NTTempAIOShortcutBarItemViewModelProvider] flags 0x62010050
+GameTempAIO NTAIOShortcutBarItemTeamUpParamInfo 0x10fb824ec metadata 0x10459876c extends [NTAIOShortcutBarItemBaseParamInfo] flags 0xe2010050
+  teamUpContentSize [-]
+  teamUpIconSize [-]
+  teamUpTopEdgeInsets [-]
+GameTempAIO NTAIOShortcutBarItemTeamUpViewController 0x10fb825c8 metadata 0x104598a34 extends [NTAIOShortBarItemBaseViewController] flags 0xe2010050
+CircleTempAIO CircleAIOShortcutBarItemCameraViewController 0x10fb8263c metadata 0x104599208 extends [NTAIOShortcutBarItemCameraViewController] flags 0xa2010050
+CircleTempAIO CircleAIOShortcutBarItemAlbumViewController 0x10fb8268c metadata 0x104599560 extends [NTAIOShortcutBarItemHalfPhotoViewController] flags 0xa2010050
+CircleTempAIO CircleAIOShortcutBarItemInputBarViewController 0x10fb826dc metadata 0x104599968 extends [NTAIOShortcutBarItemInputBarViewController] flags 0xe2010050
+  shouldBlockFaceRecommendation Sb
+CircleTempAIO CircleTempAIOChatViewController 0x10fb82854 metadata 0x104599e10 extends [BaseTempAIOChatViewController] flags 0xe2010050
+  isFollowed Si
+  blackState Si
+  hasFetchGrayTips Sb
+  tmpInfo So14OCTempChatInfoCSg
+  topPannel [CircleTempAIOTopPannel]Sg
+  hasPopout Sb
+CircleTempAIO CircleTempAIOShortcutBarFlowLayoutViewController 0x10fb829d4 metadata 0x10459db24 extends [NTAIOShortcutBarFlowLayoutViewController] flags 0x62010050
+CircleTempAIO CircleTempAIOShortcutBarItemViewModel 0x10fb82a24 metadata 0x10459e818 extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0x62010050
+CircleTempAIO CircleTempAIOShortcutBarItemViewModelProvider 0x10fb82b08 metadata 0x10459ef8c extends - flags 0x80000050
+  chatShortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+VerifyTempAIO VerifyTempAIOChatViewController 0x10fb82dcc metadata 0x1045a0848 extends [BaseTempAIOChatViewController] flags 0xe2010050
+VerifyTempAIO VerifyTempAIOShortcutBarItemViewModel 0x10fb82e5c metadata 0x1045a1808 extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0x62010050
+SquareTempAIO SquareTempAIOChatViewController 0x10fb82edc metadata 0x1045a1b7c extends [BaseTempAIOChatViewController] flags 0xe2010050
+SquareTempAIO SquareTempAIOShortcutBarItemViewModel 0x10fb82f8c metadata 0x1045a3670 extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0x62010050
+SquareTempAIO SquareTempAIOShortcutBarItemViewModelProvider 0x10fb83000 metadata 0x1045a3a60 extends - flags 0x80000050
+  chatShortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+NearbyProTempAIO NearbyProTempAIOChatViewController 0x10fb831c0 metadata 0x1045a50a8 extends [BaseTempAIOChatViewController] flags 0xe2010050
+  nickname SS
+  cancelSet Say[-]G
+NearbyProTempAIO NearbyProTempAIOShortcutBarItemViewModel 0x10fb832c8 metadata 0x1045a7288 extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0x62010050
+NearbyProTempAIO NearbyProTempAIOShortcutBarItemViewModelProvider 0x10fb8333c metadata 0x1045a7904 extends - flags 0x80000050
+  chatShortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+MiniAppNoticeAIO MiniAppTempAIOChatViewController 0x10fb833e4 metadata 0x1045a7a38 extends [BaseTempAIOChatViewController] flags 0x62010050
+DataLineAIOChat NTAIODataLineShortcutBarToolHandlerBuilder 0x10fb845f0 metadata 0x1045ca3cc extends [NTAIOBaseHandlerBuilder] flags 0xe2010050
+  $__lazy_storage_$_sectionModels [NTAIOShortCutToolBarSectionModel]Sg
+DataLineAIOChat DataLineAIOChatViewController 0x10fb84800 metadata 0x1045ce8f4 extends [BaseTempAIOChatViewController] flags 0xe2010050
+  transferHelper yXlSg
+DataLineAIOChat DataLineAIOChatShortcutBarItemProvider 0x10fb848c0 metadata 0x1045cef94 extends - flags 0x80000050
+  chatShortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+DataLineAIOChat DataLineAIOShortcutBarItemViewModel 0x10fb8491c metadata 0x1045cf230 extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0x62010050
+GroupAIOChat GroupAIOChatViewController 0x10fb8ae78 metadata 0x10468492c extends [NTAIOChatViewController] flags 0xe2010050
+  atBuildHandler [NTAtBuildMentionDataProvider]Sg
+  $__lazy_storage_$_partManager So16QQRFWPartManagerCSg
+  $__lazy_storage_$_viewDidLoadParts SaySo10IQQRFWPart_pGSg
+  $__lazy_storage_$_aioFloatEarPart So10IQQRFWPart_pSg
+GroupAIOChat NTGroupAIOChatShortcutBarItemViewModel 0x10fb8b2b0 metadata 0x104685e94 extends [NTAIOChatShortcutBarItemViewModel] flags 0x62010050
+  moduleName SS
+StrangerTempAIO StrangerOfficialTempAIOChatViewController 0x10fb9b758 metadata 0x1048cb7b4 extends [BaseTempAIOChatViewController] flags 0xe2010050
+  viewModel 26INTStrangerAIOChatProtocol035IQQStrangerOfficialAccountViewModelC0_pSg
+  bottomBar So6UIViewCSg
+  $__lazy_storage_$_bottomView So6UIViewCSg
+StrangerTempAIO StrangerTempAIOChatViewController 0x10fb9ba7c metadata 0x1048cea18 extends [BaseTempAIOChatViewController] flags 0xe2010050
+  viewModel 26INTStrangerAIOChatProtocol024IQQStrangerChatViewModelC0_pSg
+  shouldShowForbiddenGreetDialogWhenAppear Sb
+  forbiddenGreetMsg SSSg
+  isInFront Sb
+  safeTipArkView So6UIViewCSg
+  $__lazy_storage_$_safeTipArkBgView So6UIViewCSg
+  cancelSet Say[-]G
+StrangerTempAIO StrangerTempAIOShortcutBarFlowLayoutViewController 0x10fb9bd90 metadata 0x1048d3e20 extends [NTAIOShortcutBarFlowLayoutViewController] flags 0x62010050
+StrangerTempAIO StrangerTempAIOShortcutBarItemViewModel 0x10fb9bde0 metadata 0x1048d4470 extends [NTBaseTempAIOShortcutBarItemViewModel] flags 0x62010050
+StrangerTempAIO StrangerTempAIOShortcutBarItemViewModelProvider 0x10fb9be54 metadata 0x1048d4ec0 extends - flags 0x80000050
+  chatShortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+BaseTempAIO BaseTempAIOChatViewController 0x10fb9c194 metadata 0x1048d6044 extends [NTAIOChatViewController] flags 0xe2010050
+  auxiliaryParameter [TempAIOChatAuxiliaryParameter]Sg
+  leftTitleView [NTAIOChatLeftTitleView]
+BaseTempAIO NTBaseTempAIOShortcutBarFlowLayoutViewController 0x10fb9c414 metadata 0x1048d9a40 extends [NTAIOShortcutBarFlowLayoutViewController] flags 0x62010050
+BaseTempAIO NTBaseTempAIOShortcutBarItemViewModel 0x10fb9c464 metadata 0x1048da0bc extends [NTAIOChatShortcutBarItemViewModel] flags 0x62010050
+BaseTempAIO NTTempAIOShortcutBarItemAudioParamInfo 0x10fb9c564 metadata 0x1048da598 extends [NTAIOShortcutBarItemAudioParamInfo] flags 0x62010050
+BaseTempAIO NTTempAIOShortcutBarItemAudioViewController 0x10fb9c5cc metadata 0x1048dabcc extends [NTAIOShortcutBarItemAudioViewController] flags 0x62010050
+BaseTempAIO NTTempAIOShortcutBarItemFileViewController 0x10fb9c634 metadata 0x1048daed4 extends [NTAIOShortcutBarItemFileViewController] flags 0x62010050
+BaseTempAIO NTTempAIOShortcutBarItemHelper 0x10fb9c690 metadata 0x1048db3dc extends - flags 0x80000050
+BaseTempAIO NTTempAIOShortcutBarItemViewModelProvider 0x10fb9c6cc metadata 0x1048dd148 extends - flags 0x80000050
+  chatShortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+BaseTempAIO NTTempChataAIOShortcutBarItemHalfPhotoViewController 0x10fb9c740 metadata 0x1048dd1fc extends [NTAIOShortcutBarItemHalfPhotoViewController] flags 0x62010050
+NTAIOChat NTAIOShortcutBarItemAudioParamInfo 0x10fba1264 metadata 0x10497a0f8 extends [NTAIOShortcutBarItemBaseParamInfo] flags 0xc0000050
+  audioContentSize [-]
+  audioIconSize [-]
+  audioTopEdgeInsets [-]
+  didAudioTapItem [-]Sg
+  isShowBgBlur Sb
+NTAIOChat NTAIOShortcutBarItemAudioViewController 0x10fba1344 metadata 0x10497a2f8 extends [NTAIOShortBarItemBaseViewController] flags 0xe2010050
+  inputType [NTAIOInputType]
+NTAIOChat AIOShortcutBarItemIconExtendHitView 0x10fba13e0 metadata 0x10497b588 extends [AIOShortcutBarItemIconView] flags 0xa2010050
+  ntHitTestEdgeInsets [UIEdgeInsets]Sg
+NTAIOChat NTAIOChatShortcutBarItemBaseViewModel 0x10fba1464 metadata 0x1049874d8 extends So8NSObjectC flags 0x80000050
+  ownerCtrl [NTAIOChatViewController]SgXw
+  emojiCollectionView So16UICollectionViewCSgXw
+  $__lazy_storage_$_pickerAction [NTAIOImagePickerAction]Sg
+  $__lazy_storage_$_pttRecordOperator [NTAIOPttRecordOperator]Sg
+  $__lazy_storage_$_shortcutbarRedDotHandler [NTAIOShortcutbarRedDotHandler]Sg
+  $__lazy_storage_$_emojiCatapultService 27INTFaceDataProviderProtocol0a13EmojiCatapultD0_pXpSgSg
+  $__lazy_storage_$_themeService 17INTVASBizProtocol015INTThemeManagerB0_pXpSgSg
+  emojiInfoObserver [-]Sg
+  antiStickerInfoObserver [-]Sg
+  $__lazy_storage_$_richBoardRegister [NTAIORichBoardSubModelRegister]Sg
+  faceViewModel [NTAIOFaceRichBoardViewModel]SgXw
+  moreRichBoardItem Say[MoreRichBoradItem]GSg
+  handlerBuilderProvider [NTAIOBaseHandlerBuilderProvider]SgXw
+  shortcutBarItemHandler [NTAIOChatShortcutBarItemHandler]Sg
+  context [AIOChatContext]
+  effctView So18UIVisualEffectViewCSg
+  bottomShapView So11UIImageViewCSg
+  selectToHereView [NTAIOSelectToHereView]Sg
+  shortbarBackgroudImageView So11UIImageViewCSg
+  robotShortbarBackgroudView [NTAIOChatShortcutBarRobotBgView]Sg
+  paramInfo yXlSg
+  dataSource Shy[NTAIORichBoardType]G
+  faceEntriesProvider [NTAIOFaceEntriesProvider]Sg
+  shortcutBarItemDTReporter [NTAIOShortcutBarDTReportHandler]
+  shouldInsertShoreTab Sb
+  $__lazy_storage_$_ntEmojiRichBoardService 24RichBoardRouterProtocols06IStoreaB8Protocol_pXpSgSg
+NTAIOChat NTAIOChatShortcutBarItemHandler 0x10fba1868 metadata 0x104989660 extends So8NSObjectC flags 0x80000050
+  chatShortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+  curContentView [NTAIOFloatRichBoardProtocol]_pSgXw
+  prevTranslation [CGPoint]Sg
+  kbHeightBeforePan [-]
+  inputPanelState [NTInputbarPosition]Sg
+  inputBarPanDirection [NTInputbarPanPosition]Sg
+  originHeight [-]
+  superViewHeight [-]
+  inputPanelMaxHeight [-]
+  supportPan Sb
+  inputPanelEndState [NTInputbarPosition]Sg
+NTAIOChat NTAIOChatShortcutBarItemProvider 0x10fba1a34 metadata 0x10498e384 extends - flags 0x80000050
+  chatShortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+  chatContext [AIOChatContext]Sg
+NTAIOChat NTAIOChatShortcutBarItemViewModel 0x10fba1ae0 metadata 0x10498e53c extends [NTAIOChatShortcutBarItemBaseViewModel] flags 0xc0000050
+NTAIOChat NTAIOChatShortcutBarItemViewModelParamInfo 0x10fba1b68 metadata 0x1049934bc extends So8NSObjectC flags 0x80000050
+  isConciseTheme Sb
+  appThemeMode [NTAPPThemeMode]
+  displayMode [NTAIODisplayMode]
+  emojiStyleConfiguration [EmojiStyleConfiguration]Sg
+  backgroundColorToken SS
+NTAIOChat NTAIOChatShortcutBarRobotBgView 0x10fba1c54 metadata 0x104994550 extends So6UIViewC flags 0x80000050
+  gradientLayer So15CAGradientLayerC
+  solidColorView So11UIImageViewCSg
+  peerUid SS
+NTAIOChat NTAIOShortcutBarAllSreenInputViewModel 0x10fba2190 metadata 0x1049ac344 extends - flags 0x80000050
+  needShowEssenceBtn Sb
+  essenceBtnClickedState Sb
+  shortcutBarItemInputBarViewController [NTAIOShortcutBarItemInputBarViewController]SgXw
+  shortcutBarFlowLayoutViewController [NTAIOShortcutBarFlowLayoutViewController]SgXw
+  shortcutBarInputBarParamInfo [NTAIOShortcutBarItemInputBarParamInfo]SgXw
+  inputBarView [NTAIOShortcutBarItemTextView]SgXw
+  flowLayout [AIOShortcutBarFlowLayout]SgXw
+  photoActionDelegate [NTAIORichInputTextViewAdaptation]Sg
+  oldFaceEntries Say[AIOBaseFaceEntry]G
+  oldIsShowExtendItem SbSg
+  exposeTime SdSg
+  availableButtonsID Shy[NTAIORichBoardType]GSg
+NTAIOChat NTAIOShortcutBarBaseView 0x10fba2404 metadata 0x1049ad4a8 extends [AIOShortcutBarBaseView] flags 0xe2010050
+  $__lazy_storage_$_allScreenBackView So6UIViewCSg
+  $__lazy_storage_$_allScreenCornerView So6UIViewCSg
+  $__lazy_storage_$_allScreenExitView [NTAIOAllScreenExitView]Sg
+  effectView So18UIVisualEffectViewCSg
+  $__lazy_storage_$__inputAllScreenButton So8UIButtonCSg
+  isFirstLayoutSubViews Sb
+  pri_headerView So6UIViewCSg
+  isCleanedHeaderView Sb
+NTAIOChat NTAIOShortcutBarDTReportHandler 0x10fba25f8 metadata 0x1049afb2c extends - flags 0x80000050
+  reportInstance So13QLVideoReportC
+NTAIOChat NTAIOShortcutBarFlowLayoutViewController 0x10fba263c metadata 0x1049b2244 extends [AIOShortcutBarFlowLayoutViewController] flags 0xe2010050
+  shortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+  snapshotNavigationBarView So11UIImageViewCSg
+NTAIOChat NTAIOShortcutBarItemBaseParamInfo 0x10fba26fc metadata 0x1049b36c8 extends So8NSObjectC flags 0x80000050
+  shortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+  $__lazy_storage_$_pgParams SDyS2SGSgSg
+  iconSize [-]
+  normalIcon So18QUIThemeImageTokenCSg
+  normalAccessibilityLabel SSSg
+  selectedIcon So18QUIThemeImageTokenCSg
+  selectAccessibilityLabel SSSg
+  normalAccessibilityValue SSSg
+  selectAccessibilityValue SSSg
+  dtReportId [ShortcutBarItemDTReport]
+  itemType [NTAIORichBoardType]
+  showRedDot Sb
+NTAIOChat NTMiniAIOShortcutBarFlowLayoutViewController 0x10fba2914 metadata 0x1049b5b38 extends [NTAIOShortcutBarFlowLayoutViewController] flags 0x62010050
+NTAIOChat NTAIOShortcutBarItemCameraParamInfo 0x10fba2970 metadata 0x1049b60e0 extends [NTAIOShortcutBarItemBaseParamInfo] flags 0xc0000050
+  mediaTypes SaySSG
+NTAIOChat NTAIOShortcutBarItemCameraViewController 0x10fba29f0 metadata 0x1049b6248 extends [NTAIOShortBarItemBaseViewController] flags 0xe2010050
+  action [NTAIOCameraAction]
+NTAIOChat NTAIOShortcutBarItemEmotionParamInfo 0x10fba2a80 metadata 0x1049b8980 extends [NTAIOShortcutBarItemBaseParamInfo] flags 0xc0000050
+  emotionContentSize [-]
+  emotionIconSize [-]
+  emotionTopEdgeInsets [-]
+  isControlBarUpToEmoji Sb
+  isShowExtendItem SbSg
+  needShowMagnifierSearch Sb
+  isShowBgBlur Sb
+NTAIOChat NTAIOShortcutBarItemEmotionViewController 0x10fba2c8c metadata 0x1049b8d7c extends [NTAIOShortBarItemBaseViewController] flags 0xe2010050
+  emojiGuideService 18EmojiGuideProtocol06IEmojibC0_pXpSg
+  lastTabId [FaceRichBoardThreadSafeProperty]ySiG
+NTAIOChat NTAIOShortcutBarItemFileParamInfo 0x10fba2d48 metadata 0x1049bb888 extends [NTAIOShortcutBarItemBaseParamInfo] flags 0x40000050
+NTAIOChat NTAIOShortcutBarItemFileViewController 0x10fba2d90 metadata 0x1049bb9f8 extends [NTAIOShortBarItemBaseViewController] flags 0xe2010050
+  $__lazy_storage_$_service 24RichBoardRouterProtocols06IFilesaB8Protocol_pXpSgSg
+NTAIOChat NTAIOShortcutBarItemHalfPhotoParamInfo 0x10fba2e20 metadata 0x1049bccc8 extends [NTAIOShortcutBarItemBaseParamInfo] flags 0xc0000050
+  isConciseTheme Sb
+NTAIOChat NTAIOShortcutBarItemHalfPhotoViewController 0x10fba2eb0 metadata 0x1049bd294 extends [NTAIOShortBarItemBaseViewController] flags 0xe2010050
+  halfScreenView [NTAIORichBoardContentHalfScreenView]Sg
+  picNumView So11QUICheckBoxCSg
+  $__lazy_storage_$_imagePickerAction [NTAIOAlbumAction]Sg
+  albumOpenType [PickerSettingType]Sg
+  avatarService 18IProAvatarProtocolAA_pXpSg
+  previewService 29NTImagePreviewRouterProtocols08INTImageB8Protocol_pXpSg
+NTAIOChat NTAIOShortcutBarItemHotPicParamInfo 0x10fba3018 metadata 0x1049bf7d8 extends [NTAIOShortcutBarItemBaseParamInfo] flags 0xc0000050
+  emotionContentSize [-]
+  emotionIconSize [-]
+  emotionTopEdgeInsets [-]
+NTAIOChat NTAIOShortcutBarItemHotPicViewController 0x10fba30d8 metadata 0x1049bf884 extends [NTAIOShortBarItemBaseViewController] flags 0xe2010050
+NTAIOChat NTAIOShortcutBarItemInputBarParamInfo 0x10fba3140 metadata 0x1049c2954 extends [NTAIOShortcutBarItemBaseParamInfo] flags 0xc0010050
+  inputBarColorToken SS
+  inputBarViewTopEdgeInsets [-]Sg
+  inputBarViewbottomEdgeInsets [-]Sg
+  inputBarConnerRadius [-]Sg
+  isShowAllScreenButton Sb
+  showAllScreenOutsideView Sb
+  inputbarHeight [-]
+  inputBarTextLimitLength Si
+  inputBarTextByteLimitLength Si
+  custumCheckTextLengthBlock SbSS_SStcSg
+  placeHolder SSSg
+  popMeunType [InputPopMenuType]
+  supportedEmoji Si
+  shortcutCapability Shy[NTAIORichBoardType]GSg
+NTAIOChat NTAIOShortcutBarItemInputBarViewController 0x10fba3318 metadata 0x1049c42b4 extends [AIOShortBarItemBaseViewController] flags 0xe2010050
+  inputBarContentObserver [TextContentObserver]Sg
+  inputBarTextReplacementObserver [TextReplacementObserver]Sg
+  inputBarTextLimitLength Si
+  inputBarTextByteLimitLength Si
+  inputBarTextRate Sd
+  inputBarCurrentText SS
+  _isContainDraft Sb
+  custumCheckTextLengthBlock SbSS_SStcSg
+  inputBarView [NTAIOShortcutBarItemTextView]Sg
+  inputBarAllScreenViewModel [NTAIOShortcutBarAllSreenInputViewModel]Sg
+  textEffectViewModel [NTAIOTextEffectViewModel]Sg
+  $__lazy_storage_$_audioInputEntrance So6UIViewCSg
+  needShowEssenceBtn Sb
+  menuExposeTime Sd
+NTAIOChat NTAIOShortcutBarItemTextView 0x10fba363c metadata 0x1049cfffc extends [AIOShortcutBarItemTextView] flags 0xe2010050
+  mentionInputPlugin [InputPlugin]Sg
+  commandInputPlugin [InputPlugin]Sg
+  showInputReplyT Sb
+  textViewSendMsgObserver So11NSHashTableCy[TextViewSendMsgObserver]G
+  textDidReplacementObservers So11NSHashTableCy[TextDidReplacementObserver]G
+  paramInfo [NTAIOShortcutBarItemInputBarParamInfo]Sg
+  $__lazy_storage_$_themeService 17INTVASBizProtocol015INTThemeManagerB0_pXpSgSg
+  $__lazy_storage_$_backgroudImageView So11UIImageViewCSg
+  $__lazy_storage_$_furView So18UIVisualEffectViewCSg
+  $__lazy_storage_$__inputAllScreenButton So8UIButtonCSg
+NTAIOChat NTAIOShortcutBarItemMyComputerParamInfo 0x10fba38ac metadata 0x1049d33ac extends [NTAIOShortcutBarItemBaseParamInfo] flags 0x40000050
+NTAIOChat NTAIOShortcutBarItemMyComputerViewController 0x10fba38f4 metadata 0x1049d34a0 extends [NTAIOShortBarItemBaseViewController] flags 0xe2010050
+NTAIOChat NTAIOShortcutBarItemPlusParamInfo 0x10fba3964 metadata 0x1049d437c extends [NTAIOShortcutBarItemBaseParamInfo] flags 0xc0000050
+  plusContentSize [-]
+  plusIconSize [-]
+  plusTopEdgeInsets [-]
+  isShowBgBlur Sb
+NTAIOChat NTAIOShortcutBarItemPlusViewController 0x10fba3a2c metadata 0x1049d454c extends [NTAIOShortBarItemBaseViewController] flags 0xe2010050
+NTAIOChat NTPublicAccountAIOShortcutBarMenuItemViewController 0x10fba3ab0 metadata 0x1049d526c extends [AIOShortBarItemBaseViewController] flags 0xe2010050
+  iconView [AIOShortcutBarItemIconView]Sg
+NTAIOChat NTAIOShortcutBarItemRedPackageParamInfo 0x10fba3c18 metadata 0x1049d66b4 extends [NTAIOShortcutBarItemBaseParamInfo] flags 0x40000050
+NTAIOChat NTAIOShortcutBarItemRedPackageViewController 0x10fba3c78 metadata 0x1049d67a8 extends [NTAIOShortBarItemBaseViewController] flags 0xe2010050
+NTAIOChat NTAIOShortcutBarItemTextEffectParamInfo 0x10fba3d24 metadata 0x1049d7444 extends So8NSObjectC flags 0x80000050
+  shortcutBarItemViewModel [NTAIOChatShortcutBarItemBaseViewModel]SgXw
+  showTextEffectButton Sb
+  enablePolish Sb
+NTAIOChat NTAIOShortcutBarItemTextEffectViewController 0x10fba3dec metadata 0x1049d7948 extends [AIOShortBarItemBaseViewController] flags 0xa2010050
+  iconView [AIOShortcutBarItemIconView]Sg
+  selectType [NTTextEffectState]
+NTAIOChat NTAIOCommonGrayTipsParserPadding 0x10fba5170 metadata 0x1049ecbb8 extends [NTAIOCommonGrayTipsParserBase] flags 0x40000050
+NTAIOChat NTTopShortcutBarHandlerBuilder 0x10fbbcee0 metadata 0x104c5fcf8 extends [NTAIOBaseHandlerBuilder] flags 0xe2010050
+  allowTempChatTypeSet Say[-]G
+  topShortcutPannel [AIOTopShortcutPannel]Sg
+  peerUin SS
+  onewayFriendHandled Sb
+  isPeerInBlackList Sb
+  $__lazy_storage_$_oneWayService 22NTOneWayFriendProtocolAA_pXpSgSg
+  $__lazy_storage_$_topShortcutBarService 25INTTopShortcutBarProtocolAA_pXpSgSg
+NTAIOChat NTAIOChatViewController 0x10fbbd768 metadata 0x104c78254 extends [NTAIOChatBaseViewController] flags 0xe2010050
+  $__lazy_storage_$_shortcutInputPanelMgr [NTAIOShortcutInputPanelManager]Sg
+  mention [AIOMention]Sg
+  command [AIOCommand]Sg
+  inputBarViewController [NTAIOShortcutBarItemInputBarViewController]SgXw
+  snapScreenStatus [NTAIOChatSnapScreenStatus]
+  tableViewToShortcutBarPadding [-]
+  KeyboardHandleable Sb
+  isLeftNaviItemShouldSetUp Sb
+  leftUnreadBarItem So15UIBarButtonItemCSg
+  navigationItemsContainer 32INTAIOChatNavigationItemProtocolAA_pSg
+  mentionDataProvider [AIOMentionDataProvider]_pSg
+  autoInputBarShowOnceToken Sb
+ ShortcutBarContainerBackgroundView 0x10fbec81c metadata 0x10516e6e8 extends So6UIViewC flags 0x50
+  cornerFiller So6UIViewC
+AIOLib AIOBaseChatViewController 0x10fc01348 metadata 0x106bce948 extends [AIOBaseViewController] flags 0x80000050
+  $__lazy_storage_$_msgPreloader [AIOMsgPreloader]Sg
+  rangeActionMgr [AIORangeActionManager]Sg
+  msgRecycle [AIOMsgRecycle]Sg
+  navigationConfiguration [AIONavigationConfiguration]Sg
+AIOLib AIOShortcutBarBaseLayout 0x10fc05928 metadata 0x106c29a54 extends So8NSObjectC flags 0x80000050
+  internalShortcutBar [AIOShortcutBarBaseView]SgXw
+  isLayoutAvailable Sb
+AIOLib AIOShortcutBarBaseView 0x10fc05a58 metadata 0x106c2a738 extends So6UIViewC flags 0x80000050
+  shortcutBarLayout [AIOShortcutBarBaseLayout]
+  dataSource [AIOShortcutBarBaseViewDataSource]_pSgXw
+  delegate [AIOShortcutBarBaseViewDelegate]_pSgXw
+  inputAllScreenButtonSize [-]
+  $__lazy_storage_$_inputAllScreenButton So8UIButtonCSg
+  contentView So6UIViewC
+  backgroundView So6UIViewCSg
+  headerView So6UIViewCSg
+AIOLib AIOShortcutBarBaseViewController 0x10fc05ba4 metadata 0x106c2b600 extends [AIOBaseContainerViewController] flags 0xc0000050
+  contentView So6UIViewCSg
+AIOLib AIOShortcutBarContainerViewController 0x10fc05c18 metadata 0x106c2c170 extends [AIOBaseContainerViewController] flags 0xc0000050
+  contentLayoutAnimation Sb
+  contentHeight [-]Sg
+  contentView So6UIViewCSg
+AIOLib AIOShortcutBarFlowLayout 0x10fc05ce4 metadata 0x106c2d4a4 extends [AIOShortcutBarBaseLayout] flags 0xc0000050
+  preferredItemSize [CGSize]
+  setionInset [UIEdgeInsets]
+  preferredInteritemSpacing [-]
+  layoutStyleInfo [AIOShortcutBarLayoutInfo]
+  cachedAttributes SaySay[AIOShortcutBarLayoutBaseAttributes]GG
+  internalShortcutBarIntrinsicSize [CGSize]
+AIOLib AIOShortcutBarFlowLayoutViewController 0x10fc05de0 metadata 0x106c302f8 extends [AIOShortcutBarLayoutViewController] flags 0xc0000050
+  $__lazy_storage_$_viewModel [AIOShortcutBarFlowLayoutViewModel]Sg
+  preferredInteritemSpacing [-]
+  placeholderModel [AIOShortcutBarItemModel]
+AIOLib AIOShortcutBarItemModel 0x10fc05f3c metadata 0x106c30f54 extends So8NSObjectC flags 0x80000050
+  identifier SS
+  visibility [AIOShortcutBarVisibility]
+  controllerClass yXlXp
+  paramInfo yXlSg
+AIOLib AIOShortcutBarFlowLayoutViewModel 0x10fc05fd8 metadata 0x106c314c8 extends So8NSObjectC flags 0x80000050
+  dataSource SaySay[AIOShortcutBarItemModel]GG
+  showDataSource SaySay[AIOShortcutBarItemModel]GG
+AIOLib AIOShortcutBarItemBaseView 0x10fc0604c metadata 0x106c3191c extends So6UIViewC flags 0x80000050
+AIOLib AIOShortcutBarItemBaseViewModel 0x10fc06090 metadata 0x106c31d68 extends So8NSObjectC flags 0x80000050
+  itemIdentifier SS
+  intrinsicContentSize [CGSize]
+  intrinsicPriority Si
+AIOLib AIOShortcutBarItemIconView 0x10fc06158 metadata 0x106c3221c extends [AIOShortcutBarItemBaseView] flags 0xc0000050
+  iconImageView So11UIImageViewC
+  redDotImageView So11UIImageViewC
+AIOLib AIOShortcutBarItemTextView 0x10fc061cc metadata 0x106c32e64 extends [AIOShortcutBarItemBaseView] flags 0xc0000050
+  inputTextView [AIOInputRichAndTextView]Sg
+  internalViewModel [AIOShortcutBarItemTextViewModel]
+  isShowAllScreenButton Sb
+  $__lazy_storage_$_inputAllScreenButton So8UIButtonCSg
+  emojiParameter [AIORichTextEmojiParameter]Sg
+  delegate 6AIOLib30AIOShortcutBarItemViewDelegate_pSgXw
+  textContentChangeObservers So11NSHashTableCy[TextContentObserver]G
+  textReplacementObservers So11NSHashTableCy[TextReplacementObserver]G
+AIOLib AIOShortcutBarItemTextViewModel 0x10fc063f0 metadata 0x106c3570c extends [AIOShortcutBarItemBaseViewModel] flags 0x80000050
+  inputViewContentInset [UIEdgeInsets]
+AIOLib AIOShortcutBarLayoutBaseAttributes 0x10fc0644c metadata 0x106c35b0c extends So8NSObjectC flags 0x80010050
+  targetIndex [-]
+  frame [CGRect]
+  bounds [CGRect]
+  center [CGPoint]
+  size [CGSize]
+  transform3D [CATransform3D]
+  transform [CGAffineTransform]
+  alpha [-]
+  zIndex Si
+  isHidden Sb
+AIOLib AIOShortcutBarLayoutViewController 0x10fc0658c metadata 0x106c37410 extends [AIOShortcutBarBaseViewController] flags 0xc0000050
+  shortcutBarView [AIOShortcutBarBaseView]Sg
+  registerClassDict SDySSyXlXpG
+  registerPramaInfoDict SDySSyXlG
+  itemViewControllerDict SDySS[AIOShortBarItemBaseViewController]G
+GuildAIO DirectMsgChatViewController 0x10fc0e164 metadata 0x1080b35e4 extends [GuildWordChatViewController] flags 0xe2010050
+  sessionModel So19OCDirectSessionInfoC
+  openVC [DirectMsgOpenViewController]SgXw
+  shouldRefreshTitleView Sb
+  extendedParams SDy[-]ypG
+GuildAIO GuildAIOChatViewControllerCreator 0x10fc15bac metadata 0x10813377c extends So8NSObjectC flags 0x50
+GuildAIO GuildAIOChatViewControllerInteractionBuilder 0x10fc15c50 metadata 0x108133abc extends - flags 0x80000050
+  tapAvatar ySS_Sbtc
+  longPressAvatar y[GuildAIOMentionItem]_S2Stc
+  tapRichMedia y[GuildAIOMsgRecordBaseCellViewModel]_[GuildAIOPhotobrowserElementType]tc
+  tapFile y[GuildAIOCommonCellViewModel]_[-]tc
+  toggleMsgSelect ySo11OCMsgRecordCc
+  tapHashTag ySSSg_[GuildAIOChannelParam]SSSbtc
+  tapURL ySS_SSSgtc
+  tapMsgCellEmail y[GuildAIOTapMsgCellEmailInfo]c
+  tapMsgCellNumber y[GuildAIOTapMsgCellNumberInfo]c
+  tapMarkdownImage ySaySSG_So7UIImageCSaySo7NSValueCGSiS3Stc
+  tapMarkdownInlineKeyboard y[GuildAIOCommonCellViewModel]_[QQGProInlineKeyboardButtonActionType]SDySSypG[GuildAIOInlineKeyboardButton]Sgtc
+  markdownSnapshot y[GuildAIOMarkdownContentView]_SDySSypGtc
+  tapMarkdownCmdLink y[GuildAIOCommonCellViewModel]_So11OCMsgRecordCSDySSypGtc
+  tapViewAllCode ySS_SSSo17BPDisplaySettingsCtc
+  tapMsgStatus ySo11OCMsgRecordCc
+  cancelSendMsg ySo11OCMsgRecordCc
+  tapGrayTipLink y[GuildAIORichTextViewLink]_[GuildAIOGrayTipTapLinkInfo]tc
+  tapGrayTipRightButton ySo11OCMsgRecordC_[GuildAIOGrayTipRightButtonType]tc
+  tapGrayTipIcon ySo11OCMsgRecordC_SDySSypGtc
+  tapLocateToMessage ySo11OCMsgRecordCc
+  startAioAllGifPlay yyc
+  stopAioAllGifPlay yyc
+  isLastModel SbSo11OCMsgRecordCc
+  tapTailView ySo11OCMsgRecordC_[GuildAIOTailViewType]tc
+  tapMarketFace y[GuildAIOMsgRecordBaseCellViewModel]c
+  tapRedPack yyc
+  tapDarkOperate y[GuildDarkOperateModel]c
+GuildAIO GuildAIOChatViewControllerInteraction 0x10fc15f1c metadata 0x108133e44 extends - flags 0x80000050
+  isDecelerating Sb
+  tapAvatar ySS_Sbtc
+  longPressAvatar y[GuildAIOMentionItem]_S2Stc
+  tapRichMedia y[GuildAIOMsgRecordBaseCellViewModel]_[GuildAIOPhotobrowserElementType]tc
+  tapFile y[GuildAIOCommonCellViewModel]_[-]tc
+  toggleMsgSelect ySo11OCMsgRecordCc
+  tapHashTag ySSSg_[GuildAIOChannelParam]SSSbtc
+  tapMarkdownImage ySaySSG_So7UIImageCSaySo7NSValueCGSiS3Stc
+  tapMarkdownInlineKeyboard y[GuildAIOCommonCellViewModel]_[QQGProInlineKeyboardButtonActionType]SDySSypG[GuildAIOInlineKeyboardButton]Sgtc
+  markdownSnapshot y[GuildAIOMarkdownContentView]_SDySSypGtc
+  tapMarkdownCmdLink y[GuildAIOCommonCellViewModel]_So11OCMsgRecordCSDySSypGtc
+  tapViewAllCode ySS_SSSo17BPDisplaySettingsCtc
+  tapURL ySS_SSSgtc
+  tapMsgCellEmail y[GuildAIOTapMsgCellEmailInfo]c
+  tapMsgCellNumber y[GuildAIOTapMsgCellNumberInfo]c
+  tapMsgStatus ySo11OCMsgRecordCc
+  cancelSendMsg ySo11OCMsgRecordCc
+  tapGrayTipLink y[GuildAIORichTextViewLink]_[GuildAIOGrayTipTapLinkInfo]tc
+  tapGrayTipRightButton ySo11OCMsgRecordC_[GuildAIOGrayTipRightButtonType]tc
+  tapGrayTipIcon ySo11OCMsgRecordC_SDySSypGtc
+  tapLocateToMessage ySo11OCMsgRecordCc
+  startAioAllGifPlay yyc
+  stopAioAllGifPlay yyc
+  isLastModel SbSo11OCMsgRecordCc
+  tapTailView ySo11OCMsgRecordC_[GuildAIOTailViewType]tc
+  tapMarketFace y[GuildAIOMsgRecordBaseCellViewModel]c
+  tapRedPack yyc
+  tapDarkOperate y[GuildDarkOperateModel]c
+GuildAIO GuildAIOChatViewControllerInteractionAndState 0x10fc16048 metadata 0x108133e88 extends - flags 0x80000050
+  interaction [GuildAIOChatViewControllerInteraction]
+  sharedState [GuildAIOChatViewControllerSharedState]
+GuildAIO GuildAIOChatViewControllerMultiSelectState 0x10fc16084 metadata 0x108133f80 extends - flags 0x80000050
+  ownerVC [GuildBaseChatViewController]SgXw
+GuildAIO GuildAIOChatViewControllerSharedStateBuilder 0x10fc160e8 metadata 0x108134004 extends - flags 0x80000050
+  multiSelectState [GuildAIOChatViewControllerMultiSelectState]Sg
+  subviewReuseQueue [ReuseQueue]ySo6UIViewCGSg
+  lifeCycleStyle [GProVCLifeType]
+  emojiReactionCellViewPool [GuildAIOEmojiReactionCellViewPool]Sg
+GuildAIO GuildAIOChatViewControllerSharedState 0x10fc1618c metadata 0x1081340d8 extends - flags 0x80000050
+  multiSelectState [GuildAIOChatViewControllerMultiSelectState]Sg
+  subviewReuseQueue [ReuseQueue]ySo6UIViewCGSg
+  lifeCycleStyle [GProVCLifeType]
+  emojiReactionCellViewPool [GuildAIOEmojiReactionCellViewPool]
+GuildAIO GuildWordAIOChatViewControllerSharedStateBuilder 0x10fc161c8 metadata 0x108134140 extends [GuildAIOChatViewControllerSharedStateBuilder] flags 0xc0000050
+  purePTTPlayer So16IQQPTTPurePlayer_pSg
+GuildAIO GuildWordAIOChatViewControllerSharedState 0x10fc16230 metadata 0x108134208 extends [GuildAIOChatViewControllerSharedState] flags 0xc0000050
+  player [GuildAIOAudioPlayer]
+  shouldPlayMagicFaceWhenAppear Sb
+  magicFaceNeedPlay So14MarketFaceInfoCSg
+GuildAIO GuildAIOShortcutBarAdminMuteAllView 0x10fc2c15c metadata 0x1082ac158 extends So6UIViewC flags 0x80000050
+  viewModel [GuildAIOShortcutBarAdminMuteAllViewModel]Sg
+  $__lazy_storage_$_iconView So11UIImageViewCSg
+  $__lazy_storage_$_detailLabel So7UILabelCSg
+GuildAIO GuildAIOShortcutBarAdminMuteAllViewDefine 0x10fc2c1e8 metadata 0x1082ac1e0 extends - flags 0x80000050
+GuildAIO GuildAIOShortcutBarAdminMuteAllViewModel 0x10fc2c224 metadata 0x1082ac2a8 extends - flags 0x80000050
+  viewSize [CGSize]
+  guildID SS
+  channelID SS
+  viewDelegate [GuildAIOShortcutBarAdminMuteAllView]SgXw
+GuildAIO GuildAIOShortcutBarAssetSelectorCell 0x10fc2c298 metadata 0x1082ad410 extends So20UICollectionViewCellC flags 0x80000050
+  viewModel [GuildAIOShortcutBarAssetSelectorCellModel]SgXw
+  $__lazy_storage_$_imageView So11UIImageViewCSg
+  $__lazy_storage_$_deleteButton So8UIButtonCSg
+  $__lazy_storage_$_gradientView So6UIViewCSg
+  $__lazy_storage_$_timeLabel So7UILabelCSg
+  $__lazy_storage_$_videoLogoView So11UIImageViewCSg
+  $__lazy_storage_$_editIcon So11UIImageViewCSg
+GuildAIO GuildAIOShortcutBarAssetSelectorCellModel 0x10fc2c3d4 metadata 0x1082ae168 extends So8NSObjectC flags 0x80000050
+  asset So11IGuildAsset_p
+  channelId SS
+  viewDelegate [GuildAIOShortcutBarAssetSelectorCellDelegate]_pSgXw
+  delegate [GuildAIOShortcutBarAssetSelectorCellModelDelegate]_pSgXw
+  image So7UIImageCSg
+  isEditImage Sb
+GuildAIO GuildAIOShortcutBarAssetSelectorView 0x10fc2c4b8 metadata 0x1082b03e8 extends So6UIViewC flags 0x80010050
+  viewModel [GuildAIOShortcutBarAssetSelectorViewModel]Sg
+  oldIndexPath [-]Sg
+  moveIndexPath [-]Sg
+  itemSize [CGSize]
+  offsetPoint [CGPoint]
+  snapShotView So6UIViewCSg
+  longPress So28UILongPressGestureRecognizerCSg
+  topMargin [-]
+  bottomMargin [-]
+  $__lazy_storage_$_layout [GuildAIOShortcutBarAssetSelectorViewFlowLayout]Sg
+  $__lazy_storage_$_collectionView So16UICollectionViewCSg
+GuildAIO GuildAIOShortcutBarAssetSelectorViewFlowLayout 0x10fc2c600 metadata 0x1082b0f14 extends So26UICollectionViewFlowLayoutC flags 0x80000050
+  addAnimatedIndex SiSg
+  removeAnimatedIndex SiSg
+GuildAIO GuildAIOShortcutBarAssetSelectorViewModel 0x10fc2c6c4 metadata 0x1082b1958 extends So8NSObjectC flags 0x80000050
+  viewSize [CGSize]
+  channelId SS
+  delegate [IAssetSelectorViewProtocol]_pSgXw
+  viewDelegate [GuildAIOShortcutBarAssetSelectorViewDelegate]_pSgXw
+  assets SaySo11IGuildAsset_pG
+  cellViewModels Say[GuildAIOShortcutBarAssetSelectorCellModel]G
+GuildAIO GuildAIOShortcutBarContainerViewController 0x10fc2c7b0 metadata 0x1082b2930 extends [AIOShortcutBarContainerViewController] flags 0xe2010050
+  customContentView [GuildAIOShortcutBarCustomContentViewProtocol]_So6UIViewCXcSg
+GuildAIO GuildAIOShortcutBarFlowLayoutViewController 0x10fc2c84c metadata 0x1082b31f8 extends [AIOShortcutBarFlowLayoutViewController] flags 0xe2010050
+  coverView So6UIViewCSg
+  visitorView So6UIViewCSg
+  sectionCount Si
+  photoItemVisible Sb
+  atItemVisible Sb
+  showSelectedPhoto Sb
+  isGroupFeed Sb
+  speakThresholdDelegate [GuildAIOShortcutBarSpeakThresholdProtocol]_pSgXw
+GuildAIO GuildAIOShortcutBarHeaderView 0x10fc2c9f0 metadata 0x1082b4ef0 extends So6UIViewC flags 0x80000050
+  viewModel [GuildAIOShortcutBarHeaderViewModel]Sg
+  slowModelView [GuildAIOShortcutBarSlowModeView]Sg
+  quoteReplyView [GuildAIOShortcutBarQuoteReplyView]Sg
+  assetSelectorView [GuildAIOShortcutBarAssetSelectorView]Sg
+  $__lazy_storage_$_adminMuteAllView [GuildAIOShortcutBarAdminMuteAllView]SgSg
+GuildAIO GuildAIOShortcutBarHeaderViewModel 0x10fc2cae8 metadata 0x1082b5d0c extends So8NSObjectC flags 0x80000050
+  hidden Sb
+  viewSize [CGSize]
+  quoteReplyViewHeight Sd
+  assetSelectorViewHeight Sd
+  slowModeViewHeight Sd
+  adminMuteAllViewHeight Sd
+  viewDelegate [GuildAIOShortcutBarHeaderViewDelegate]_pSgXw
+  quoteReplyVM [GuildAIOShortcutBarQuoteReplyViewModel]Sg
+  assetSelectorViewModel [GuildAIOShortcutBarAssetSelectorViewModel]Sg
+  slowModeVM [GuildAIOShortcutBarSlowModeViewModel]Sg
+  adminMuteAllVM [GuildAIOShortcutBarAdminMuteAllViewModel]Sg
+  containerWidth Sd
+GuildAIO GuildAIOShortcutBarItemAvatarView 0x10fc2cc74 metadata 0x1082b6218 extends [AIOShortcutBarItemBaseView] flags 0xe2010050
+  iconImageView So11UIImageViewC
+  redDotView So6UIViewC
+GuildAIO GuildAIOShortcutBarItemAvatarViewController 0x10fc2ccfc metadata 0x1082b6430 extends [GuildAIOShortBarItemBaseViewController] flags 0xe2010050
+  avatarView [GuildAIOUserAvatarView]Sg
+  guildID SSSg
+  directAIO SbSg
+GuildAIO GuildAIOShortcutBarItemEmotionViewController 0x10fc2cdcc metadata 0x1082b6fcc extends [GuildAIOShortBarItemIconViewController] flags 0x62010050
+GuildAIO GuildAIOShortcutBarItemMentionFoucus 0x10fc2ce44 metadata 0x1082b76dc extends - flags 0x80000050
+  focus [NowFocus]
+GuildAIO GuildAIOShortcutBarItemPhotoViewController 0x10fc2cec0 metadata 0x1082b76fc extends [GuildAIOShortBarItemIconViewController] flags 0xe2010050
+  selectedCount Si
+  selectedCountViewWH Si
+  selectedCountViewEdge [-]
+  photoIdentifier SS
+  guildID SSSg
+  $__lazy_storage_$_selectedCountView So11QUICheckBoxCSg
+GuildAIO GuildAIOShortcutBarItemPlusViewController 0x10fc2cfa0 metadata 0x1082b836c extends [GuildAIOShortBarItemIconViewController] flags 0xe2010050
+  channelID SSSg
+GuildAIO GuildAIOShortcutBarItemSlashViewController 0x10fc2d040 metadata 0x1082b8ad4 extends [GuildAIOShortBarItemIconViewController] flags 0xe2010050
+GuildAIO GuildAIOShortcutBarItemTextView 0x10fc2d1ac metadata 0x1082b91a0 extends [AIOShortcutBarItemTextView] flags 0xe2010050
+  mentionInputPlugin 11AIOServices20IGuildAIOInputPlugin_pSg
+  guildMentionInputPlugin [InputPlugin]Sg
+  commandInputPlugin [AIOCommandInputPlugin]Sg
+  smallFaceInputPlugin [InputPlugin]Sg
+  inputMaterialInputPlugin [GuildAIOInputMaterialInputPlugin]Sg
+  maxCharCount [-]
+  defaultTextColor So7UIColorC
+  hasLimitCount Sb
+  fontDelegate [FontProtocol]_pSg
+  isDirect Sb
+  textViewDelegate [GuildAIOShortcutBarItemTextViewProtocol]_pSgXw
+GuildAIO GuildAIOShortcutBarMultiSelectActionItemModel 0x10fc2d360 metadata 0x1082baaa8 extends - flags 0x80000050
+  title SS
+  tag Si
+GuildAIO GuildAIOShortcutBarMultiSelectActionView 0x10fc2d39c metadata 0x1082bc3e0 extends So6UIViewC flags 0x80000050
+  roomID [-]Sg
+  $__lazy_storage_$_selectToHereView [GuildAIOSelectToHereView]Sg
+  actionItemContainerView So6UIViewC
+  actionItemViews SaySo6UIViewCG
+  wordChatVC [GuildBaseChatViewController]SgXw
+  viewModel [GuildAIOShortcutBarMultiSelectActionViewModel]Sg
+GuildAIO GuildAIOShortcutBarMultiSelectActionViewModel 0x10fc2d4d0 metadata 0x1082bc800 extends So8NSObjectC flags 0x80000050
+  ownerVC [GuildBaseChatViewController]SgXw
+  hideSelectToHereView Sb
+  selectedCellItemCount Si
+  boundView [GuildAIOShortcutBarMultiSelectActionView]SgXw
+GuildAIO GuildAIOShortcutBarQuoteReplyViewConfig 0x10fc2d5a4 metadata 0x1082bc870 extends - flags 0x80000050
+GuildAIO GuildAIOShortcutBarQuoteReplyView 0x10fc2d5e0 metadata 0x1082bd314 extends So6UIViewC flags 0x80000050
+  viewModel [GuildAIOShortcutBarQuoteReplyViewModel]Sg
+  contentLabel [GuildAIORichTextView]
+  $__lazy_storage_$_closeButton So8UIButtonCSg
+  $__lazy_storage_$_upLine So6UIViewCSg
+  $__lazy_storage_$_downLine So6UIViewCSg
+GuildAIO GuildAIOShortcutBarQuoteReplyViewModel 0x10fc2d6b8 metadata 0x1082be2a0 extends So8NSObjectC flags 0x80000050
+  cellViewModel [GuildAIOCommonCellViewModel]Sg
+  textLayout [AIOLightTextLayout]Sg
+  controllerDelegate [GuildAIOShortcutBarQuoteReplyViewProtocol]_pSgXw
+  contentItems Say[AIOBaseElement]G
+  containerWidth Sd
+GuildAIO GuildAIOShortcutBarSlowModeView 0x10fc2d7b4 metadata 0x1082bebcc extends So6UIViewC flags 0x80000050
+  viewModel [GuildAIOShortcutBarSlowModeViewModel]Sg
+  $__lazy_storage_$_iconView So11UIImageViewCSg
+  $__lazy_storage_$_detailLabel So7UILabelCSg
+GuildAIO GuildAIOShortcutBarSlowModeDefine 0x10fc2d840 metadata 0x1082bebfc extends - flags 0x80000050
+GuildAIO GuildAIOShortcutBarSlowModeViewModel 0x10fc2d87c metadata 0x1082becf0 extends - flags 0x80000050
+  viewSize [CGSize]
+  guildID SS
+  channelID SS
+  secondsContTimer [GuildAIOSlowModeTimer]Sg
+  freezeTimeStamp [-]
+  viewDelegate [GuildAIOShortcutBarSlowModeView]SgXw
+GuildAIO GuildAVAIOShortcutBarItemEmotionViewController 0x10fc34eb0 metadata 0x1083341e8 extends [GuildLiveAIOShortcutBarItemEmotionViewController] flags 0xe2010050
+  containerVc So26IGuildAVChatViewController_So06UIViewD0CXcSgXw
+  $__lazy_storage_$_hotspotBtn So8UIButtonCSg
+GuildAIO GuildAVAIOShortcutBarItemFreeGiftViewController 0x10fc34f54 metadata 0x108334c10 extends [GuildDarkAIOShortBarItemIconViewController] flags 0xe2010050
+  lineWidth Sd
+  waitTime Sd
+  animateNextGiftNum [-]
+  animateCurrentGiftNum [-]
+  gotGiftNum [-]
+  leftNum [-]
+  isGotGift Sb
+  isDayFull Sb
+  isfull Sb
+  isBreakOff Sb
+  isCountingDown Sb
+  remainingtTime [-]
+  isAddIconView Sb
+  gLogTag SS
+  animationHelper [FreeGiftViewAnimationHelper]
+  $__lazy_storage_$_countDownCircleLayer So12CAShapeLayerCSg
+  $__lazy_storage_$_plusOneView So11UIImageViewCSg
+  $__lazy_storage_$_giftNumView So11UIImageViewCSg
+  $__lazy_storage_$_jumpStarView So15QQAPNGImageViewCSg
+  $__lazy_storage_$_explodeStarView So15QQAPNGImageViewCSg
+  $__lazy_storage_$_haloView So15QQAPNGImageViewCSg
+  $__lazy_storage_$_particalView So15QQAPNGImageViewCSg
+GuildAIO GuildAVAIOShortcutBarItemHandsupManageViewController 0x10fc3527c metadata 0x108338638 extends [GuildDarkAIOShortBarItemIconViewController] flags 0xe2010050
+  $__lazy_storage_$_unreadView So24GuildUnReadAnimationViewCSg
+GuildAIO GuildAVAIOShortcutBarItemHandsupNormalViewController 0x10fc35384 metadata 0x10833998c extends [GuildDarkAIOShortBarBaseViewController] flags 0xe2010050
+  button [GuildHandupNormalButton]
+GuildAIO GuildAVAIOShortcutBarItemMicSortManageViewController 0x10fc35408 metadata 0x10833a0f0 extends [GuildDarkAIOShortBarItemIconViewController] flags 0x62010050
+GuildAIO GuildAVAIOShortcutBarItemMicSortViewController 0x10fc35464 metadata 0x10833a60c extends [GuildDarkAIOShortBarBaseViewController] flags 0xe2010050
+  $__lazy_storage_$_button So8UIButtonCSg
+GuildAIO GuildAVAIOShortcutBarItemMicViewController 0x10fc354f0 metadata 0x10833b3b4 extends [GuildDarkAIOShortBarItemIconViewController] flags 0xe2010050
+  lastEnergy [-]
+  $__lazy_storage_$_imgEnergy So6UIViewCSg
+  $__lazy_storage_$_micEnergyView So6UIViewCSg
+GuildAIO GuildAVAIOShortcutBarItemMorePlayViewController 0x10fc355cc metadata 0x10833c9b4 extends [GuildDarkAIOShortBarItemIconViewController] flags 0xe2010050
+  bubbleType [GuildAVChannelBubbleType]
+  showWebIcon Sb
+  reportExp Sb
+  $__lazy_storage_$_iconWebView So18IGuildWebImageView_So6UIViewCXcSgSg
+GuildAIO GuildAVChatViewController 0x10fc35cb8 metadata 0x10834c20c extends [GuildDarkStyleChatViewController] flags 0xe2010050
+  viewModel So24IGuildAVChannelViewModel_p
+  playoutVolume [-]
+  avContainer So6UIViewC
+  $__lazy_storage_$_gestureView So6UIViewCSg
+  $__lazy_storage_$_chatTapGestureView So6UIViewCSg
+  $__lazy_storage_$_inputViewModel [GuildAVChatInputViewModel]Sg
+  fullStatus Sb
+  isDownPopAnimate Sb
+  interactivePopTransition So36UIPercentDrivenInteractiveTransitionCSg
+  bannerWebViewController So16UIViewControllerCSg
+  forbiddenAvChannelPublicChat Sb
+  avChannelBubbleType [GuildAVChannelBubbleType]
+  downPanGesture So22UIPanGestureRecognizerCSg
+  isVisitor Sb
+  isHiddeStatusBar Sb
+  giftPanelHeight [-]
+  avViewControllerIsDisappear Sb
+  originNavigationControllerDelegate So30UINavigationControllerDelegate_pSgXw
+  $__lazy_storage_$_avAIOMsgProcessViewModel [GuildAVAIOMsgProcessViewModel]Sg
+  teachAnimation [TeachViewAnimation]Sg
+  $__lazy_storage_$_avChatView [GuildAVChatView]Sg
+  $__lazy_storage_$_giftBannerView So6UIViewCSg
+  $__lazy_storage_$_channelView So19IGuildAVChannelView_So6UIViewCXcSgSg
+  $__lazy_storage_$_navigationHandle So31IGuildAVChannelNavigationHandle_pSgSg
+  $__lazy_storage_$_loadingView So26IGuildAVChannelLoadingView_So6UIViewCXcSgSg
+  $__lazy_storage_$_shareGuideView So20IGuildShareGuideView_So6UIViewCXcSgSg
+  avLogicHandler So29IGuildAVChannelVCLogicHandler_pSg
+  sourceParams SDy[-]ypG
+  maxMsgSeqForFirstIntoAIO [-]
+  joinGiuldPanel So36IGuildVisitorBottomInviteViewService_So6UIViewCXcSg
+  chatViewAnimateDispatchQueue So17OS_dispatch_queueC
+  chatViewAnimateDispatchItem [-]Sg
+GuildAIO GuildBaseChatViewController 0x10fc36d74 metadata 0x10836c6e8 extends [AIOBaseChatViewController] flags 0xe2010050
+  openSourceType [GProVCOpenSourceType]
+  lifeVCType [GProVCLifeType]
+  channelId SS
+  guildId SS
+  layout [GuildAIOLayoutProtocol]_p
+  $__lazy_storage_$_chatView So6UIViewCSg
+  $__lazy_storage_$_aioMsgProcessViewModel [GuildAIOMsgProcessViewModel]Sg
+  $__lazy_storage_$_msgRemindViewModel [GuildMsgRemindViewModel]Sg
+  $__lazy_storage_$_msgReadViewModel [GuildAIOMsgReadViewModel]Sg
+  $__lazy_storage_$_eventFlowHandler [GuildMsgEventFlow]Sg
+  floatEar [GuildAIOFloatEarViewProtocol]_pSg
+  floatEarVM [GuildAIOFloatEarViewModel]Sg
+  smallBlueBarViewModel [GuildSmallBlueBarViewModel]Sg
+  $__lazy_storage_$_msgEmojiReactionViewModel [GuildMsgEmojiReactionViewModel]Sg
+  chatViewModel [GuildAIOBaseChatViewModel]
+  _msgSpliteLine [GuildAIOSplitLineManager]Sg
+  essenceFetchVM [GuildAIOEssenceMsgFetchViewModel]Sg
+  observer [GuildAIOTableViewObserver]Sg
+  scrollingToEndAnimation Sb
+  locateHighlighting Sb
+  thumb So7UIImageCSg
+  thumbRect [CGRect]Sg
+  shouldReloadAppearance Sb
+  ignoreThemeChange Sb
+  hadFirstLoad Sb
+  hadViewDidAppear Sb
+  hasLoadDraft Sb
+  $__lazy_storage_$_peerContact So9OCContactCSg
+  $__lazy_storage_$_baseAIOActionSheetDelegate [GuildAIOQUIActionSheetDelegateProxy]Sg
+  $__lazy_storage_$_baseAIOActionAlertDelegate [GuildAIOQUIAlertViewDelegateProxy]Sg
+  $__lazy_storage_$_baseAIOMFMailComposeViewControllerDelegate [GuildAIOMFMailComposeViewControllerDelegateProxy]Sg
+  popMenuViewModel [GuildBaseAIOPopMenuViewModel]Sg
+  vcExMgr [GuildAIOVCExMgr]
+  $__lazy_storage_$_asyncPreLayoutManager [GuildAIOAsyncPreLayoutManager]Sg
+  tipsModel So41IGuildChannelCirculationTipsModelObserver_pSg
+  openCostReportTracerID SSSg
+  numberModel yXlSg
+  basePlaceHolderView So6UIViewCSg
+  locateMsgSeq [-]
+  internalControllerInteractionAndState [GuildAIOChatViewControllerInteractionAndState]Sg
+GuildAIO GuildDarkAIOShortcutBarItemGiftViewController 0x10fc37f9c metadata 0x1083a327c extends [GuildDarkAIOShortBarItemIconViewController] flags 0xe2010050
+GuildAIO GuildDarkAIOShortcutBarItemTouchableAvatarView 0x10fc38008 metadata 0x1083a3b24 extends [GuildAIOShortcutBarItemAvatarView] flags 0x62010050
+GuildAIO GuildDarkStyleAIOShortcutBarItemTextView 0x10fc389cc metadata 0x1083aa02c extends [GuildAIOShortcutBarItemTextView] flags 0xe2010050
+GuildAIO GuildDarkStyleAIOShortcutBarItemTextViewModel 0x10fc38a50 metadata 0x1083aa468 extends [AIOShortcutBarItemTextViewModel] flags 0x22010050
+GuildAIO GuildDarkStyleChatViewController 0x10fc38d28 metadata 0x1083b1624 extends [GuildBaseChatViewController] flags 0xe2010050
+  liveKeyboardPanelShowing Sb
+  liveInputTextViewEditing Sb
+  joinSig SSSg
+  programListSheetViewController So37IGuildWebContainerBottomSheetProtocol_pSgXw
+  liveInputTextView [GuildLiveAIOInputRichAndTextView]SgXw
+  rootFrame [CGRect]
+  $__lazy_storage_$_darkStyleChatView [GuildDarkStyleChatView]Sg
+  textInputBarContentObserver [TextContentObserver]Sg
+  $__lazy_storage_$_multiSelectActionViewModel [GuildAIOShortcutBarMultiSelectActionViewModel]Sg
+  $__lazy_storage_$_liveFloatEarView [GuildAIOFloatEarViewProtocol]_pSg
+GuildAIO GuildDarkStyleShortcutBarItemAvatarViewController 0x10fc395d4 metadata 0x1083bf6b4 extends [GuildAIOShortcutBarItemAvatarViewController] flags 0x62010050
+GuildAIO GuildDirectMsgShortcutBarItemTextView 0x10fc3977c metadata 0x1083c0a48 extends [GuildAIOShortcutBarItemTextView] flags 0xe2010050
+  directMsgCommandInputPlugin [DirectMsgCommandInputPlugin]Sg
+  memberType [-]Sg
+GuildAIO GuildEssenceAIOShortcutBarMultiSelectActionView 0x10fc39aac metadata 0x1083c5434 extends So6UIViewC flags 0x80000050
+  viewModel [GuildEssenceAIOShortcutBarMultiSelectActionViewModel]
+  actionItemViews SaySo6UIViewCG
+GuildAIO GuildEssenceAIOShortcutBarMultiSelectActionItemModel 0x10fc39b40 metadata 0x1083c5460 extends - flags 0x80000050
+  viewTag Si
+  title SS
+GuildAIO GuildEssenceAIOShortcutBarMultiSelectActionViewModel 0x10fc39b7c metadata 0x1083c5724 extends - flags 0x80000050
+  actionItemModels Say[GuildEssenceAIOShortcutBarMultiSelectActionItemModel]G
+  selectedCellItemCount Si
+  boundView [GuildEssenceAIOShortcutBarMultiSelectActionView]SgXw
+GuildAIO GuildEssenceAIOShortcutBarViewController 0x10fc39c28 metadata 0x1083c5744 extends [AIOShortcutBarBaseViewController] flags 0xe2010050
+  actionView [GuildEssenceAIOShortcutBarMultiSelectActionView]
+  actionViewModel [GuildEssenceAIOShortcutBarMultiSelectActionViewModel]
+GuildAIO GuildGameCenterQAChatViewController 0x10fc3d070 metadata 0x108421320 extends [GuildWordChatViewController] flags 0xe2010050
+  onlineMsgBusinessType [-]
+  onlineMsgType [-]
+  onlineMsgSubType [-]
+  kObserverForInputItemViewHidden SS
+  QARobotTinyID SS
+  ExpGameCenterQAAskButtonPlanAID SS
+  appID SSSg
+  qaViewExtraInsetTop [-]
+  isStartHeartbeatReport Sb
+  needCreatePublishBtn Sb
+  isInitPublishBtn Sb
+  isInputBarItemsDidLoad Sb
+  isCleanInputText Sb
+  isKeyboardShow Sb
+  isPanelShow Sb
+  shouldShowPublishButton Sb
+  needShowPublishQuestionPopupView Sb
+  isSelfChangeEmojiBtnHidden Sb
+  publishQuestionBtn So8UIButtonCSg
+  qaAuthorizationView 18AIOWrapperServices46IGuildAIOGameCenterQAAuthorizationViewProtocol_pSg
+  qaView 18AIOWrapperServices33IGuildAIOGameCenterQAViewProtocol_pSg
+  atRobotTipsView 18AIOWrapperServices44IGuildAIOGameCenterQAAtRobotTipsViewProtocol_pSg
+  starUserOnLineViewController 18AIOWrapperServices47IGuildAIOQAStarUserOnLineViewControllerProtocol_pSg
+  qaHeartbeatController 18AIOWrapperServices38IGuildAIOQAHeartbeatControllerProtocol_pSg
+  qaEXPController 18AIOWrapperServices32IGuildAIOQAEXPControllerProtocol_pSg
+GuildAIO GuildLiveAIOShortcutBarContainerViewController 0x10fc4197c metadata 0x108450edc extends [GuildAIOShortcutBarContainerViewController] flags 0xe2010050
+  liveDelegate [GuildLiveAIOContainerProtocol]_pSgXw
+  shortcutBarViewController [GuildDarkStyleShorcutBarFlowLayoutViewController]SgXw
+GuildAIO GuildLiveAIOShortcutBarHeaderView 0x10fc41a24 metadata 0x1084518d0 extends So6UIViewC flags 0x80000050
+  viewModel [GuildLiveAIOShortcutBarHeaderViewModel]Sg
+  $__lazy_storage_$_slowModelView [GuildAIOShortcutBarSlowModeView]Sg
+  $__lazy_storage_$_quoteReplyView [GuildLiveAIOShortcutBarQuoteReplyView]Sg
+  $__lazy_storage_$_assetSelectorView [GuildAIOShortcutBarAssetSelectorView]Sg
+  $__lazy_storage_$_adminMuteAllView [GuildAIOShortcutBarAdminMuteAllView]Sg
+GuildAIO GuildLiveAIOShortcutBarHeaderViewModel 0x10fc41b1c metadata 0x108452178 extends So8NSObjectC flags 0x80000050
+  hidden Sb
+  chatViewHidden Sb
+  viewSize [CGSize]
+  quoteReplyViewHeight Sd
+  assetSelectorViewHeight Sd
+  slowModeViewHeight Sd
+  adminMuteAllViewHeight Sd
+  viewDelegate [GuildLiveAIOShortcutBarHeaderViewDelegate]_pSgXw
+  quoteReplyVM [GuildLiveAIOShortcutBarQuoteReplyViewModel]Sg
+  assetSelectorViewModel [GuildAIOShortcutBarAssetSelectorViewModel]Sg
+  slowModeVM [GuildAIOShortcutBarSlowModeViewModel]Sg
+  adminMuteAllVM [GuildAIOShortcutBarAdminMuteAllViewModel]Sg
+  containerWidth Sd
+GuildAIO GuildLiveAIOShortcutBarItemEmotionViewController 0x10fc41cb0 metadata 0x108452198 extends [GuildDarkAIOShortBarItemIconViewController] flags 0xe2010050
+  isSelected Sb
+GuildAIO GuildLiveAIOShortcutBarItemEnvelopViewController 0x10fc41d4c metadata 0x108452774 extends [GuildDarkAIOShortBarItemIconViewController] flags 0x62010050
+GuildAIO GuildLiveAIOShortcutBarItemGameViewController 0x10fc41d9c metadata 0x108452b18 extends [GuildAIOShortBarItemBaseViewController] flags 0xe2010050
+  $__lazy_storage_$_iconButton So23IGuildLiveYESLiveButton_So8UIButtonCXcSgSg
+GuildAIO GuildLiveAIOShortcutBarItemTextView 0x10fc41e14 metadata 0x108453178 extends [GuildAIOShortcutBarItemTextView] flags 0xe2010050
+GuildAIO GuildLiveAIOShortcutBarMultiSelectActionView 0x10fc41e80 metadata 0x108453578 extends [GuildAIOShortcutBarMultiSelectActionView] flags 0x40000050
+GuildAIO GuildLiveAIOShortcutBarQuoteReplyView 0x10fc41ee0 metadata 0x108453c20 extends So6UIViewC flags 0x80000050
+  viewModel [GuildLiveAIOShortcutBarQuoteReplyViewModel]Sg
+  contentLabel So18AIOCTImageCoreTextC
+  $__lazy_storage_$_closeButton So8UIButtonCSg
+GuildAIO GuildLiveAIOShortcutBarQuoteReplyViewModel 0x10fc41f80 metadata 0x10845492c extends So8NSObjectC flags 0x80000050
+  cellViewModel [GuildLiveAIOCommonCellViewModel]Sg
+  typesettingModel So11QQCTContentCSg
+  viewSize [CGSize]
+  closeButtonSize [CGSize]
+  closeButtonRightMargin Sd
+  controllerDelegate [GuildLiveAIOShortcutBarQuoteReplyViewModelProtocol]_pSgXw
+  contentLabelInset [UIEdgeInsets]
+  contentViewSize [CGSize]
+  contentItems Say[AIOBaseElement]G
+  containerWidth Sd
+GuildAIO GuildLiveChatViewController 0x10fc43100 metadata 0x10846ad48 extends [GuildDarkStyleChatViewController] flags 0xe2010050
+  viewModel [GuildLiveChatViewModel]
+  liveMinimumseq [-]
+  previousNavigationBarHidden Sb
+  pushTransition [GuildLiveTransition]Sg
+  popTransition [GuildLiveTransition]Sg
+  bannerWebViewController So16UIViewControllerCSg
+  originFrame [CGRect]
+  isShowGiftBtnAnimation Sb
+  liveViewControllerIsDisappear Sb
+  currentRoomSessionId SS
+  $__lazy_storage_$_containerView [GuildLiveContainerView]Sg
+GuildAIO GuildWordChatViewController 0x10fc4d0a0 metadata 0x10854a5ac extends [GuildBaseChatViewController] flags 0xe2010050
+  emojiIdentifier SS
+  moreIdentifier SS
+  inputIdentifier SS
+  avatarIdentifier SS
+  photoIdentifier SS
+  slashIdentifier SS
+  needMention Sb
+  locateSelfMsgModel [GuildAIOLocateSelfMsgModel]
+  shortcutBarHeaderView [GuildAIOShortcutBarHeaderView]
+  shortcutBarHeaderViewModel [GuildAIOShortcutBarHeaderViewModel]
+  shortcutBarVC [GuildAIOShortcutBarFlowLayoutViewController]SgXw
+  slowModeLogic [GuildAIOSlownModeLogic]Sg
+  multiSelectActionViewModel [GuildAIOShortcutBarMultiSelectActionViewModel]Sg
+  textInputBarContentObserver [TextContentObserver]Sg
+  cachedShortcutBarInputViewController [GuildAIOShortBarItemInputBarViewController]SgXw
+  inputMaterial [GuildAIOInputMaterial]Sg
+  robotSearchView So6UIViewCSg
+  robotSearchLoading So11UIImageViewC
+  robotSearchTipIcon So11UIImageViewC
+  robotSearchTipLabel So7UILabelC
+  params SDy[-]ypG
+  thirdAppActionType [-]
+  thirdAppBundleID SS
+  firstGotoSeq [-]
+  firstGotoSeqWithHighlight Sb
+GuildAIO SFShortcutBarFlowLayoutViewController 0x10fc4f924 metadata 0x10858a1d0 extends [GuildAIOShortcutBarFlowLayoutViewController] flags 0xe2010050
+  $__lazy_storage_$_lineView So6UIViewCSg
+  $__lazy_storage_$_backgroundView So6UIViewCSg
+  $__lazy_storage_$_countHintLabel So7UILabelCSg
+GuildAIO SFShortcutBarItemAtViewController 0x10fc4fa08 metadata 0x10858a2c4 extends [GuildAIOShortBarItemIconViewController] flags 0x62010050
+GuildAIO SFShortcutBarItemAvatarViewController 0x10fc4fa58 metadata 0x10858a6cc extends [GuildAIOShortcutBarItemAvatarViewController] flags 0xe2010050
+  useQQAvatar SbSg
+  qqAvatarService So21IGuildQQAvatarService_pSg
+GuildAIO SFShortcutBarItemEmotionViewController 0x10fc4fb18 metadata 0x10858afb4 extends [GuildAIOShortcutBarItemEmotionViewController] flags 0x22010050
+GuildAIO SFShortcutBarItemPhotoViewController 0x10fc4fb58 metadata 0x10858b2f8 extends [GuildAIOShortcutBarItemPhotoViewController] flags 0xe2010050
+  shortBarInfo [SFShortBarInfoProtocol]_pSgXw

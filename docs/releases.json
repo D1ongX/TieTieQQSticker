@@ -1,0 +1,224 @@
+[
+  {
+    "tag": "probe-v0.1",
+    "title": "TieTieProbe 0.1",
+    "version": "0.1",
+    "series": "TieTieProbe",
+    "prerelease": true,
+    "snapshot": "snapshots/TieTieProbe/0.1",
+    "notes": "docs/release-notes/probe-v0.1.md",
+    "assets": [
+      {
+        "name": "TieTieProbe.dylib",
+        "bytes": 77255,
+        "sha256": "ecc547619d84fc191a1da2ba7e81297e8d25881f15258e6e4ef99b8b04a6c5a4"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 85,
+        "sha256": "4b4f5ad96967a4bc3b2aadd3b5c29f9b2b3106875b3f80d17ed9c8c3f5b1fe95"
+      }
+    ]
+  },
+  {
+    "tag": "probe-v0.2.0",
+    "title": "TieTieProbe 0.2.0",
+    "version": "0.2.0",
+    "series": "TieTieProbe",
+    "prerelease": true,
+    "snapshot": "snapshots/TieTieProbe/0.2.0",
+    "notes": "docs/release-notes/probe-v0.2.0.md",
+    "assets": [
+      {
+        "name": "TieTieProbe.dylib",
+        "bytes": 78488,
+        "sha256": "4c42946a2aef6b4496d2db3b70579ad2afd29fd0586b76a271ac87666211e914"
+      },
+      {
+        "name": "TieTieProbe_0.2.0_iphoneos-arm64e.deb",
+        "bytes": 17464,
+        "sha256": "4086dbdf3454fc42982fc9a24bba2e8e9d289f738db15bb7e2e69a0136143c7b",
+        "architecture": "iphoneos-arm64e",
+        "package": "local.tietie.probe607"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 190,
+        "sha256": "07a2a3ac190ccbfa37d94baf62c075a1b9691980d62473ec4dd72c3527ede2bd"
+      }
+    ]
+  },
+  {
+    "tag": "lab-probe-v0.2.1",
+    "title": "TieTieLabProbe 0.2.1",
+    "version": "0.2.1",
+    "series": "TieTieLabProbe",
+    "prerelease": true,
+    "snapshot": "snapshots/TieTieLab/0.2.1",
+    "notes": "docs/release-notes/lab-probe-v0.2.1.md",
+    "assets": [
+      {
+        "name": "Test.dylib",
+        "bytes": 100656,
+        "sha256": "4f67bfca79b4414b40f493a2005d24620df6d464d241cc028becbba5c6d411ba"
+      },
+      {
+        "name": "TieTieLabProbe.dylib",
+        "bytes": 78032,
+        "sha256": "32a0021b3738a9e1118ee7531362a904633d50c95536ef20614261e386d73744"
+      },
+      {
+        "name": "TieTieLabProbe_0.2.1_iphoneos-arm64e.deb",
+        "bytes": 12422,
+        "sha256": "dc08a0ad19f7e11a8c1e711f94117114f0d34a17fe35883dbd0b3e35689e4a4a",
+        "architecture": "iphoneos-arm64e",
+        "package": "local.tietie.labprobe"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 274,
+        "sha256": "03eba96fb54e961dee8d24b30d4e43eedc1dfb1bd5e695670f81aaba28c20a73"
+      }
+    ]
+  },
+  {
+    "tag": "v0.6.0",
+    "title": "TieTieQQ 0.6.0",
+    "version": "0.6.0",
+    "series": "TieTieQQ",
+    "prerelease": false,
+    "snapshot": "snapshots/TieTieQQ/0.6.0",
+    "notes": "docs/release-notes/v0.6.0.md",
+    "assets": [
+      {
+        "name": "TieTieQQ.dylib",
+        "bytes": 877184,
+        "sha256": "e634b579cc0b255ef7cae6c0e5071c8bdd665c14a35602f5db16167d3547f28c"
+      },
+      {
+        "name": "TieTieQQ_0.6.0_iphoneos-arm64.deb",
+        "bytes": 740978,
+        "sha256": "3a7743af5daa20cfb9cb4c82a49c6d0166a6029ed29bdd33aec96572e3f1fee1",
+        "architecture": "iphoneos-arm64",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "TieTieQQ_0.6.0_iphoneos-arm64e.deb",
+        "bytes": 740962,
+        "sha256": "23cf5fe9b370d37918347f1a849cb29cb7b71c41dc8bccb08639263e8bb5db83",
+        "architecture": "iphoneos-arm64e",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 285,
+        "sha256": "e11146656687031bd82971603a6a39f5b7832e41d97e88315adc8f4dc20b2b84"
+      }
+    ]
+  },
+  {
+    "tag": "v0.6.1",
+    "title": "TieTieQQ 0.6.1",
+    "version": "0.6.1",
+    "series": "TieTieQQ",
+    "prerelease": false,
+    "snapshot": "snapshots/TieTieQQ/0.6.1",
+    "notes": "docs/release-notes/v0.6.1.md",
+    "assets": [
+      {
+        "name": "TieTieQQ.dylib",
+        "bytes": 893136,
+        "sha256": "561035cc2b179a5cead31e729cfa83fa470d5bdba481ef11480b028a310e9947"
+      },
+      {
+        "name": "TieTieQQ_0.6.1_iphoneos-arm64.deb",
+        "bytes": 744150,
+        "sha256": "4a970979d7a7a015c3de2c9bf896aff72aa85b39ffcaeab031400e4dffac9649",
+        "architecture": "iphoneos-arm64",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "TieTieQQ_0.6.1_iphoneos-arm64e.deb",
+        "bytes": 744142,
+        "sha256": "84467fdc67c6a6841c936de1cc583564917cd0d8040b68de8040374a89d9bd8c",
+        "architecture": "iphoneos-arm64e",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 285,
+        "sha256": "928fed98c6a672d2e80d5df7b31968bb40a1ade3bfbc2db784381bff55ea3115"
+      }
+    ]
+  },
+  {
+    "tag": "v0.7.0",
+    "title": "TieTieQQ 0.7.0",
+    "version": "0.7.0",
+    "series": "TieTieQQ",
+    "prerelease": false,
+    "snapshot": "snapshots/TieTieQQ/0.7.0",
+    "notes": "docs/release-notes/v0.7.0.md",
+    "assets": [
+      {
+        "name": "TieTieQQ.dylib",
+        "bytes": 396848,
+        "sha256": "82071ce0daa0daa4cf1725d0004c45d305bd080d14788e027ec1a993fd0b973f"
+      },
+      {
+        "name": "TieTieQQ_0.7.0_iphoneos-arm64.deb",
+        "bytes": 247886,
+        "sha256": "7b522c953929be8d1ff87493a8db5af45b7361bb3ea46ec4a4eb812efde24220",
+        "architecture": "iphoneos-arm64",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "TieTieQQ_0.7.0_iphoneos-arm64e.deb",
+        "bytes": 247872,
+        "sha256": "78d0a003ca7997fbe38fa19b8ee587c2f6c2d4c2ee6a0707d1335ba6edd6f69b",
+        "architecture": "iphoneos-arm64e",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 285,
+        "sha256": "e82849350424f7109f8fbfaf17540690b108e935921bd7a9e5b9ccd8a969e3cf"
+      }
+    ]
+  },
+  {
+    "tag": "v0.7.1",
+    "title": "TieTieQQ 0.7.1",
+    "version": "0.7.1",
+    "series": "TieTieQQ",
+    "prerelease": false,
+    "snapshot": "snapshots/TieTieQQ/0.7.1",
+    "notes": "docs/release-notes/v0.7.1.md",
+    "assets": [
+      {
+        "name": "TieTieQQ.dylib",
+        "bytes": 416320,
+        "sha256": "16a99d9f89ecfcfe41dad02dab4635155a7c59711d51c56182186c9250c6c6ba"
+      },
+      {
+        "name": "TieTieQQ_0.7.1_iphoneos-arm64.deb",
+        "bytes": 256640,
+        "sha256": "096e867ff8354fed335dd4e34f3fa4cec620a08f7163ce6d7504e546750aaa36",
+        "architecture": "iphoneos-arm64",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "TieTieQQ_0.7.1_iphoneos-arm64e.deb",
+        "bytes": 256626,
+        "sha256": "cb99af9ccb45d9932cc430fcfe3643abc5eba50fffafd18b069ccfe06a9b76f4",
+        "architecture": "iphoneos-arm64e",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 285,
+        "sha256": "41a0a5a59ee344d71a4a66b4b671d928769f2d43ed6ef08b37849bdda9d6ff47"
+      }
+    ]
+  }
+]

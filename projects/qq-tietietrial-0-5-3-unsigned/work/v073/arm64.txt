@@ -1,0 +1,20 @@
+Embedded sample scan and seed: 4 files
+Byte-for-byte ARM64 image replies for all 4 bundled PNG/GIF/JPEG/WebP assets, including animation.
+Folder import 导入 5 张，跳过 3 项
+Folder reload 导入 0 张，跳过 8 项
+Upgrade: hid 36 old sample files. Kept custom files and replacements.
+Path imports: relative, absolute, Unicode, missing and overlapping directories. Settings persisted.
+Size boundary: accepted and read 20971520 bytes; skipped 20971521 bytes.
+Direct dispatch: one call to simulated handler, no additional call for mismatched chat.
+UIKit mock: linked and sibling iPad chat panes, landscape, portrait, occupied gap, legacy bar, keyboard, covered toolbar fallback, and original iPhone anchor.
+iPad entry PASS: real compiled window selection, non-key content, nonzero level, multiple scenes, unknown owner/bar fallback, tablet traits, controller traversal, subclass and inactive cleanup.
+iPad send PASS: verified visible typed context submits once, QQ modal, unsupported version or missing context submits nothing.
+Startup PASS: constructor accepts alternate 9.1.25 builds and re-signed QQ executable, excludes another app/extension, unsupported QQ version keeps sending disabled.
+Diagnostics PASS: local JSON saved and returned to WebKit, version and selected window recorded, private fixture text and paths excluded.
+Settings entry PASS: both QQ auxiliary model factories and main settings, original rows preserved, duplicate refresh avoided, callbacks installed.
+Lazy iPad selection PASS: no chat at launch, real split hook preserves arguments, detached target waits, selected controller traversal reaches a nested toolbar, portrait relocation.
+Restored split PASS: QQ viewControllersDict exposes the active pane without an observed selection hook or standard root containment.
+Native diagnostics PASS: opens without a chat entry, record/close/reopen, settings and selection hooks, landscape and portrait history, clipboard copy, anchored iPad JSON export.
+Hardware detection PASS: hw.machine selects iPad despite phone idiom, model and window traits.
+PASS: compiled ARM64 scan, import, duplicate detection, 9 image responses including three-part PNG, E01-E06 and recovery.
+Mocked Objective-C runtime, Foundation, queues and WKWebView. No live iOS or QQ.

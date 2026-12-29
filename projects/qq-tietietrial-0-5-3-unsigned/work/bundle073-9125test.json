@@ -1,0 +1,35 @@
+{
+  "source": "C:\\Users\\ARCHIVE_USER\\Documents\\Codex\\2026-12-29\\qq-tietietrial-0-5-3-unsigned\\outputs\\0.7.3\\QQ-9.1.25.607-TieTie-0.7.3-needs-signing.ipa",
+  "sourceSHA256": "72b1fe6b1c2c03e005f132c487bcdab6a070db761c779413d6cf39c31cd42dec",
+  "output": "C:\\Users\\ARCHIVE_USER\\Documents\\Codex\\2026-12-29\\qq-tietietrial-0-5-3-unsigned\\outputs\\0.7.3\\QQ-9.1.25.607-TieTie-0.7.3-com.tencent.mqq.9125test-needs-signing.ipa",
+  "sha256": "d9f42f39bc77058405317c6b2680d93ca0a48895c822b70beb3b10b022dacd84",
+  "changedFiles": {
+    "Payload/QQ.app/PlugIns/QQNotificationContent.appex/Info.plist": {
+      "before": "com.tencent.mqq.notificationContent",
+      "after": "com.tencent.mqq.9125test.notificationContent"
+    },
+    "Payload/QQ.app/PlugIns/QQBroadCast.appex/Info.plist": {
+      "before": "com.tencent.mqq.BroadCast",
+      "after": "com.tencent.mqq.9125test.BroadCast"
+    },
+    "Payload/QQ.app/PlugIns/QQWidgetExtension.appex/Info.plist": {
+      "before": "com.tencent.mqq.qqwidgetapp",
+      "after": "com.tencent.mqq.9125test.qqwidgetapp"
+    },
+    "Payload/QQ.app/PlugIns/QQShare.appex/Info.plist": {
+      "before": "com.tencent.mqq.ShareExtension",
+      "after": "com.tencent.mqq.9125test.ShareExtension"
+    },
+    "Payload/QQ.app/PlugIns/QQNotificationService.appex/Info.plist": {
+      "before": "com.tencent.mqq.notificationService",
+      "after": "com.tencent.mqq.9125test.notificationService"
+    },
+    "Payload/QQ.app/Info.plist": {
+      "before": "com.tencent.mqq",
+      "after": "com.tencent.mqq.9125test"
+    }
+  },
+  "unchangedFilesVerifiedBySHA256": 13121,
+  "requiresResigning": true,
+  "physicalDeviceVerified": false
+}

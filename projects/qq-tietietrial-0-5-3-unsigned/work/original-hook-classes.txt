@@ -1,0 +1,19 @@
+MemUi
+  +load v16@0:8 0x58004
+  +mainView v16@0:8 0x59850
+  +handleDeviceOrientationChange: v24@0:8@16 0x604f4
+  +numberOfSectionsInTableView: q24@0:8@16 0x618f4
+  +tableView:viewForFooterInSection: @32@0:8@16q24 0x61bb0
+  +tableView:numberOfRowsInSection: q32@0:8@16q24 0x61ec0
+  +tableView:heightForHeaderInSection: d32@0:8@16q24 0x62938
+  +tableView:heightForFooterInSection: d32@0:8@16q24 0x62ba8
+  +tableView:titleForHeaderInSection: @32@0:8@16q24 0x62e24
+  +tableView:titleForFooterInSection: @32@0:8@16q24 0x63db4
+  +tableView:willDisplayHeaderView:forSection: v40@0:8@16@24q32 0x64010
+  +tableView:heightForRowAtIndexPath: d32@0:8@16@24 0x651f0
+  +tableView:cellForRowAtIndexPath: @32@0:8@16@24 0x65228
+  +handleLongPress: v24@0:8@16 0x8c9e8
+  +showInputAlertToSetVipIcon v16@0:8 0x992c0
+  +tableView:didSelectRowAtIndexPath: v32@0:8@16@24 0x9dd78
+  +tableView:willDisplayCell:forRowAtIndexPath: v40@0:8@16@24@32 0xa3a20
+MyDefaults

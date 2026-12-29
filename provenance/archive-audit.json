@@ -1,0 +1,14 @@
+{
+  "source_files": 1370,
+  "source_bytes": 67096494,
+  "source_snapshots": 16,
+  "release_groups": 7,
+  "binary_assets": 18,
+  "release_asset_bytes": 6927061,
+  "credential_pattern_findings": [],
+  "python_syntax_files": 126,
+  "python_syntax_errors": [],
+  "normalized_path_files": 8,
+  "physical_device_tests_run": false,
+  "historical_tests_rerun": false
+}

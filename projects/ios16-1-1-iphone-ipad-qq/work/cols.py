@@ -1,0 +1,6 @@
+from pathlib import Path
+p=Path('outputs/TieTie-v0.2.html')
+s=p.read_text(encoding='utf8').replace('<button class="icon" id="add"','<select id="cols" aria-label="每行表情数" title="每行表情数"><option value="0">自动</option>'+''.join('<option value="%d">%d 列</option>'%(i,i) for i in range(3,9))+'</select><button class="icon" id="add"').replace('</style>','#cols{border:0;font:inherit;font-size:13px;color:var(--blue);background:var(--chip);height:35px;padding:0 4px;border-radius:10px}#grid button{min-width:0}#grid button[data-count]:after{pointer-events:none}#panel.floating{z-index:3}#screen:has(#panel.floating:not([hidden])) #ball{top:5px!important;bottom:auto!important}#screen:has(#panel.floating:not([hidden])) #msgs{padding-top:56px}#grid button[data-count]:after{opacity:.9}</style>')
+s=s.replace('#screen:has(#panel.floating:not([hidden])) #ball{top:5px!important;bottom:auto!important}#screen:has(#panel.floating:not([hidden])) #msgs{padding-top:56px}', '').replace('请输入分类名','输入分类名').replace('tabs();render();dock();', '''$('cols').onchange=()=>{const cols=Number($('cols').value);grid.style.gridTemplateColumns=cols?'repeat('+cols+',minmax(0,1fr))':'';grid.scrollTop=0};
+tabs();render();dock();''').replace('placeholder="搜索所有分类和图片名"','placeholder="搜索分类或图片名"')
+p.write_text(s,encoding='utf8')

@@ -1,0 +1,16 @@
+<div id="menu" hidden><article><h3><b id="version">贴贴 0.7.0</b><span id="count"></span><button id="done">完成</button></h3><p id="diagnostic" hidden></p><p>支持 GIF、PNG、JPG 和 WebP，单张最多 20 MB。导入会复制图片，跳过同名文件。</p>
+<div class="actions"><button id="folder">选文件夹</button><button id="menuSettings">设置</button><button id="images">选图片</button><button id="reload">刷新</button></div>
+<button id="showPath">手动填写目录路径 ›</button><div id="pathBox" hidden><input id="path" placeholder="例如 Documents/我的表情" aria-label="文件夹路径" maxlength="4096" autocapitalize="off" autocorrect="off" autocomplete="off" enterkeyhint="go"><button id="takePath">导入</button></div>
+<p id="pathHelp" hidden>可填 QQ 的 Documents 相对路径，或有读取权限的本机绝对路径。</p></article></div>
+<div id="settings" role="dialog" aria-modal="true" aria-label="贴贴设置" hidden>
+<div class="settingsTop"><strong>贴贴设置</strong><button id="save">完成</button></div>
+<div id="pages"><button data-page="style">面板</button><button data-page="packs">表情包排序</button><button data-page="items">贴纸与封面</button></div>
+<div id="appearance"><h5>名称显示</h5><div class="group">
+<label>显示分组标题<input type="checkbox" id="titles" role="switch"></label>
+<label>底栏显示包名<input type="checkbox" id="names" role="switch"></label></div>
+<h5>顶部操作栏 <span id="shown"></span></h5><div class="group"><label>固定在顶部<input type="checkbox" id="fixed" role="switch"></label>
+<div class="choices"><button data-show="send">直接发送</button><button data-show="paste">粘到 QQ</button><button data-show="copy">复制原图</button><button data-show="share">系统分享</button></div>
+<div class="selectAll"><button id="showAll">全部显示</button><button id="hideAll">全部隐藏</button></div></div><p id="modeHelp"></p></div>
+<div id="arrange" hidden><div id="packPick"><select aria-label="选择要整理的表情包" id="selectPack"></select><button id="autoCover">跟随首图</button></div>
+<p id="sortHelp"></p><div id="orderList"></div></div>
+<div id="position" hidden><div><strong id="positionTitle">移动到</strong><label>第<input type="text" inputmode="numeric" id="newRank" aria-label="目标位置" maxlength="4" enterkeyhint="done">位</label><div><button id="abortMove">取消</button><button id="firstRank">置顶</button><button id="applyMove">移动</button></div></div></div></div>

@@ -1,0 +1,21 @@
+{
+  "version": "0.7.3",
+  "outputDirectory": "C:\\Users\\ARCHIVE_USER\\Documents\\Codex\\2026-12-29\\qq-tietietrial-0-5-3-unsigned\\outputs\\0.7.3",
+  "files": {
+    "TieTieQQ_0.7.3_iphoneos-arm64.deb": "4bffba27a52b8bab15e7fa8d3db3c5a993b723ca367d27c5ef28416061106cfc",
+    "TieTieQQ_0.7.3_iphoneos-arm64e.deb": "8c965569f34d64708aa7c1327d49a69b8f8d0d864b63c6db956b1bff049bf51d",
+    "QQ-9.1.25.607-TieTie-0.7.3-needs-signing.ipa": "72b1fe6b1c2c03e005f132c487bcdab6a070db761c779413d6cf39c31cd42dec",
+    "TieTieQQ.dylib": "bb5a50787da3e6a174ff60fdbfcfec05315ecdf67b257e7b44c660711ec0b953",
+    "TieTieQQ-安装与逆向说明.html": "4d4410e992950c931e0a9e3459f5e4a37c74022165196ce9588cca48b6a90c9d",
+    "TieTieQQ-0.7.3-source.zip": "9baed61cc1f0e2cb0340b63a6640e1eef78bf149ad9806539141ce0f7dc3bfcf"
+  },
+  "checks": [
+    "Published file hashes match staging and manifest",
+    "Same dylib in IPA and both DEBs",
+    "Original layer library preserved in IPA",
+    "QQ executable DEB filters checked",
+    "Source ZIP matches current source",
+    "Static reference JSON parses"
+  ],
+  "physicalDeviceVerified": false
+}

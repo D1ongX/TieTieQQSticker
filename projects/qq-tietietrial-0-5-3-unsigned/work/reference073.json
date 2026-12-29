@@ -1,0 +1,153 @@
+{
+  "version": "0.7.3",
+  "scope": "Static inspection of the user-provided QQ 9.1.25.607 and local tests. No iOS device was attached.",
+  "originalIPA": {
+    "name": "QQ_9.1.25_图层1.1.2.ipa",
+    "sha256": "cbd4de8e4529c577a0842715231d3fc8577688cee8e5a470b447fd647fab22da"
+  },
+  "mainExecutableSHA256": "4cc123b64c5fff3b84bb947689c33f4f9234c26ccc60b0e2f14d4e5ef3b7c4b9",
+  "methods": [
+    {
+      "class": "QQAuxiliarySettingsMethodsTool",
+      "method": "+createAuxiliarySettingPage",
+      "typeEncoding": "@16@0:8",
+      "implementation": "0x103366de4"
+    },
+    {
+      "class": "QQAuxiliaryFeatureSettingsProcessor",
+      "method": "-setUpFeatureSettingsSectionData",
+      "typeEncoding": "@16@0:8",
+      "implementation": "0x103366ef4"
+    },
+    {
+      "class": "QQAuxiliaryFeatureSettingsProcessor",
+      "method": "-createNudgeAvatarLine",
+      "typeEncoding": "@16@0:8",
+      "implementation": "0x103366fc8"
+    },
+    {
+      "class": "NTQQGeneralSettingsAuxiliaryFunctionProcessor",
+      "method": "-setupAuxiliaryFunctionSectionModel",
+      "typeEncoding": "@16@0:8",
+      "implementation": "0x10332ffc0"
+    },
+    {
+      "class": "QQSettingsViewProvider",
+      "method": "-setupDataSource",
+      "typeEncoding": "@16@0:8",
+      "implementation": "0x103344aec"
+    },
+    {
+      "class": "QUIListView",
+      "method": "-tableView:didSelectRowAtIndexPath:",
+      "typeEncoding": "v32@0:8@16@24",
+      "implementation": "0x10a673570"
+    },
+    {
+      "class": "QQSplitViewController",
+      "method": "-showViewController:forDisplayMode:animated:",
+      "typeEncoding": "v36@0:8@16Q24B32",
+      "implementation": "0x10034d570"
+    },
+    {
+      "class": "QQSplitViewController",
+      "method": "-showViewControllerAsNavigationController:forDisplayMode:animated:",
+      "typeEncoding": "v36@0:8@16Q24B32",
+      "implementation": "0x1002bbbac"
+    },
+    {
+      "class": "QQSplitViewController",
+      "method": "-viewControllerForDisplayMode:",
+      "typeEncoding": "@24@0:8Q16",
+      "implementation": "0x10034d46c"
+    },
+    {
+      "class": "QQSplitViewController",
+      "method": "-viewControllersDict",
+      "typeEncoding": "@16@0:8",
+      "implementation": "0x10034f7d0"
+    }
+  ],
+  "observations": [
+    {
+      "subject": "Auxiliary settings factory",
+      "address": "0x103366de4",
+      "finding": "The original factory selects QQAuxiliaryFunctionViewController or NTQQGeneralSettingsViewController. Both original processors are retained and their section results are augmented."
+    },
+    {
+      "subject": "Native list row construction",
+      "address": "0x103366fc8",
+      "finding": "The supplied QQ uses QUILeftTextStyle, QUIRightTextStyle and QUIListSingleLineConfig, with a setDidSelectBlock: callback."
+    },
+    {
+      "subject": "Row selection block ABI",
+      "address": "0x10a673688",
+      "instructions": [
+        {
+          "address": "0x10a673688",
+          "instruction": "ldr x8, [x22, #0x10]"
+        },
+        {
+          "address": "0x10a67368c",
+          "instruction": "mov x0, x22"
+        },
+        {
+          "address": "0x10a673690",
+          "instruction": "mov x1, x23"
+        },
+        {
+          "address": "0x10a673694",
+          "instruction": "mov x2, x20"
+        },
+        {
+          "address": "0x10a673698",
+          "instruction": "blr x8"
+        }
+      ],
+      "finding": "The block receives the selected cell and index path as its explicit parameters. The original callback at 0x103367160 uses the cell to obtain its viewController."
+    },
+    {
+      "subject": "QQ custom split controller",
+      "address": "0x10034d570",
+      "finding": "showViewController:forDisplayMode:animated: has object, unsigned 64-bit mode and BOOL arguments. Its original implementation is called with these arguments before recording the selected controller."
+    },
+    {
+      "subject": "Split navigation wrapper",
+      "address": "0x1002bbbac",
+      "finding": "showViewControllerAsNavigationController:forDisplayMode:animated: wraps the supplied controller and invokes the main show selector."
+    },
+    {
+      "subject": "Restored split state",
+      "address": "0x10034d46c",
+      "dictionaryAccessor": "0x10034f7d0",
+      "finding": "QQ exposes viewControllersDict and uses it in its display-mode lookup. The plugin includes its controller values during traversal."
+    }
+  ],
+  "changesIn073": [
+    "Append a native diagnostics row to both auxiliary settings processors, preserving the original rows and avoiding duplicate insertion.",
+    "Append a backup diagnostics section to the root settings list.",
+    "Open the native diagnostic controller without requiring a chat button or WebKit panel.",
+    "Record split selection and chat appearance, wait for a selected view to reach a window, and scan the QQ split controller dictionary.",
+    "Use hw.machine as additional tablet detection when existing hooks alter UIKit device information.",
+    "Match the QQ executable in DEB injection filters to support a changed bundle identifier after signing."
+  ],
+  "diagnostics": {
+    "eventLimit": 160,
+    "snapshotLimit": 12,
+    "automaticFile": "Documents/TieTieQQ-diagnostics.json",
+    "exportFile": "Documents/TieTieQQ-0.7.3-report.json",
+    "privacy": "Records class names, geometry, versions and hook state. Does not read chat text, contacts, account identifiers, user image filenames or image data. Export uses the system share sheet."
+  },
+  "validation": {
+    "arm64": "Compiled instructions executed with modeled Objective-C, Foundation, UIKit and QQ. See arm64.txt.",
+    "browsers": "Chromium and desktop WebKit panel regression tests passed. See chromium.txt and webkit.txt.",
+    "reportSample": "checks/native-diagnostics.json was generated in the modeled test environment. It is not a report from an iPad.",
+    "abi": "All 100 imported system symbols were checked against the system library mappings used by the supplied QQ."
+  },
+  "limitations": [
+    "The user reports that 0.7.2 still has no entry on the iPad. The runtime cause has not been established.",
+    "No physical iPhone or iPad was connected. Actual installation, setting entry display, chat button visibility and message delivery remain unverified.",
+    "A missing settings row alone cannot distinguish an unloaded library, an older installed version or a settings hook that did not run.",
+    "Static evidence for the original layer plugin is retained separately in reference072.json."
+  ]
+}

@@ -1,0 +1,114 @@
+0x96dc selector layoutSubviews at 0x1fdfc8
+0xa164 selector userInterfaceIdiom at 0x1fe4d8
+0xa4c0 selector userInterfaceIdiom at 0x1fe4d8
+0xe528 selector layoutSubviews at 0x1fdfc8
+0x57ae8 selector setWindowLevel: at 0x1fe3e8
+0x586b0 selector windows at 0x1fe508
+0x59290 selector keyWindow at 0x1fdfb0
+0x597c0 selector sharedApplication at 0x1fe3f8
+0x5982c selector sharedApplication at 0x1fe3f8
+0x5b18c selector currentDevice at 0x1fde18
+0x5e7c8 selector addSubview: at 0x1fdce8
+0x616b0 selector currentDevice at 0x1fde18
+0x988dc selector sharedApplication at 0x1fe3f8
+0x98fac selector rootViewController at 0x1fe108
+0x990e4 selector keyWindow at 0x1fdfb0
+0x9ce68 selector sharedApplication at 0x1fe3f8
+0x9d700 selector rootViewController at 0x1fe108
+0x9d7ec selector windows at 0x1fe508
+0xa0438 selector sharedApplication at 0x1fe3f8
+0xa09fc selector sharedApplication at 0x1fe3f8
+0xa1618 selector sharedApplication at 0x1fe3f8
+0xa25f8 selector sharedApplication at 0x1fe3f8
+0xa345c selector sharedApplication at 0x1fe3f8
+
+a154 adrp x0, #0x1fe000
+a158 add x0, x0, #0xa98
+a15c bl #0x42e1c
+a160 adrp x8, #0x1fe000
+a164 ldr x1, [x8, #0x4d8]
+a168 adrp x2, #0x2a000
+a16c add x2, x2, #0xb44
+a170 adrp x3, #0x259000
+a174 add x3, x3, #0xbe0
+a178 bl #0x42e3c
+a17c adrp x0, #0x1fe000
+a180 add x0, x0, #0x870
+
+a4b0 adrp x0, #0x1fe000
+a4b4 add x0, x0, #0xa98
+a4b8 bl #0x42d8c
+a4bc adrp x8, #0x1fe000
+a4c0 ldr x1, [x8, #0x4d8]
+a4c4 adrp x2, #0x2a000
+a4c8 add x2, x2, #0xb44
+a4cc adrp x3, #0x259000
+a4d0 add x3, x3, #0xbe0
+a4d4 bl #0x195a14
+a4d8 adrp x0, #0x1fe000
+a4dc add x0, x0, #0x870
+
+57ad8 ldr d0, [x8]
+57adc fmov d1, #1.00000000
+57ae0 fadd d0, d0, d1
+57ae4 adrp x8, #0x1fe000
+57ae8 ldr x1, [x8, #0x3e8]
+57aec bl #0x19611c
+57af0 ldr x21, [x23, #0x150]
+57af4 cmp x21, #0
+57af8 cset w8, eq
+57afc str w8, [sp, #0xa4]
+57b00 ldr x9, [x22, #0x20]
+57b04 ldr x8, [x9, w8, uxtw #3]
+
+586a0 stur w8, [x29, #-0xfc]
+586a4 ldr x9, [x24, #0x4f0]
+586a8 ldr x8, [x9, w8, uxtw #3]
+586ac adrp x9, #0x1fe000
+586b0 ldr x27, [x9, #0x508]
+586b4 br x8
+586b8 ldr x8, [x22, #0x10]
+586bc ldr x8, [x8]
+586c0 cmp x8, x21
+586c4 cset w8, eq
+586c8 str w8, [x19, #0x5a4]
+586cc ldr x9, [x24, #0x4d0]
+
+59280 mov x29, x29
+59284 bl #0x196158
+59288 mov x22, x0
+5928c adrp x8, #0x1fd000
+59290 ldr x1, [x8, #0xfb0]
+59294 bl #0xacc64
+59298 mov x29, x29
+5929c bl #0x196158
+592a0 mov x21, x0
+592a4 adrp x8, #0x216000
+592a8 ldr w8, [x8, #0x19c]
+592ac adrp x9, #0x216000
+
+990d4 ldr x8, [x26, #0x280]
+990d8 ldr x8, [x8, w23, uxtw #3]
+990dc br x8
+990e0 adrp x8, #0x1fd000
+990e4 ldr x1, [x8, #0xfb0]
+990e8 mov x0, x23
+990ec bl #0x19611c
+990f0 mov x29, x29
+990f4 bl #0x196158
+990f8 mov x24, x0
+990fc adrp x8, #0x219000
+99100 ldr w8, [x8, #0xac]
+
+9d7dc mov x0, x22
+9d7e0 bl #0x196128
+9d7e4 b #0x9dbc0
+9d7e8 adrp x8, #0x1fe000
+9d7ec ldr x1, [x8, #0x508]
+9d7f0 mov x0, x23
+9d7f4 bl #0x19611c
+9d7f8 mov x29, x29
+9d7fc bl #0x196158
+9d800 mov x20, x0
+9d804 adrp x8, #0x219000
+9d808 ldr w8, [x8, #0x3fc]

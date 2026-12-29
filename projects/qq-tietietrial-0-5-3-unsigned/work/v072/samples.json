@@ -1,0 +1,30 @@
+[
+ {
+  "pack": "00 传图测试",
+  "name": "01 蓝色静图.png",
+  "id": "p1_0",
+  "frames": 1,
+  "sha256": "efb6cf5543648c501f536a9fa1d3616aeda79b0f321994718d4ea5c1643f35bf"
+ },
+ {
+  "pack": "00 传图测试",
+  "name": "02 跳跳动图.gif",
+  "id": "p1_1",
+  "frames": 16,
+  "sha256": "2291dc2cd5b5021c18a001f744aef5de19c98d1202570a819a83ec587818bad6"
+ },
+ {
+  "pack": "00 传图测试",
+  "name": "03 粉色静图.jpg",
+  "id": "p1_2",
+  "frames": 1,
+  "sha256": "136090ffa8c284efd6bd29a7b20dbb24a87365cf0bfd9a4ee237532872860232"
+ },
+ {
+  "pack": "00 传图测试",
+  "name": "04 绿色静图.webp",
+  "id": "p1_3",
+  "frames": 1,
+  "sha256": "4c0fa08d3c834f02eb533b11ccbb4c21d48e91aa5adf4e505c41494cdc1972a7"
+ }
+]

@@ -1,0 +1,6 @@
+Embedded sample scan and seed: 40 files
+Byte-for-byte ARM64 image replies for all 40 bundled PNG/GIF/JPEG/WebP assets, including animation.
+Folder import 导入 5 张，跳过 3 项
+Folder reload 导入 0 张，跳过 8 项
+PASS: compiled ARM64 scan, import, duplicate detection, 45 image responses including three-part PNG, E01-E06 and recovery.
+Mocked Objective-C runtime, Foundation, queues and WKWebView. No live iOS or QQ.

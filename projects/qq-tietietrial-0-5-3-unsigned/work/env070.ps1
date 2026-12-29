@@ -1,0 +1,10 @@
+$prev = 'C:/Users/ARCHIVE_USER/Documents/Codex/2026-12-29/ios16-1-1-iphone-ipad-qq'
+$env:PYTHONUTF8='1'
+$env:PYTHONIOENCODING='utf-8'
+[Console]::OutputEncoding=[System.Text.Encoding]::UTF8
+$env:TIETIE_TOOLS="$prev/work/iosbuild"
+$env:LLD="$prev/work/Probe021/rust-lld.exe"
+$env:TRIAL_IPA="$prev/outputs/TieTieTrial-0.5.3-unsigned.ipa"
+$env:NODE_PATH="$prev/work/node_modules"
+$env:PLAYWRIGHT_BROWSERS_PATH="$prev/work/browsers"
+$env:PYTHONPATH="$PWD/work;$PWD/work/pydeps;$prev/work/diag"

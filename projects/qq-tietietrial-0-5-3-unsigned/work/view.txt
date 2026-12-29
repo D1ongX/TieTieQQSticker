@@ -1,0 +1,1106 @@
+--- 0x10021cbbc 0xd8
+10021cbbc stp    x24, x23, [sp, #-0x40]!          
+10021cbc0 stp    x22, x21, [sp, #0x10]            
+10021cbc4 stp    x20, x19, [sp, #0x20]            
+10021cbc8 stp    x29, x30, [sp, #0x30]            
+10021cbcc add    x29, sp, #0x30                   
+10021cbd0 mov    x19, x0                          
+10021cbd4 adrp   x8, #0x11372d000                 
+10021cbd8 ldr    x20, [x8, #0xb68]                cls:_TtC10MsgManager15PicDataSendTask
+10021cbdc adrp   x8, #0x116521000                 
+10021cbe0 add    x8, x8, #0x64                    __const
+10021cbe4 ldr    w21, [x8]                        __const
+10021cbe8 mov    x0, x2                           
+10021cbec bl     #0x107cdc784                     
+10021cbf0 mov    x22, x0                          
+10021cbf4 mov    x0, x19                          
+10021cbf8 bl     #0x107c1f1dc                     
+10021cbfc mov    x29, x29                         
+10021cc00 bl     #0x107cdc77c                     
+10021cc04 mov    x19, x0                          
+10021cc08 bl     #0x107c1a168                     
+10021cc0c mov    x29, x29                         
+10021cc10 bl     #0x107cdc77c                     
+10021cc14 mov    x23, x0                          
+10021cc18 fmov   d0, xzr                          
+10021cc1c mov    x0, x20                          
+10021cc20 mov    x2, x22                          
+10021cc24 mov    x3, x21                          
+10021cc28 mov    x4, x23                          
+10021cc2c bl     #0x107ca7bb0                     
+10021cc30 mov    x29, x29                         
+10021cc34 bl     #0x107cdc77c                     
+10021cc38 mov    x20, x0                          
+10021cc3c mov    x0, x22                          
+10021cc40 bl     #0x107cdc780                     
+10021cc44 mov    x0, x23                          
+10021cc48 bl     #0x107cdc780                     
+10021cc4c mov    x0, x19                          
+10021cc50 bl     #0x107cdc780                     
+10021cc54 adrp   x8, #0x11372d000                 
+10021cc58 ldr    x0, [x8, #0xb78]                 cls:_TtC10MsgManager22AIOAsyncMsgSendManager
+10021cc5c bl     #0x107c9dbb4                     
+10021cc60 mov    x29, x29                         
+10021cc64 bl     #0x107cdc77c                     
+10021cc68 mov    x19, x0                          
+10021cc6c mov    x2, x20                          
+10021cc70 bl     #0x107ca4210                     
+10021cc74 mov    x0, x19                          
+10021cc78 bl     #0x107cdc780                     
+10021cc7c mov    x0, x20                          
+10021cc80 ldp    x29, x30, [sp, #0x30]            
+10021cc84 ldp    x20, x19, [sp, #0x20]            
+10021cc88 ldp    x22, x21, [sp, #0x10]            
+10021cc8c ldp    x24, x23, [sp], #0x40            
+10021cc90 b      #0x107cdc780                     
+--- 0x10021f184 0x158
+10021f184 stp    x24, x23, [sp, #-0x40]!          
+10021f188 stp    x22, x21, [sp, #0x10]            
+10021f18c stp    x20, x19, [sp, #0x20]            
+10021f190 stp    x29, x30, [sp, #0x30]            
+10021f194 add    x29, sp, #0x30                   
+10021f198 mov    x19, x2                          
+10021f19c mov    x20, x0                          
+10021f1a0 adrp   x8, #0x11372d000                 
+10021f1a4 ldr    x22, [x8, #0x870]                cls:CIMEngine
+10021f1a8 mov    x0, x3                           
+10021f1ac bl     #0x107cdc784                     
+10021f1b0 mov    x21, x0                          
+10021f1b4 mov    x0, x19                          
+10021f1b8 bl     #0x107cdc784                     
+10021f1bc mov    x19, x0                          
+10021f1c0 mov    x0, x22                          
+10021f1c4 bl     #0x107c0b6e8                     
+10021f1c8 mov    x29, x29                         
+10021f1cc bl     #0x107cdc77c                     
+10021f1d0 mov    x22, x0                          
+10021f1d4 bl     #0x107c0b7fc                     
+10021f1d8 sxtw   x2, w0                           
+10021f1dc mov    x0, x21                          
+10021f1e0 bl     #0x107c93e6c                     
+10021f1e4 mov    x0, x22                          
+10021f1e8 bl     #0x107cdc780                     
+10021f1ec adrp   x8, #0x11372c000                 
+10021f1f0 ldr    x0, [x8, #0xe68]                 cls:QRouter
+10021f1f4 adrp   x8, #0x113724000                 
+10021f1f8 ldr    x2, [x8, #0xa98]                 __objc_protorefs
+10021f1fc bl     #0x107c4020c                     
+10021f200 bl     #0x107c9dc54                     
+10021f204 mov    x29, x29                         
+10021f208 bl     #0x107cdc77c                     
+10021f20c mov    x22, x0                          
+10021f210 mov    x2, x21                          
+10021f214 bl     #0x107c10704                     
+10021f218 mov    x0, x22                          
+10021f21c bl     #0x107cdc780                     
+10021f220 adrp   x8, #0x11372d000                 
+10021f224 ldr    x22, [x8, #0xb68]                cls:_TtC10MsgManager15PicDataSendTask
+10021f228 mov    x0, x21                          
+10021f22c bl     #0x107c1616c                     
+10021f230 mov    x23, x0                          
+10021f234 mov    x0, x21                          
+10021f238 bl     #0x107cdc780                     
+10021f23c mov    x0, x20                          
+10021f240 bl     #0x107c1f1dc                     
+10021f244 mov    x29, x29                         
+10021f248 bl     #0x107cdc77c                     
+10021f24c mov    x20, x0                          
+10021f250 bl     #0x107c1a168                     
+10021f254 mov    x29, x29                         
+10021f258 bl     #0x107cdc77c                     
+10021f25c mov    x21, x0                          
+10021f260 fmov   d0, xzr                          
+10021f264 mov    x0, x22                          
+10021f268 mov    x2, x19                          
+10021f26c mov    x3, x23                          
+10021f270 mov    x4, x21                          
+10021f274 bl     #0x107ca7bb0                     
+10021f278 mov    x29, x29                         
+10021f27c bl     #0x107cdc77c                     
+10021f280 mov    x22, x0                          
+10021f284 mov    x0, x19                          
+10021f288 bl     #0x107cdc780                     
+10021f28c mov    x0, x21                          
+10021f290 bl     #0x107cdc780                     
+10021f294 mov    x0, x20                          
+10021f298 bl     #0x107cdc780                     
+10021f29c adrp   x8, #0x11372d000                 
+10021f2a0 ldr    x0, [x8, #0xb78]                 cls:_TtC10MsgManager22AIOAsyncMsgSendManager
+10021f2a4 bl     #0x107c9dbb4                     
+10021f2a8 mov    x29, x29                         
+10021f2ac bl     #0x107cdc77c                     
+10021f2b0 mov    x19, x0                          
+10021f2b4 mov    x2, x22                          
+10021f2b8 bl     #0x107ca4210                     
+10021f2bc mov    x0, x19                          
+10021f2c0 bl     #0x107cdc780                     
+10021f2c4 mov    x0, x22                          
+10021f2c8 ldp    x29, x30, [sp, #0x30]            
+10021f2cc ldp    x20, x19, [sp, #0x20]            
+10021f2d0 ldp    x22, x21, [sp, #0x10]            
+10021f2d4 ldp    x24, x23, [sp], #0x40            
+10021f2d8 b      #0x107cdc780                     
+--- 0x106bf3e8c 0x6fc
+106bf3e8c adrp   x3, #0x106bf3000                 
+106bf3e90 add    x3, x3, #0x6a8                   
+106bf3e94 b      #0x106bf3108                     
+106bf3e98 sub    sp, sp, #0x1d0                   
+106bf3e9c stp    x28, x27, [sp, #0x170]           
+106bf3ea0 stp    x26, x25, [sp, #0x180]           
+106bf3ea4 stp    x24, x23, [sp, #0x190]           
+106bf3ea8 stp    x22, x21, [sp, #0x1a0]           
+106bf3eac stp    x20, x19, [sp, #0x1b0]           
+106bf3eb0 stp    x29, x30, [sp, #0x1c0]           
+106bf3eb4 add    x29, sp, #0x1c0                  
+106bf3eb8 stp    x0, x1, [sp, #8]                 
+106bf3ebc str    x20, [sp, #0x18]                 
+106bf3ec0 bl     #0x106beec3c                     
+106bf3ec4 mov    x24, x0                          
+106bf3ec8 mov    x21, x1                          
+106bf3ecc mov    x0, x1                           
+106bf3ed0 bl     #0x107cdd93c                     
+106bf3ed4 sub    x8, x29, #0xb8                   
+106bf3ed8 mov    x0, x24                          
+106bf3edc mov    x1, x21                          
+106bf3ee0 bl     #0x106bf673c                     
+106bf3ee4 adrp   x2, #0x1141ec000                 
+106bf3ee8 add    x2, x2, #0xd48                   __data
+106bf3eec sub    x0, x29, #0xb8                   
+106bf3ef0 sub    x1, x29, #0x88                   
+106bf3ef4 bl     #0x106bf6644                     
+106bf3ef8 ldur   x20, [x29, #-0x60]               
+106bf3efc stp    x21, x24, [sp, #0x38]            
+106bf3f00 cbz    x20, #0x106bf3fd4                
+106bf3f04 adrp   x27, #0x11419e000                
+106bf3f08 add    x27, x27, #0x910                 __data
+106bf3f0c adrp   x28, #0x11372c000                
+106bf3f10 add    x28, x28, #0xd68                 cls:*
+106bf3f14 adrp   x25, #0x1135f7000                
+106bf3f18 ldp    x21, x24, [sp, #0x38]            
+106bf3f1c adrp   x22, #0x1141ec000                
+106bf3f20 add    x22, x22, #0xd48                 __data
+106bf3f24 ldp    x23, x19, [x29, #-0x88]          
+106bf3f28 ldur   x26, [x29, #-0x68]               
+106bf3f2c sub    x0, x29, #0xb8                   
+106bf3f30 bl     #0x10519ae98                     
+106bf3f34 ubfx   x8, x20, #0x38, #4               
+106bf3f38 and    x9, x26, #0xffffffffffff         
+106bf3f3c tst    x20, #0x2000000000000000         
+106bf3f40 csel   x8, x9, x8, eq                   
+106bf3f44 cbz    x8, #0x106bf3fd4                 
+106bf3f48 mov    x0, #0                           
+106bf3f4c mov    x1, x27                          
+106bf3f50 mov    x2, x28                          
+106bf3f54 bl     #0x106bcc000                     
+106bf3f58 mov    x20, x0                          
+106bf3f5c mov    x0, x24                          
+106bf3f60 mov    x1, x21                          
+106bf3f64 bl     #0x106bf41c0                     
+106bf3f68 mov    x20, x0                          
+106bf3f6c mov    x0, #0xe55b                      
+106bf3f70 movk   x0, #0xbe9b, lsl #16             
+106bf3f74 movk   x0, #0x89e7, lsl #32             
+106bf3f78 movk   x0, #0x5d87, lsl #48             
+106bf3f7c mov    x1, #-0x5800000000000000         
+106bf3f80 bl     #0x107cdd988                     
+106bf3f84 mov    x21, x0                          
+106bf3f88 ldr    x1, [x25, #0x2c8]                replaceCharactersInRange:withString:
+106bf3f8c mov    x0, x20                          
+106bf3f90 mov    x2, x23                          
+106bf3f94 mov    x3, x19                          
+106bf3f98 mov    x4, x21                          
+106bf3f9c bl     #0x107cdd19c                     
+106bf3fa0 bl     #0x104155fd4                     
+106bf3fa4 mov    x0, x20                          
+106bf3fa8 bl     #0x107cddd44                     
+106bf3fac mov    x24, x0                          
+106bf3fb0 mov    x21, x1                          
+106bf3fb4 sub    x8, x29, #0xb8                   
+106bf3fb8 bl     #0x106bf673c                     
+106bf3fbc sub    x0, x29, #0xb8                   
+106bf3fc0 sub    x1, x29, #0x88                   
+106bf3fc4 mov    x2, x22                          
+106bf3fc8 bl     #0x106bf6644                     
+106bf3fcc ldur   x20, [x29, #-0x60]               
+106bf3fd0 cbnz   x20, #0x106bf3f24                
+106bf3fd4 mov    x28, #0x11                       
+106bf3fd8 movk   x28, #0xd000, lsl #48            
+106bf3fdc adrp   x0, #0x114171000                 
+106bf3fe0 add    x0, x0, #0xba0                   __data
+106bf3fe4 bl     #0x1042234d4                     
+106bf3fe8 mov    x27, x0                          
+106bf3fec add    x1, sp, #0xc8                    
+106bf3ff0 bl     #0x107cdda00                     
+106bf3ff4 adrp   x8, #0x10fa4d000                 
+106bf3ff8 ldr    q0, [x8, #0x530]                 
+106bf3ffc str    q0, [sp, #0x20]                  
+106bf4000 str    q0, [x0, #0x10]                  
+106bf4004 adrp   x8, #0x1155cd000                 
+106bf4008 add    x8, x8, #0x730                   aio.defaultstring
+106bf400c sub    x8, x8, #0x20                    
+106bf4010 orr    x8, x8, #0x8000000000000000      
+106bf4014 stp    x28, x8, [x0, #0x20]             
+106bf4018 ldr    x9, [sp, #0x40]                  
+106bf401c ldr    x8, [sp, #0x38]                  
+106bf4020 stp    x9, x8, [x0, #0x30]              
+106bf4024 adrp   x19, #0x11023e000                
+106bf4028 ldr    x19, [x19, #0xa28]               __got
+106bf402c adrp   x22, #0x11023e000                
+106bf4030 ldr    x22, [x22, #0xa38]               __got
+106bf4034 bl     #0x106bf69f0                     
+106bf4038 mov    x25, x0                          
+106bf403c ldp    x0, x1, [sp, #8]                 
+106bf4040 ldr    x20, [sp, #0x18]                 
+106bf4044 bl     #0x106bf0d48                     
+106bf4048 bl     #0x106beec3c                     
+106bf404c mov    x20, x0                          
+106bf4050 mov    x23, x1                          
+106bf4054 add    x1, sp, #0x88                    
+106bf4058 mov    x0, x27                          
+106bf405c bl     #0x107cdda00                     
+106bf4060 ldr    q0, [sp, #0x20]                  
+106bf4064 str    q0, [x0, #0x10]                  
+106bf4068 adrp   x8, #0x115418000                 
+106bf406c add    x8, x8, #0xae0                   aio.encodedstring
+106bf4070 sub    x8, x8, #0x20                    
+106bf4074 orr    x8, x8, #0x8000000000000000      
+106bf4078 stp    x28, x8, [x0, #0x20]             
+106bf407c stp    x20, x23, [x0, #0x30]            
+106bf4080 bl     #0x106bf69f0                     
+106bf4084 mov    x19, x0                          
+106bf4088 ldr    x8, [x0, #0x10]                  __data
+106bf408c cbz    x8, #0x106bf4194                 
+106bf4090 adrp   x8, #0x11372d000                 
+106bf4094 ldr    x0, [x8, #0x5d8]                 cls:*
+106bf4098 bl     #0x107cdce54                     
+106bf409c adrp   x8, #0x113529000                 
+106bf40a0 ldr    x1, [x8, #0xc38]                 generalPasteboard
+106bf40a4 bl     #0x107cdd19c                     
+106bf40a8 mov    x29, x29                         
+106bf40ac bl     #0x107cdc77c                     
+106bf40b0 mov    x20, x0                          
+106bf40b4 add    x1, sp, #0x48                    
+106bf40b8 mov    x0, x27                          
+106bf40bc bl     #0x107cdda00                     
+106bf40c0 ldr    q0, [sp, #0x20]                  
+106bf40c4 str    q0, [x0, #0x10]                  
+106bf40c8 add    x8, x28, #5                      __objc_protorefs
+106bf40cc adrp   x9, #0x1153cf000                 
+106bf40d0 add    x9, x9, #0x7b0                   public.utf8-plain-text
+106bf40d4 bl     #0x106bf69a4                     
+106bf40d8 stp    x8, x9, [x0, #0x20]              
+106bf40dc stp    x24, x21, [x0, #0x30]            
+106bf40e0 adrp   x1, #0x11023e000                 
+106bf40e4 ldr    x1, [x1, #0xa28]                 __got
+106bf40e8 adrp   x3, #0x11023e000                 
+106bf40ec ldr    x3, [x3, #0xa38]                 __got
+106bf40f0 mov    x2, x1                           
+106bf40f4 bl     #0x107cddfe8                     
+106bf40f8 mov    x21, x0                          
+106bf40fc adrp   x0, #0x114174000                 
+106bf4100 add    x0, x0, #0x178                   __data
+106bf4104 bl     #0x1042234d4                     
+106bf4108 mov    w1, #0x38                        
+106bf410c bl     #0x106bc87e0                     
+106bf4110 mov    x22, x0                          
+106bf4114 adrp   x8, #0x10fa54000                 
+106bf4118 ldr    q0, [x8, #0x350]                 
+106bf411c str    q0, [x0, #0x10]                  
+106bf4120 mov    x0, x21                          
+106bf4124 bl     #0x10439b140                     
+106bf4128 mov    x23, x0                          
+106bf412c bl     #0x106bd9e9c                     
+106bf4130 str    x23, [x22, #0x20]                
+106bf4134 mov    x0, x25                          
+106bf4138 bl     #0x10439b140                     
+106bf413c mov    x21, x0                          
+106bf4140 bl     #0x106bcae6c                     
+106bf4144 str    x21, [x22, #0x28]                
+106bf4148 mov    x0, x19                          
+106bf414c bl     #0x10439b140                     
+106bf4150 mov    x21, x0                          
+106bf4154 bl     #0x106bc870c                     
+106bf4158 str    x21, [x22, #0x30]                
+106bf415c adrp   x0, #0x11416f000                 
+106bf4160 add    x0, x0, #0x18                    __data
+106bf4164 bl     #0x1042234d4                     
+106bf4168 mov    x1, x0                           
+106bf416c mov    x0, x22                          
+106bf4170 bl     #0x107cdd9cc                     
+106bf4174 mov    x19, x0                          
+106bf4178 bl     #0x106bd553c                     
+106bf417c adrp   x8, #0x113654000                 
+106bf4180 ldr    x1, [x8, #0xfd8]                 setItems:
+106bf4184 bl     #0x106bd54ac                     
+106bf4188 bl     #0x104155fcc                     
+106bf418c bl     #0x104155ff4                     
+106bf4190 b      #0x106bf41a0                     
+106bf4194 bl     #0x106bc870c                     
+106bf4198 bl     #0x106bcae6c                     
+106bf419c bl     #0x106bd9e9c                     
+106bf41a0 ldp    x29, x30, [sp, #0x1c0]           
+106bf41a4 ldp    x20, x19, [sp, #0x1b0]           
+106bf41a8 ldp    x22, x21, [sp, #0x1a0]           
+106bf41ac ldp    x24, x23, [sp, #0x190]           
+106bf41b0 ldp    x26, x25, [sp, #0x180]           
+106bf41b4 ldp    x28, x27, [sp, #0x170]           
+106bf41b8 add    sp, sp, #0x1d0                   
+106bf41bc ret                                     
+106bf41c0 stp    x22, x21, [sp, #-0x30]!          
+106bf41c4 stp    x20, x19, [sp, #0x10]            
+106bf41c8 stp    x29, x30, [sp, #0x20]            
+106bf41cc add    x29, sp, #0x20                   
+106bf41d0 mov    x19, x1                          
+106bf41d4 mov    x21, x0                          
+106bf41d8 mov    x0, x20                          
+106bf41dc bl     #0x107cdda9c                     
+106bf41e0 bl     #0x107cdd934                     
+106bf41e4 mov    x20, x0                          
+106bf41e8 mov    x0, x21                          
+106bf41ec mov    x1, x19                          
+106bf41f0 bl     #0x107cdd988                     
+106bf41f4 mov    x21, x0                          
+106bf41f8 mov    x0, x19                          
+106bf41fc bl     #0x107cdd940                     
+106bf4200 adrp   x8, #0x113565000                 
+106bf4204 ldr    x1, [x8, #0x9d0]                 initWithString:
+106bf4208 mov    x0, x20                          
+106bf420c mov    x2, x21                          
+106bf4210 bl     #0x107cdd19c                     
+106bf4214 mov    x19, x0                          
+106bf4218 mov    x0, x21                          
+106bf421c bl     #0x107cdc780                     
+106bf4220 mov    x0, x19                          
+106bf4224 ldp    x29, x30, [sp, #0x20]            
+106bf4228 ldp    x20, x19, [sp, #0x10]            
+106bf422c ldp    x22, x21, [sp], #0x30            
+106bf4230 ret                                     
+106bf4234 sub    sp, sp, #0x80                    
+106bf4238 stp    x28, x27, [sp, #0x20]            
+106bf423c stp    x26, x25, [sp, #0x30]            
+106bf4240 stp    x24, x23, [sp, #0x40]            
+106bf4244 stp    x22, x21, [sp, #0x50]            
+106bf4248 stp    x20, x19, [sp, #0x60]            
+106bf424c stp    x29, x30, [sp, #0x70]            
+106bf4250 add    x29, sp, #0x70                   
+106bf4254 mov    x24, x5                          
+106bf4258 mov    x25, x4                          
+106bf425c mov    x26, x3                          
+106bf4260 mov    x27, x2                          
+106bf4264 bl     #0x106bf6b7c                     
+106bf4268 mov    x19, x8                          
+106bf426c bl     #0x107cddc70                     
+106bf4270 cmp    x0, #1                           
+106bf4274 b.lt   #0x106bf433c                     
+106bf4278 bl     #0x106bf68e8                     
+106bf427c cmp    x0, #1                           
+106bf4280 b.lt   #0x106bf433c                     
+106bf4284 bl     #0x106bf6a54                     
+106bf4288 cmp    x0, #1                           
+106bf428c b.lt   #0x106bf433c                     
+106bf4290 mov    x8, #-0x2000000000000000         
+106bf4294 stp    xzr, x8, [sp, #0x10]             
+106bf4298 add    x20, sp, #0x10                   
+106bf429c mov    w0, #0x10                        
+106bf42a0 bl     #0x107cdd970                     
+106bf42a4 ldr    x0, [sp, #0x18]                  
+106bf42a8 bl     #0x107cdd940                     
+106bf42ac mov    w8, #0x3f28                      
+106bf42b0 movk   w8, #0x3d3c, lsl #16             
+106bf42b4 mov    x9, #-0x1c00000000000000         
+106bf42b8 stp    x8, x9, [sp, #0x10]              
+106bf42bc add    x20, sp, #0x10                   
+106bf42c0 mov    x0, x27                          
+106bf42c4 mov    x1, x26                          
+106bf42c8 bl     #0x107cdd978                     
+106bf42cc add    x20, sp, #0x10                   
+106bf42d0 mov    x0, #0x2e29                      
+106bf42d4 movk   x0, #0x3f2a, lsl #16             
+106bf42d8 movk   x0, #0x3f28, lsl #32             
+106bf42dc movk   x0, #0x3d, lsl #48               
+106bf42e0 mov    x1, #-0x1900000000000000         
+106bf42e4 bl     #0x107cdd978                     
+106bf42e8 add    x20, sp, #0x10                   
+106bf42ec mov    x0, x25                          
+106bf42f0 mov    x1, x24                          
+106bf42f4 bl     #0x107cdd978                     
+106bf42f8 add    x20, sp, #0x10                   
+106bf42fc mov    w0, #0x29                        
+106bf4300 mov    x1, #-0x1f00000000000000         
+106bf4304 bl     #0x107cdd978                     
+106bf4308 ldp    x20, x21, [sp, #0x10]            
+106bf430c adrp   x8, #0x11372d000                 
+106bf4310 ldr    x0, [x8, #0xd40]                 cls:*
+106bf4314 bl     #0x107cdd934                     
+106bf4318 mov    x3, x0                           
+106bf431c bl     #0x105e19f7c                     
+106bf4320 mov    x2, #0                           
+106bf4324 mov    x20, x3                          
+106bf4328 mov    x21, #0                          
+106bf432c bl     #0x10446c430                     
+106bf4330 cbz    x21, #0x106bf4380                
+106bf4334 mov    x0, x21                          
+106bf4338 bl     #0x107cddb24                     
+106bf433c mov    x28, #0                          
+106bf4340 mov    x27, #0                          
+106bf4344 mov    x24, #0                          
+106bf4348 mov    x25, #0                          
+106bf434c mov    x22, #0                          
+106bf4350 mov    x23, #0                          
+106bf4354 stp    x28, x27, [x19]                  
+106bf4358 stp    x24, x25, [x19, #0x10]           
+106bf435c stp    x22, x23, [x19, #0x20]           
+106bf4360 ldp    x29, x30, [sp, #0x70]            
+106bf4364 ldp    x20, x19, [sp, #0x60]            
+106bf4368 ldp    x22, x21, [sp, #0x50]            
+106bf436c ldp    x24, x23, [sp, #0x40]            
+106bf4370 ldp    x26, x25, [sp, #0x30]            
+106bf4374 ldp    x28, x27, [sp, #0x20]            
+106bf4378 add    sp, sp, #0x80                    
+106bf437c ret                                     
+106bf4380 mov    x20, x0                          
+106bf4384 cbz    x0, #0x106bf433c                 
+106bf4388 bl     #0x106bf6bfc                     
+106bf438c mov    x21, x0                          
+106bf4390 mov    x0, x22                          
+106bf4394 bl     #0x107cdd93c                     
+106bf4398 mov    x0, x23                          
+106bf439c mov    x1, x22                          
+106bf43a0 bl     #0x107cde24c                     
+106bf43a4 mov    x28, x0                          
+106bf43a8 bl     #0x106bd553c                     
+106bf43ac adrp   x8, #0x11359b000                 
+106bf43b0 ldr    x1, [x8, #0x978]                 matchesInString:options:range:
+106bf43b4 str    x20, [sp]                        
+106bf43b8 mov    x0, x20                          
+106bf43bc mov    x2, x21                          
+106bf43c0 mov    x3, #0                           
+106bf43c4 mov    x4, #0                           
+106bf43c8 mov    x5, x28                          
+106bf43cc bl     #0x107cdd19c                     
+106bf43d0 mov    x29, x29                         
+106bf43d4 bl     #0x107cdc77c                     
+106bf43d8 mov    x20, x0                          
+106bf43dc bl     #0x104155fd4                     
+106bf43e0 adrp   x1, #0x11417f000                 
+106bf43e4 add    x1, x1, #0xba0                   __data
+106bf43e8 adrp   x2, #0x11374d000                 
+106bf43ec add    x2, x2, #0xd48                   cls:*
+106bf43f0 bl     #0x106bd9eb4                     
+106bf43f4 mov    x1, x0                           
+106bf43f8 mov    x0, x20                          
+106bf43fc bl     #0x107cdd9d4                     
+106bf4400 mov    x28, x0                          
+106bf4404 bl     #0x104155fcc                     
+106bf4408 lsr    x8, x28, #0x3e                   
+106bf440c cbnz   x8, #0x106bf44f0                 
+106bf4410 and    x8, x28, #0xfffffffffffff8       
+106bf4414 ldr    x21, [x8, #0x10]                 marsReduce3Package116
+106bf4418 cbz    x21, #0x106bf4514                
+106bf441c ands   x20, x28, #-0x3fffffffffffffff   
+106bf4420 cset   w1, eq                           
+106bf4424 mov    x0, #0                           
+106bf4428 mov    x2, x28                          
+106bf442c bl     #0x106bdf0a4                     
+106bf4430 cbnz   x20, #0x106bf4524                
+106bf4434 ldr    x0, [x28, #0x20]                 __objc_protorefs
+106bf4438 bl     #0x107cdc784                     
+106bf443c mov    x20, x0                          
+106bf4440 bl     #0x106bf6704                     
+106bf4444 adrp   x21, #0x1135e6000                
+106bf4448 ldr    x1, [x21, #0xac8]                range
+106bf444c bl     #0x10582a754                     
+106bf4450 mov    x28, x0                          
+106bf4454 bl     #0x106bf68e8                     
+106bf4458 subs   x28, x28, x0                     
+106bf445c b.vs   #0x106bf4534                     
+106bf4460 ldr    x1, [x21, #0xac8]                range
+106bf4464 mov    x21, x20                         
+106bf4468 bl     #0x10582a754                     
+106bf446c mov    x20, x1                          
+106bf4470 bl     #0x106bf68e8                     
+106bf4474 adds   x20, x20, x0                     
+106bf4478 b.vs   #0x106bf4538                     
+106bf447c bl     #0x106bf6a54                     
+106bf4480 adds   x27, x20, x0                     
+106bf4484 b.vs   #0x106bf453c                     
+106bf4488 adrp   x26, #0x1135e6000                
+106bf448c bl     #0x106bf6a90                     
+106bf4490 mov    x24, x0                          
+106bf4494 mov    x25, x1                          
+106bf4498 bl     #0x106bf6bfc                     
+106bf449c mov    x20, x0                          
+106bf44a0 bl     #0x106bf6a90                     
+106bf44a4 mov    x2, x0                           
+106bf44a8 mov    x3, x1                           
+106bf44ac adrp   x8, #0x1136c1000                 
+106bf44b0 ldr    x1, [x8, #0xd10]                 substringWithRange:
+106bf44b4 mov    x0, x20                          
+106bf44b8 bl     #0x107cdd19c                     
+106bf44bc mov    x29, x29                         
+106bf44c0 bl     #0x107cdc77c                     
+106bf44c4 mov    x26, x0                          
+106bf44c8 bl     #0x104155fcc                     
+106bf44cc mov    x0, x26                          
+106bf44d0 bl     #0x107cdda0c                     
+106bf44d4 mov    x22, x0                          
+106bf44d8 mov    x23, x1                          
+106bf44dc ldr    x0, [sp]                         
+106bf44e0 bl     #0x107cdc780                     
+106bf44e4 bl     #0x104155fd4                     
+106bf44e8 bl     #0x104155ffc                     
+106bf44ec b      #0x106bf4354                     
+106bf44f0 and    x8, x28, #0xffffffffffffff8      
+106bf44f4 cmp    x28, #0                          
+106bf44f8 csel   x20, x8, x28, ge                 
+106bf44fc bl     #0x106bf68c0                     
+106bf4500 mov    x0, x20                          
+106bf4504 bl     #0x107cdd9dc                     
+106bf4508 mov    x21, x0                          
+106bf450c bl     #0x106bf6704                     
+106bf4510 cbnz   x21, #0x106bf441c                
+106bf4514 ldr    x0, [sp]                         
+106bf4518 bl     #0x107cdc780                     
+106bf451c bl     #0x106bf6704                     
+106bf4520 b      #0x106bf433c                     
+106bf4524 mov    x0, #0                           
+106bf4528 mov    x1, x28                          
+106bf452c bl     #0x1044610cc                     
+106bf4530 b      #0x106bf443c                     
+106bf4534 brk    #1                               
+106bf4538 brk    #1                               
+106bf453c brk    #1                               
+106bf4540 sub    sp, sp, #0x30                    
+106bf4544 stp    x20, x19, [sp, #0x10]            
+106bf4548 stp    x29, x30, [sp, #0x20]            
+106bf454c add    x29, sp, #0x20                   
+106bf4550 bl     #0x106bf5d74                     
+106bf4554 stp    x20, x0, [sp]                    
+106bf4558 adrp   x8, #0x1134bf000                 
+106bf455c ldr    x1, [x8, #0xc28]                 becomeFirstResponder
+106bf4560 mov    x0, sp                           
+106bf4564 bl     #0x107cdc79c                     
+106bf4568 mov    x19, x0                          
+106bf456c cbz    w0, #0x106bf4574                 
+106bf4570 bl     #0x106bf47a8                     
+106bf4574 mov    x0, x19                          
+106bf4578 ldp    x29, x30, [sp, #0x20]            
+106bf457c ldp    x20, x19, [sp, #0x10]            
+106bf4580 add    sp, sp, #0x30                    
+106bf4584 ret                                     
+--- 0x106bfd7bc 0x750
+106bfd7bc adrp   x3, #0x106bfd000                 
+106bfd7c0 add    x3, x3, #0x4ec                   
+106bfd7c4 b      #0x106bfd3f0                     
+106bfd7c8 stp    x22, x21, [sp, #-0x30]!          
+106bfd7cc stp    x20, x19, [sp, #0x10]            
+106bfd7d0 stp    x29, x30, [sp, #0x20]            
+106bfd7d4 add    x29, sp, #0x20                   
+106bfd7d8 mov    x19, x0                          
+106bfd7dc adrp   x1, #0x1141bd000                 
+106bfd7e0 add    x1, x1, #0xb28                   __data
+106bfd7e4 adrp   x2, #0x11372e000                 
+106bfd7e8 add    x2, x2, #0x170                   cls:*
+106bfd7ec mov    x0, #0                           
+106bfd7f0 bl     #0x106bcc000                     
+106bfd7f4 mov    x1, x0                           
+106bfd7f8 mov    x0, x19                          
+106bfd7fc bl     #0x107cdd9cc                     
+106bfd800 mov    x21, x0                          
+106bfd804 mov    x0, x19                          
+106bfd808 bl     #0x107cdd940                     
+106bfd80c mov    x0, x20                          
+106bfd810 bl     #0x107cdda9c                     
+106bfd814 adrp   x8, #0x1135be000                 
+106bfd818 ldr    x1, [x8, #0x340]                 orPredicateWithSubpredicates:
+106bfd81c mov    x2, x21                          
+106bfd820 bl     #0x107cdd19c                     
+106bfd824 mov    x29, x29                         
+106bfd828 bl     #0x107cdc77c                     
+106bfd82c mov    x19, x0                          
+106bfd830 mov    x0, x21                          
+106bfd834 bl     #0x107cdc780                     
+106bfd838 mov    x0, x19                          
+106bfd83c ldp    x29, x30, [sp, #0x20]            
+106bfd840 ldp    x20, x19, [sp, #0x10]            
+106bfd844 ldp    x22, x21, [sp], #0x30            
+106bfd848 ret                                     
+106bfd84c ret                                     
+106bfd850 stp    x22, x21, [sp, #-0x30]!          
+106bfd854 stp    x20, x19, [sp, #0x10]            
+106bfd858 stp    x29, x30, [sp, #0x20]            
+106bfd85c add    x29, sp, #0x20                   
+106bfd860 mov    x19, x0                          
+106bfd864 mov    x0, x2                           
+106bfd868 bl     #0x107cdc784                     
+106bfd86c mov    x21, x0                          
+106bfd870 mov    x0, x19                          
+106bfd874 bl     #0x107cdc784                     
+106bfd878 mov    x20, x0                          
+106bfd87c bl     #0x106bf927c                     
+106bfd880 mov    x0, x21                          
+106bfd884 bl     #0x107cdc780                     
+106bfd888 mov    x0, x20                          
+106bfd88c ldp    x29, x30, [sp, #0x20]            
+106bfd890 ldp    x20, x19, [sp, #0x10]            
+106bfd894 ldp    x22, x21, [sp], #0x30            
+106bfd898 b      #0x107cdc780                     
+106bfd89c ret                                     
+106bfd8a0 stp    x22, x21, [sp, #-0x30]!          
+106bfd8a4 stp    x20, x19, [sp, #0x10]            
+106bfd8a8 stp    x29, x30, [sp, #0x20]            
+106bfd8ac add    x29, sp, #0x20                   
+106bfd8b0 mov    x19, x0                          
+106bfd8b4 mov    x0, x2                           
+106bfd8b8 bl     #0x107cdc784                     
+106bfd8bc mov    x21, x0                          
+106bfd8c0 mov    x0, x19                          
+106bfd8c4 bl     #0x107cdc784                     
+106bfd8c8 mov    x20, x0                          
+106bfd8cc bl     #0x106bf7ccc                     
+106bfd8d0 mov    x0, x21                          
+106bfd8d4 bl     #0x107cdc780                     
+106bfd8d8 mov    x0, x20                          
+106bfd8dc ldp    x29, x30, [sp, #0x20]            
+106bfd8e0 ldp    x20, x19, [sp, #0x10]            
+106bfd8e4 ldp    x22, x21, [sp], #0x30            
+106bfd8e8 b      #0x107cdc780                     
+106bfd8ec stp    x20, x19, [sp, #-0x20]!          
+106bfd8f0 stp    x29, x30, [sp, #0x10]            
+106bfd8f4 add    x29, sp, #0x10                   
+106bfd8f8 bl     #0x107cdc784                     
+106bfd8fc mov    x20, x0                          
+106bfd900 bl     #0x106bf92f0                     
+106bfd904 mov    x0, x20                          
+106bfd908 ldp    x29, x30, [sp, #0x10]            
+106bfd90c ldp    x20, x19, [sp], #0x20            
+106bfd910 b      #0x107cdc780                     
+106bfd914 stp    x20, x19, [sp, #-0x20]!          
+106bfd918 stp    x29, x30, [sp, #0x10]            
+106bfd91c add    x29, sp, #0x10                   
+106bfd920 bl     #0x107cdc784                     
+106bfd924 mov    x20, x0                          
+106bfd928 bl     #0x106bf9308                     
+106bfd92c mov    x0, x20                          
+106bfd930 ldp    x29, x30, [sp, #0x10]            
+106bfd934 ldp    x20, x19, [sp], #0x20            
+106bfd938 b      #0x107cdc780                     
+106bfd93c sub    sp, sp, #0x80                    
+106bfd940 stp    x28, x27, [sp, #0x20]            
+106bfd944 stp    x26, x25, [sp, #0x30]            
+106bfd948 stp    x24, x23, [sp, #0x40]            
+106bfd94c stp    x22, x21, [sp, #0x50]            
+106bfd950 stp    x20, x19, [sp, #0x60]            
+106bfd954 stp    x29, x30, [sp, #0x70]            
+106bfd958 add    x29, sp, #0x70                   
+106bfd95c mov    x19, x20                         
+106bfd960 mov    x27, #0x16                       
+106bfd964 movk   x27, #0xd000, lsl #48            
+106bfd968 ldr    x8, [x20]                        
+106bfd96c adrp   x25, #0x110241000                
+106bfd970 ldr    x25, [x25, #0xc50]               __got
+106bfd974 ldr    x9, [x25]                        __got
+106bfd978 and    x8, x9, x8                       
+106bfd97c ldr    x8, [x8, #0x390]                 orderByList
+106bfd980 blr    x8                               
+106bfd984 bl     #0x106bfed0c                     
+106bfd988 stp    x20, x0, [sp, #0x10]             
+106bfd98c adrp   x8, #0x1134bf000                 
+106bfd990 ldr    x1, [x8, #0xc28]                 becomeFirstResponder
+106bfd994 add    x0, sp, #0x10                    
+106bfd998 bl     #0x107cdc79c                     
+106bfd99c mov    x21, x0                          
+106bfd9a0 mov    x8, #-0x2000000000000000         
+106bfd9a4 stp    xzr, x8, [sp]                    
+106bfd9a8 mov    x20, sp                          
+106bfd9ac mov    w0, #0x28                        
+106bfd9b0 bl     #0x107cdd970                     
+106bfd9b4 ldr    x0, [sp, #8]                     
+106bfd9b8 bl     #0x107cdd940                     
+106bfd9bc adrp   x8, #0x1155cd000                 
+106bfd9c0 add    x8, x8, #0x840                   AIOInputTextView becomeFirstResponder:
+106bfd9c4 add    x9, x27, #0x10                   
+106bfd9c8 sub    x8, x8, #0x20                    
+106bfd9cc orr    x8, x8, #0x8000000000000000      
+106bfd9d0 stp    x9, x8, [sp]                     
+106bfd9d4 cmp    w21, #0                          
+106bfd9d8 mov    w8, #0x7274                      
+106bfd9dc movk   w8, #0x6575, lsl #16             
+106bfd9e0 mov    x9, #0x6166                      
+106bfd9e4 movk   x9, #0x736c, lsl #16             
+106bfd9e8 movk   x9, #0x65, lsl #32               
+106bfd9ec csel   x23, x8, x9, ne                  
+106bfd9f0 mov    x8, #-0x1b00000000000000         
+106bfd9f4 mov    x9, #-0x1c00000000000000         
+106bfd9f8 csel   x24, x9, x8, ne                  
+106bfd9fc mov    x0, #0                           
+106bfda00 bl     #0x106c018e0                     
+106bfda04 mov    x22, x0                          
+106bfda08 mov    x20, sp                          
+106bfda0c mov    x0, x23                          
+106bfda10 mov    x1, x24                          
+106bfda14 bl     #0x107cdd978                     
+106bfda18 bl     #0x106bdf5e4                     
+106bfda1c ldp    x1, x23, [sp]                    
+106bfda20 add    x3, x27, #0x5f                   
+106bfda24 adrp   x8, #0x1155cd000                 
+106bfda28 add    x8, x8, #0x870                   /tmp/cocoapods-tpod/cocoapods-AIOLib/AIOLib/AIOLib/Classess/ShortcutBarContainer/InputTextView/AIOIn
+106bfda2c sub    x28, x8, #0x20                   
+106bfda30 orr    x4, x28, #0x8000000000000000     
+106bfda34 adrp   x8, #0x1155cd000                 
+106bfda38 add    x8, x8, #0x8f0                   becomeFirstResponder()
+106bfda3c sub    x26, x8, #0x20                   
+106bfda40 orr    x6, x26, #0x8000000000000000     
+106bfda44 mov    x2, x23                          
+106bfda48 mov    x5, #0x16                        
+106bfda4c movk   x5, #0xd000, lsl #48             
+106bfda50 mov    w7, #0x2c1                       
+106bfda54 mov    x20, x22                         
+106bfda58 bl     #0x106c016d8                     
+106bfda5c bl     #0x106bd5544                     
+106bfda60 cbz    w21, #0x106bfda84                
+106bfda64 bl     #0x106bffc1c                     
+106bfda68 ldr    x9, [x8, #0x298]                 w.swift
+106bfda6c mov    x8, sp                           
+106bfda70 mov    x20, x19                         
+106bfda74 blr    x9                               
+106bfda78 mov    x0, sp                           
+106bfda7c bl     #0x106bf7fc4                     
+106bfda80 b      #0x106bfdb58                     
+106bfda84 adrp   x1, #0x114191000                 
+106bfda88 add    x1, x1, #0x388                   __data
+106bfda8c adrp   x2, #0x113731000                 
+106bfda90 add    x2, x2, #0x950                   cls:*
+106bfda94 bl     #0x106bd9eb4                     
+106bfda98 mov    x20, x0                          
+106bfda9c bl     #0x106c5a238                     
+106bfdaa0 cbz    x0, #0x106bfdb58                 
+106bfdaa4 mov    x23, x0                          
+106bfdaa8 mov    w8, #0x3a                        
+106bfdaac mov    x9, #-0x1f00000000000000         
+106bfdab0 stp    x8, x9, [sp]                     
+106bfdab4 adrp   x8, #0x1134fd000                 
+106bfdab8 ldr    x1, [x8, #0xa58]                 description
+106bfdabc bl     #0x107cdd19c                     
+106bfdac0 mov    x29, x29                         
+106bfdac4 bl     #0x107cdc77c                     
+106bfdac8 mov    x20, x0                          
+106bfdacc bl     #0x107cdda0c                     
+106bfdad0 mov    x24, x0                          
+106bfdad4 mov    x25, x1                          
+106bfdad8 bl     #0x104155fcc                     
+106bfdadc mov    x20, sp                          
+106bfdae0 mov    x0, x24                          
+106bfdae4 mov    x1, x25                          
+106bfdae8 bl     #0x107cdd978                     
+106bfdaec mov    x0, x25                          
+106bfdaf0 adrp   x25, #0x110241000                
+106bfdaf4 ldr    x25, [x25, #0xc50]               __got
+106bfdaf8 bl     #0x107cdd940                     
+106bfdafc ldp    x0, x24, [sp]                    
+106bfdb00 add    x8, x27, #0x23                   
+106bfdb04 adrp   x9, #0x1155cd000                 
+106bfdb08 add    x9, x9, #0x910                   AIOInputTextView becomeFirstResponder failed. current is 
+106bfdb0c sub    x9, x9, #0x20                    
+106bfdb10 orr    x9, x9, #0x8000000000000000      
+106bfdb14 stp    x8, x9, [sp]                     
+106bfdb18 mov    x20, sp                          
+106bfdb1c mov    x1, x24                          
+106bfdb20 bl     #0x107cdd978                     
+106bfdb24 bl     #0x106bdf5e4                     
+106bfdb28 ldp    x1, x24, [sp]                    
+106bfdb2c add    x3, x27, #0x5f                   
+106bfdb30 orr    x4, x28, #0x8000000000000000     
+106bfdb34 orr    x6, x26, #0x8000000000000000     
+106bfdb38 mov    x2, x24                          
+106bfdb3c mov    x5, #0x16                        
+106bfdb40 movk   x5, #0xd000, lsl #48             
+106bfdb44 mov    w7, #0x2c6                       
+106bfdb48 mov    x20, x22                         
+106bfdb4c bl     #0x106c016d8                     
+106bfdb50 bl     #0x106bdf5e4                     
+106bfdb54 bl     #0x104156004                     
+106bfdb58 bl     #0x106bffc1c                     
+106bfdb5c ldr    x8, [x8, #0x1e8]                 deleteVisitRecord:
+106bfdb60 mov    x0, #0                           
+106bfdb64 mov    x20, x19                         
+106bfdb68 blr    x8                               
+106bfdb6c mov    x0, x21                          
+106bfdb70 ldp    x29, x30, [sp, #0x70]            
+106bfdb74 ldp    x20, x19, [sp, #0x60]            
+106bfdb78 ldp    x22, x21, [sp, #0x50]            
+106bfdb7c ldp    x24, x23, [sp, #0x40]            
+106bfdb80 ldp    x26, x25, [sp, #0x30]            
+106bfdb84 ldp    x28, x27, [sp, #0x20]            
+106bfdb88 add    sp, sp, #0x80                    
+106bfdb8c ret                                     
+106bfdb90 stp    x20, x19, [sp, #-0x20]!          
+106bfdb94 stp    x29, x30, [sp, #0x10]            
+106bfdb98 add    x29, sp, #0x10                   
+106bfdb9c bl     #0x107cdc784                     
+106bfdba0 mov    x20, x0                          
+106bfdba4 bl     #0x106bfd93c                     
+106bfdba8 mov    x19, x0                          
+106bfdbac mov    x0, x20                          
+106bfdbb0 bl     #0x107cdc780                     
+106bfdbb4 and    w0, w19, #1                      
+106bfdbb8 ldp    x29, x30, [sp, #0x10]            
+106bfdbbc ldp    x20, x19, [sp], #0x20            
+106bfdbc0 ret                                     
+106bfdbc4 stp    x20, x19, [sp, #-0x20]!          
+106bfdbc8 stp    x29, x30, [sp, #0x10]            
+106bfdbcc add    x29, sp, #0x10                   
+106bfdbd0 bl     #0x107cdc784                     
+106bfdbd4 mov    x20, x0                          
+106bfdbd8 bl     #0x106bfdbf8                     
+106bfdbdc mov    x19, x0                          
+106bfdbe0 mov    x0, x20                          
+106bfdbe4 bl     #0x107cdc780                     
+106bfdbe8 and    w0, w19, #1                      
+106bfdbec ldp    x29, x30, [sp, #0x10]            
+106bfdbf0 ldp    x20, x19, [sp], #0x20            
+106bfdbf4 ret                                     
+106bfdbf8 sub    sp, sp, #0x30                    
+106bfdbfc stp    x29, x30, [sp, #0x20]            
+106bfdc00 add    x29, sp, #0x20                   
+106bfdc04 ldr    x8, [x20]                        
+106bfdc08 adrp   x9, #0x110241000                 
+106bfdc0c ldr    x9, [x9, #0xc50]                 __got
+106bfdc10 ldr    x9, [x9]                         __got
+106bfdc14 and    x8, x9, x8                       
+106bfdc18 ldr    x9, [x8, #0x298]                 deletedMsgByAIOModel:
+106bfdc1c sub    x8, x29, #8                      
+106bfdc20 blr    x9                               
+106bfdc24 sub    x0, x29, #8                      
+106bfdc28 bl     #0x106bf7fc4                     
+106bfdc2c bl     #0x106bfed0c                     
+106bfdc30 stp    x20, x0, [sp, #8]                
+106bfdc34 adrp   x8, #0x1134ca000                 
+106bfdc38 ldr    x1, [x8, #0x3a8]                 canBecomeFirstResponder
+106bfdc3c add    x0, sp, #8                       
+106bfdc40 bl     #0x107cdc79c                     
+106bfdc44 ldp    x29, x30, [sp, #0x20]            
+106bfdc48 add    sp, sp, #0x30                    
+106bfdc4c ret                                     
+106bfdc50 sub    sp, sp, #0x30                    
+106bfdc54 stp    x20, x19, [sp, #0x10]            
+106bfdc58 stp    x29, x30, [sp, #0x20]            
+106bfdc5c add    x29, sp, #0x20                   
+106bfdc60 adrp   x19, #0x113617000                
+106bfdc64 ldr    x1, [x19, #0x168]                selectedRange
+106bfdc68 bl     #0x10582a754                     
+106bfdc6c cmp    x1, #1                           
+106bfdc70 b.lt   #0x106bfdc8c                     
+106bfdc74 ldr    x1, [x19, #0x168]                selectedRange
+106bfdc78 bl     #0x10582a754                     
+106bfdc7c add    x2, x0, x1                       
+106bfdc80 adrp   x8, #0x113683000                 
+106bfdc84 ldr    x1, [x8, #0x758]                 setSelectedRange:
+106bfdc88 bl     #0x106bffe70                     
+106bfdc8c bl     #0x106bfed0c                     
+106bfdc90 stp    x20, x0, [sp]                    
+106bfdc94 adrp   x8, #0x113607000                 
+106bfdc98 ldr    x1, [x8, #0xb10]                 resignFirstResponder
+106bfdc9c mov    x0, sp                           
+106bfdca0 bl     #0x107cdc79c                     
+106bfdca4 ldp    x29, x30, [sp, #0x20]            
+106bfdca8 ldp    x20, x19, [sp, #0x10]            
+106bfdcac add    sp, sp, #0x30                    
+106bfdcb0 ret                                     
+106bfdcb4 stp    x20, x19, [sp, #-0x20]!          
+106bfdcb8 stp    x29, x30, [sp, #0x10]            
+106bfdcbc add    x29, sp, #0x10                   
+106bfdcc0 bl     #0x107cdc784                     
+106bfdcc4 mov    x20, x0                          
+106bfdcc8 bl     #0x106bfdc50                     
+106bfdccc mov    x19, x0                          
+106bfdcd0 mov    x0, x20                          
+106bfdcd4 bl     #0x107cdc780                     
+106bfdcd8 and    w0, w19, #1                      
+106bfdcdc ldp    x29, x30, [sp, #0x10]            
+106bfdce0 ldp    x20, x19, [sp], #0x20            
+106bfdce4 ret                                     
+106bfdce8 stp    x20, x19, [sp, #-0x20]!          
+106bfdcec stp    x29, x30, [sp, #0x10]            
+106bfdcf0 add    x29, sp, #0x10                   
+106bfdcf4 bl     #0x107cdc784                     
+106bfdcf8 mov    x20, x0                          
+106bfdcfc bl     #0x106bfdd1c                     
+106bfdd00 mov    x19, x0                          
+106bfdd04 mov    x0, x20                          
+106bfdd08 bl     #0x107cdc780                     
+106bfdd0c mov    x0, x19                          
+106bfdd10 ldp    x29, x30, [sp, #0x10]            
+106bfdd14 ldp    x20, x19, [sp], #0x20            
+106bfdd18 b      #0x107cdc798                     
+106bfdd1c sub    sp, sp, #0x20                    
+106bfdd20 stp    x29, x30, [sp, #0x10]            
+106bfdd24 add    x29, sp, #0x10                   
+106bfdd28 ldr    x8, [x20]                        
+106bfdd2c adrp   x9, #0x110241000                 
+106bfdd30 ldr    x9, [x9, #0xc50]                 __got
+106bfdd34 ldr    x9, [x9]                         __got
+106bfdd38 bl     #0x106bffcc4                     
+106bfdd3c cbnz   x0, #0x106bfdd5c                 
+106bfdd40 bl     #0x106bfed0c                     
+106bfdd44 stp    x20, x0, [sp]                    
+106bfdd48 adrp   x8, #0x1135a9000                 
+106bfdd4c ldr    x1, [x8, #0xef8]                 nextResponder
+106bfdd50 bl     #0x10415b900                     
+106bfdd54 mov    x29, x29                         
+106bfdd58 bl     #0x107cdc77c                     
+106bfdd5c ldp    x29, x30, [sp, #0x10]            
+106bfdd60 add    sp, sp, #0x20                    
+106bfdd64 ret                                     
+106bfdd68 stp    x22, x21, [sp, #-0x30]!          
+106bfdd6c stp    x20, x19, [sp, #0x10]            
+106bfdd70 stp    x29, x30, [sp, #0x20]            
+106bfdd74 add    x29, sp, #0x20                   
+106bfdd78 ldp    x19, x21, [x0]                   
+106bfdd7c ldr    x20, [x1]                        __data
+106bfdd80 ldr    x8, [x20]                        
+106bfdd84 adrp   x9, #0x110241000                 
+106bfdd88 ldr    x9, [x9, #0xc50]                 __got
+106bfdd8c ldr    x9, [x9]                         __got
+106bfdd90 and    x8, x9, x8                       
+106bfdd94 ldr    x22, [x8, #0x3a8]                newSocketQueueForConnectionFromAddress:onSocket:
+106bfdd98 mov    x0, x21                          
+106bfdd9c bl     #0x107cdd93c                     
+106bfdda0 mov    x0, x19                          
+106bfdda4 mov    x1, x21                          
+106bfdda8 blr    x22                              
+106bfddac ldp    x29, x30, [sp, #0x20]            
+106bfddb0 ldp    x20, x19, [sp, #0x10]            
+106bfddb4 ldp    x22, x21, [sp], #0x30            
+106bfddb8 ret                                     
+106bfddbc stp    x20, x19, [sp, #-0x20]!          
+106bfddc0 stp    x29, x30, [sp, #0x10]            
+106bfddc4 add    x29, sp, #0x10                   
+106bfddc8 ldr    x0, [x0]                         
+106bfddcc ldr    x20, [x1]                        __data
+106bfddd0 ldr    x8, [x20]                        
+106bfddd4 adrp   x9, #0x110241000                 
+106bfddd8 ldr    x9, [x9, #0xc50]                 __got
+106bfdddc ldr    x9, [x9]                         __got
+106bfdde0 and    x8, x9, x8                       
+106bfdde4 ldr    x19, [x8, #0x3c0]                newStickerCount
+106bfdde8 bl     #0x107cdc784                     
+106bfddec blr    x19                              
+106bfddf0 ldp    x29, x30, [sp, #0x10]            
+106bfddf4 ldp    x20, x19, [sp], #0x20            
+106bfddf8 ret                                     
+106bfddfc stp    x20, x19, [sp, #-0x20]!          
+106bfde00 stp    x29, x30, [sp, #0x10]            
+106bfde04 add    x29, sp, #0x10                   
+106bfde08 ldr    x0, [x0]                         
+106bfde0c ldr    x20, [x1]                        __data
+106bfde10 ldr    x8, [x20]                        
+106bfde14 adrp   x9, #0x110241000                 
+106bfde18 ldr    x9, [x9, #0xc50]                 __got
+106bfde1c ldr    x9, [x9]                         __got
+106bfde20 and    x8, x9, x8                       
+106bfde24 ldr    x19, [x8, #0x3d8]                newStrangerDecorationInfo
+106bfde28 bl     #0x107cdc784                     
+106bfde2c blr    x19                              
+106bfde30 ldp    x29, x30, [sp, #0x10]            
+106bfde34 ldp    x20, x19, [sp], #0x20            
+106bfde38 ret                                     
+106bfde3c stp    x22, x21, [sp, #-0x30]!          
+106bfde40 stp    x20, x19, [sp, #0x10]            
+106bfde44 stp    x29, x30, [sp, #0x20]            
+106bfde48 add    x29, sp, #0x20                   
+106bfde4c mov    x19, x0                          
+106bfde50 adrp   x8, #0x11372d000                 
+106bfde54 ldr    x0, [x8, #0x900]                 cls:*
+106bfde58 bl     #0x107cdd934                     
+106bfde5c adrp   x8, #0x11355a000                 
+106bfde60 ldr    x1, [x8, #0x178]                 init
+106bfde64 bl     #0x107cdd19c                     
+106bfde68 mov    x20, x0                          
+106bfde6c adrp   x8, #0x11362b000                 
+106bfde70 ldr    x1, [x8, #0x288]                 setClipsToBounds:
+106bfde74 mov    w2, #0                           
+106bfde78 bl     #0x107cdd19c                     
+106bfde7c adrp   x8, #0x113621000                 
+106bfde80 ldr    x1, [x8, #0x8d0]                 setAutoresizesSubviews:
+106bfde84 mov    x0, x20                          
+106bfde88 mov    w2, #0                           
+106bfde8c bl     #0x107cdd19c                     
+106bfde90 adrp   x8, #0x11364d000                 
+106bfde94 ldr    x1, [x8, #0x1e8]                 setIsAccessibilityElement:
+106bfde98 mov    x0, x20                          
+106bfde9c mov    w2, #0                           
+106bfdea0 bl     #0x107cdd19c                     
+106bfdea4 adrp   x8, #0x113523000                 
+106bfdea8 ldr    x1, [x8, #0xc40]                 font
+106bfdeac mov    x0, x19                          
+106bfdeb0 bl     #0x107cdd19c                     
+106bfdeb4 mov    x29, x29                         
+106bfdeb8 bl     #0x107cdc77c                     
+106bfdebc mov    x21, x0                          
+106bfdec0 adrp   x8, #0x11363f000                 
+106bfdec4 ldr    x1, [x8, #0xdb8]                 setFont:
+106bfdec8 mov    x0, x20                          
+106bfdecc mov    x2, x21                          
+106bfded0 bl     #0x107cdd19c                     
+106bfded4 mov    x0, x21                          
+106bfded8 bl     #0x107cdc780                     
+106bfdedc adrp   x8, #0x11372c000                 
+106bfdee0 ldr    x0, [x8, #0xe00]                 cls:*
+106bfdee4 bl     #0x107cdce54                     
+106bfdee8 adrp   x8, #0x11358e000                 
+106bfdeec ldr    x1, [x8, #0xc10]                 lightGrayColor
+106bfdef0 bl     #0x107cdd19c                     
+106bfdef4 mov    x29, x29                         
+106bfdef8 bl     #0x107cdc77c                     
+106bfdefc mov    x21, x0                          
+106bfdf00 adrp   x8, #0x11368f000                 
+106bfdf04 ldr    x1, [x8, #0xcb8]                 setTextColor:
+106bfdf08 mov    x0, x20                          
+--- 0x1001f9130 0xb8
+1001f9130 stp    x22, x21, [sp, #-0x30]!          
+1001f9134 stp    x20, x19, [sp, #0x10]            
+1001f9138 stp    x29, x30, [sp, #0x20]            
+1001f913c add    x29, sp, #0x20                   
+1001f9140 mov    x19, x0                          
+1001f9144 adrp   x8, #0x11372d000                 
+1001f9148 ldr    x20, [x8, #0xb68]                cls:_TtC10MsgManager15PicDataSendTask
+1001f914c adrp   x8, #0x116521000                 
+1001f9150 add    x8, x8, #0x58                    __const
+1001f9154 ldr    w21, [x8]                        __const
+1001f9158 mov    x0, x3                           
+1001f915c bl     #0x107cdc784                     
+1001f9160 mov    x22, x0                          
+1001f9164 mov    x0, x19                          
+1001f9168 bl     #0x107c1ec74                     
+1001f916c mov    x29, x29                         
+1001f9170 bl     #0x107cdc77c                     
+1001f9174 mov    x19, x0                          
+1001f9178 fmov   d0, xzr                          
+1001f917c mov    x0, x20                          
+1001f9180 mov    x2, x22                          
+1001f9184 mov    x3, x21                          
+1001f9188 mov    x4, x19                          
+1001f918c bl     #0x107ca7bb0                     
+1001f9190 mov    x29, x29                         
+1001f9194 bl     #0x107cdc77c                     
+1001f9198 mov    x20, x0                          
+1001f919c mov    x0, x22                          
+1001f91a0 bl     #0x107cdc780                     
+1001f91a4 mov    x0, x19                          
+1001f91a8 bl     #0x107cdc780                     
+1001f91ac adrp   x8, #0x11372d000                 
+1001f91b0 ldr    x0, [x8, #0xb78]                 cls:_TtC10MsgManager22AIOAsyncMsgSendManager
+1001f91b4 bl     #0x107c9dbb4                     
+1001f91b8 mov    x29, x29                         
+1001f91bc bl     #0x107cdc77c                     
+1001f91c0 mov    x19, x0                          
+1001f91c4 mov    x2, x20                          
+1001f91c8 bl     #0x107ca4210                     
+1001f91cc mov    x0, x19                          
+1001f91d0 bl     #0x107cdc780                     
+1001f91d4 mov    x0, x20                          
+1001f91d8 ldp    x29, x30, [sp, #0x20]            
+1001f91dc ldp    x20, x19, [sp, #0x10]            
+1001f91e0 ldp    x22, x21, [sp], #0x30            
+1001f91e4 b      #0x107cdc780                     
