@@ -1,0 +1,29 @@
+{
+  "file": "QQ-9.1.25.607-TieTie-0.7.0-needs-signing.ipa",
+  "sha256": "a9f3f53b8c3e1052709b604bfba2cc59b819ce4cace3d79737e3f1ebf7ca8dd2",
+  "plugin": "82071ce0daa0daa4cf1725d0004c45d305bd080d14788e027ec1a993fd0b973f",
+  "unixExecuteBits": [
+    "Payload/QQ.app/PlugIns/QQNotificationContent.appex/QQNotificationContent",
+    "Payload/QQ.app/PlugIns/QQBroadCast.appex/QQBroadCast",
+    "Payload/QQ.app/PlugIns/QQWidgetExtension.appex/QQWidgetExtension",
+    "Payload/QQ.app/PlugIns/QQShare.appex/QQShare",
+    "Payload/QQ.app/PlugIns/QQNotificationService.appex/QQNotificationService",
+    "Payload/QQ.app/QQ",
+    "Payload/QQ.app/Frameworks/libswift_Concurrency.dylib",
+    "Payload/QQ.app/Frameworks/QQStartupOnLogin.framework/QQStartupOnLogin",
+    "Payload/QQ.app/Frameworks/ilink.framework/ilink",
+    "Payload/QQ.app/Frameworks/TXSoundTouch.framework/TXSoundTouch",
+    "Payload/QQ.app/Frameworks/UE4.framework/UE4",
+    "Payload/QQ.app/Frameworks/andromeda.framework/andromeda",
+    "Payload/QQ.app/Frameworks/QQStartup.framework/QQStartup",
+    "Payload/QQ.app/Frameworks/WeAppCoreSDK.framework/WeAppCoreSDK",
+    "Payload/QQ.app/libsubstrate.dylib"
+  ],
+  "changedContent": [
+    "Payload/QQ.app/QQ"
+  ],
+  "newFile": "Payload/QQ.app/Frameworks/TieTieQQ.dylib",
+  "originals": 13126,
+  "total": 13127,
+  "requiresResigning": true
+}
