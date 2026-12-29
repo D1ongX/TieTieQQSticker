@@ -1,0 +1,6 @@
+webkit 27.2
+322 436 grid 316 samples 40
+410 516 grid 396 samples 40
+296 268 grid 148 samples 40
+246 191 grid 93 samples 40
+PASS: tap/hold/cancel/pan, four actions, callback outcomes, stale IDs, 40 recents, pack tabs, 3-8 columns, search, UTF-8, imports, empty state, overflow. No external requests.
