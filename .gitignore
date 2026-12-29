@@ -1,0 +1,21 @@
+# Handwritten .inc files are source; binaries live in Releases.
+*.deb
+*.dylib
+*.o
+*.exe
+*.dll
+*.ipa
+!build-inputs/*.ipa
+__pycache__/
+node_modules/
+iosbuild/
+pydeps/
+browsers/
+zig-cache/
+cache/
+dist/
+.env
+.env.*
+*.p12
+*.pfx
+*.mobileprovision
