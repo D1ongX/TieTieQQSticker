@@ -10,5 +10,8 @@
   "python_syntax_errors": [],
   "normalized_path_files": 8,
   "physical_device_tests_run": false,
-  "historical_tests_rerun": false
+  "historical_tests_rerun": false,
+  "user_device_test_report_added": true,
+  "user_device_test_results": "docs/device-test-results.json",
+  "physical_device_tests_run_note": "False refers to tests executed by the archiving agent; separately recorded user-provided physical-device results are available."
 }

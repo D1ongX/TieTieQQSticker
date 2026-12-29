@@ -6,6 +6,6 @@ provenance/files.json 记录逐文件来源路径、原始与归档 SHA-256 及�
 
 本轮核验：18 个成品重新计算 SHA-256；10 个 DEB 读取 control 确认版本，并核对内含 dylib；文本按凭据模式扫描；126 个 Python 文件进行语法检查。结果及历史语法问题见 provenance/archive-audit.json。模式扫描只代表已列规则未命中。
 
-未重新构建或执行原 ARM64/浏览器测试。原报告中的通过结果属于既有检查；native-diagnostics.json 等模拟产物不是真机日志。没有新增真机安装、聊天入口显示或发送验证。Git 历史为此次恢复的归档顺序。
+未重新构建或执行原 ARM64/浏览器测试。原报告中的通过结果属于既有检查；native-diagnostics.json 等模拟产物不是真机日志。后续新增了用户提供的真机环境及结果，见 [DEVICE-TESTS.md](DEVICE-TESTS.md)：0.6.0 读取失败，0.6.1 起用户真机实测可用。归档过程未代替用户重新执行设备测试。Git 历史为此次恢复的归档顺序。
 
 原项目未修改、未删除。

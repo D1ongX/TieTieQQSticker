@@ -1,0 +1,67 @@
+{
+  "source": "user-provided",
+  "environment": {
+    "devices": [
+      {
+        "model": "iPhone 14 Pro",
+        "os": "iOS 16.4.1"
+      },
+      {
+        "model": "iPad Pro 2022 11-inch",
+        "os": "iPadOS 16.1.1"
+      }
+    ],
+    "jailbreak": "Dopamine (RootHide)",
+    "package_manager": "Sileo",
+    "file_manager": "Filza",
+    "qq_installation": "TrollStore / 巨魔",
+    "qq_version": "9.1.25",
+    "qq_includes_layer_plugin": true,
+    "source": "user-provided physical-device test report",
+    "per_device_per_package_matrix_provided": false
+  },
+  "results": {
+    "v0.6.0": {
+      "status": "read-failure-reported",
+      "summary": "打开表情包时图片全部读取失败，导入自己的文件夹后也全部读取失败。"
+    },
+    "v0.6.1": {
+      "status": "user-device-tested-usable",
+      "summary": "用户真机实测可用；用户说明从此版本开始均在真机实测可用。"
+    },
+    "v0.7.0": {
+      "status": "user-device-tested-usable",
+      "summary": "根据用户“0.6.1 起真机实测可用”的反馈记录。"
+    },
+    "v0.7.1": {
+      "status": "user-device-tested-usable",
+      "summary": "根据用户“0.6.1 起真机实测可用”的反馈记录。"
+    }
+  },
+  "feature_changes": {
+    "v0.6.0": [
+      "打开表情包中的图片全部读取失败。",
+      "导入自己的文件夹后，图片也全部读取失败。"
+    ],
+    "v0.6.1": [
+      "用户真机实测可用。",
+      "用户反馈从该版本开始，后续版本均在真机实测可用。"
+    ],
+    "v0.7.0": [
+      "点击图片直接发送，取消二次确认。",
+      "单张图片上限从 12 MB 提高至 20 MB。",
+      "支持手动填写文件夹路径。",
+      "支持自定义表情包排序。",
+      "支持自定义包内贴纸排序。",
+      "支持自定义底栏封面。",
+      "支持自定义包名显示。",
+      "支持顶部操作栏固定，以及四个按钮独立开关。",
+      "全部隐藏按钮时，默认直接发送。",
+      "移除三个预设包，仅保留「00 传图测试」。"
+    ],
+    "v0.7.1": [
+      "iPad 入口按聊天分栏定位，横竖屏自动调整；笑脸旁空间不足时，显示在输入栏上方。",
+      "表情包和贴纸排序均改为长按三条杠拖动，支持边缘自动滚动、松手保存。"
+    ]
+  }
+}

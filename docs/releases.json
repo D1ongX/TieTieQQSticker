@@ -114,6 +114,15 @@
         "bytes": 285,
         "sha256": "e11146656687031bd82971603a6a39f5b7832e41d97e88315adc8f4dc20b2b84"
       }
+    ],
+    "user_device_test": {
+      "status": "read-failure-reported",
+      "summary": "打开表情包时图片全部读取失败，导入自己的文件夹后也全部读取失败。"
+    },
+    "device_test_record": "docs/DEVICE-TESTS.md",
+    "changes_reported_by_user": [
+      "打开表情包中的图片全部读取失败。",
+      "导入自己的文件夹后，图片也全部读取失败。"
     ]
   },
   {
@@ -149,6 +158,15 @@
         "bytes": 285,
         "sha256": "928fed98c6a672d2e80d5df7b31968bb40a1ade3bfbc2db784381bff55ea3115"
       }
+    ],
+    "user_device_test": {
+      "status": "user-device-tested-usable",
+      "summary": "用户真机实测可用；用户说明从此版本开始均在真机实测可用。"
+    },
+    "device_test_record": "docs/DEVICE-TESTS.md",
+    "changes_reported_by_user": [
+      "用户真机实测可用。",
+      "用户反馈从该版本开始，后续版本均在真机实测可用。"
     ]
   },
   {
@@ -184,6 +202,23 @@
         "bytes": 285,
         "sha256": "e82849350424f7109f8fbfaf17540690b108e935921bd7a9e5b9ccd8a969e3cf"
       }
+    ],
+    "user_device_test": {
+      "status": "user-device-tested-usable",
+      "summary": "根据用户“0.6.1 起真机实测可用”的反馈记录。"
+    },
+    "device_test_record": "docs/DEVICE-TESTS.md",
+    "changes_reported_by_user": [
+      "点击图片直接发送，取消二次确认。",
+      "单张图片上限从 12 MB 提高至 20 MB。",
+      "支持手动填写文件夹路径。",
+      "支持自定义表情包排序。",
+      "支持自定义包内贴纸排序。",
+      "支持自定义底栏封面。",
+      "支持自定义包名显示。",
+      "支持顶部操作栏固定，以及四个按钮独立开关。",
+      "全部隐藏按钮时，默认直接发送。",
+      "移除三个预设包，仅保留「00 传图测试」。"
     ]
   },
   {
@@ -219,6 +254,15 @@
         "bytes": 285,
         "sha256": "41a0a5a59ee344d71a4a66b4b671d928769f2d43ed6ef08b37849bdda9d6ff47"
       }
+    ],
+    "user_device_test": {
+      "status": "user-device-tested-usable",
+      "summary": "根据用户“0.6.1 起真机实测可用”的反馈记录。"
+    },
+    "device_test_record": "docs/DEVICE-TESTS.md",
+    "changes_reported_by_user": [
+      "iPad 入口按聊天分栏定位，横竖屏自动调整；笑脸旁空间不足时，显示在输入栏上方。",
+      "表情包和贴纸排序均改为长按三条杠拖动，支持边缘自动滚动、松手保存。"
     ]
   }
 ]
