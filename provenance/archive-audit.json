@@ -1,12 +1,12 @@
 {
-  "source_files": 1389,
-  "source_bytes": 67351595,
-  "source_snapshots": 17,
-  "release_groups": 8,
-  "binary_assets": 21,
-  "release_asset_bytes": 7957853,
+  "source_files": 1410,
+  "source_bytes": 67652853,
+  "source_snapshots": 18,
+  "release_groups": 9,
+  "binary_assets": 24,
+  "release_asset_bytes": 9050677,
   "credential_pattern_findings": [],
-  "python_syntax_files": 132,
+  "python_syntax_files": 138,
   "python_syntax_errors": [],
   "normalized_path_files": 8,
   "physical_device_tests_run": false,
@@ -14,5 +14,5 @@
   "user_device_test_report_added": true,
   "user_device_test_results": "docs/device-test-results.json",
   "physical_device_tests_run_note": "False refers to tests executed by the archiving agent; separately recorded user-provided physical-device results are available.",
-  "latest_release_verification": "snapshots/TieTieQQ/0.7.2-release/checks/summary.json"
+  "latest_release_verification": "snapshots/TieTieQQ/0.8.0-release/checks/summary.json"
 }

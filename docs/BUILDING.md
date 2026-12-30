@@ -2,6 +2,8 @@
 
 仓库保留多个历史工程。先选 snapshots 中相应版本并阅读原 README；projects 另有工作副本、研究脚本和历史检查结果。
 
+0.8.0 发布版请进入 [snapshots/TieTieQQ/0.8.0-release](../snapshots/TieTieQQ/0.8.0-release)。本版新增 `Appearance.inc` 和 `ui080-test.cjs`，后者检查平铺排序、内置选择面板、主题与设备信息。两种动态库的检查顺序及面板测试命令见[本版说明](../snapshots/TieTieQQ/0.8.0-release/README.md#构建与模拟检查)。
+
 0.7.2 发布版请进入 [snapshots/TieTieQQ/0.7.2-release](../snapshots/TieTieQQ/0.7.2-release)，按目录内的 README 构建并运行检查。相邻的 `0.7.2/` 是早期实验快照。构建时 `assets.py` 从试用 IPA 和当前面板重新生成 `Assets.inc` 和样图。
 
 0.7.1 原说明记录的 Windows 环境为 Python 3.10、Pillow 11.3.0、ziglang 0.13.0、macholib 1.16.4、LLD 19.1.7；可选验证使用 lief 0.17.6、unicorn 2.1.4、Node.js、Playwright 1.66.1 及对应 Chromium/WebKit。以上为原项目记录，本次未重新安装验证。

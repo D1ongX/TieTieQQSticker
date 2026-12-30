@@ -14,6 +14,14 @@ provenance/files.json 记录逐文件来源路径、原始与归档 SHA-256 及�
 
 新增 [0.7.2 发布快照](../snapshots/TieTieQQ/0.7.2-release)，保留原有实验快照及工作副本。新快照的 19 个源码、构建和测试文件来自 `work/v072/`，按原始字节保存。另附使用说明和[检查摘要](../snapshots/TieTieQQ/0.7.2-release/checks/summary.json)。
 
-[文件来源清单](../provenance/files.json)现有 1389 个文件，共 64.23 MiB，涵盖 17 组源码快照。Releases 共 8 组，含 21 个 deb / dylib 和 8 份校验文件。[归档核验记录](../provenance/archive-audit.json)中的成品字节数只统计 deb / dylib。
+截至 0.7.2 发布时，[文件来源清单](../provenance/files.json)包含 1389 个文件，共 64.23 MiB，涵盖 17 组源码快照。Releases 共 8 组，含 21 个 deb / dylib 和 8 份校验文件。[归档核验记录](../provenance/archive-audit.json)中的成品字节数只统计 deb / dylib。
 
 本版核对了两个 DEB 的包标识、版本、安装目录、QQ 过滤条件及动态库，验证了独立版和包内动态库的签名页、嵌入面板和样图。模拟检查结果与[真机反馈](DEVICE-TESTS.md)分开记录。
+
+## 0.8.0 发布归档
+
+[0.8.0 发布快照](../snapshots/TieTieQQ/0.8.0-release)基于 0.7.2 发布版。21 个源码、构建和测试文件来自 `work/v080/`，按原始字节保存。另附使用说明和[检查摘要](../snapshots/TieTieQQ/0.8.0-release/checks/summary.json)。历史快照保持原样。
+
+[文件来源清单](../provenance/files.json)共 1410 个文件，合计 64.52 MiB，涵盖 18 组源码快照。Releases 共 9 组，含 24 个 deb / dylib 和 9 份校验文件。已核对本版附件的 SHA-256、DEB 版本与布局、QQ 过滤条件、动态库签名页、嵌入面板和 4 张传图测试样图。
+
+[真机记录](DEVICE-TESTS.md#080-真机反馈与模拟检查)来自维护者在 iPhone 和 iPad 上的使用反馈。构建时的模拟结果另列。此次归档未包含个人贴纸、QQ 安装包或原始崩溃日志。

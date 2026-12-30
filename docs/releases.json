@@ -316,5 +316,74 @@
       "「最近使用上限」可设为 0 至 999 张，默认 40 张，设为 0 关闭记录。"
     ],
     "verification": "snapshots/TieTieQQ/0.7.2-release/checks/summary.json"
+  },
+  {
+    "tag": "v0.8.0",
+    "title": "TieTieQQ 0.8.0",
+    "version": "0.8.0",
+    "series": "TieTieQQ",
+    "prerelease": false,
+    "snapshot": "snapshots/TieTieQQ/0.8.0-release",
+    "notes": "docs/release-notes/v0.8.0.md",
+    "assets": [
+      {
+        "name": "TieTieQQ.dylib",
+        "bytes": 508432,
+        "sha256": "e5ee7a378d2483b3b95a953f85d360e66b7b0d42b604b07db22d5601c85202f4"
+      },
+      {
+        "name": "TieTieQQ_0.8.0_iphoneos-arm64.deb",
+        "bytes": 292196,
+        "sha256": "88aebc34640f70ec11487ce6e2b1556b92220089058b385bcfb621c3790db272",
+        "architecture": "iphoneos-arm64",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "TieTieQQ_0.8.0_iphoneos-arm64e.deb",
+        "bytes": 292196,
+        "sha256": "2a3a9d3974ef6b8042b39a051783f1c61fa338dd481771dfc31223ffc44f6311",
+        "architecture": "iphoneos-arm64e",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 285,
+        "sha256": "473df20adc7a8c90cf8b24c7f944e66e7557f54e5da29c3943a446b7c3cc4f44"
+      }
+    ],
+    "user_device_test": {
+      "status": "user-device-tested-usable",
+      "summary": "经用户真机测试，贴贴 QQ 0.8.0 在 iPhone 14 Pro（iOS 16.4.1）和 iPad Pro 2022（11 英寸，iPadOS 16.1.1）上均可正常使用。",
+      "environment": {
+        "devices": [
+          {
+            "model": "iPhone 14 Pro",
+            "os": "iOS 16.4.1"
+          },
+          {
+            "model": "iPad Pro 2022 11-inch",
+            "os": "iPadOS 16.1.1"
+          }
+        ],
+        "jailbreak": "Dopamine (RootHide)",
+        "package_manager": "Sileo",
+        "file_manager": "Filza",
+        "qq_version": "9.1.25",
+        "qq_installation": "TrollStore / 巨魔",
+        "layer_plugin_version": "1.1.5"
+      },
+      "scope": "用户反馈两台设备均可正常使用。Rootless 暂无真机反馈。"
+    },
+    "device_test_record": "docs/DEVICE-TESTS.md",
+    "changes_reported_by_user": [
+      "「表情包排序」和「贴纸与封面」右上角新增「平铺 / 列表」切换，两个页面分别记住上次的显示方式。",
+      "平铺时长按封面或贴纸即可拖动排序，拖到边缘会自动滚动，松手保存。轻点封面进入包内，轻点包内贴纸可将它设为封面。",
+      "切换表情包和调整每行贴纸数时，改用贴贴内置的选择面板。修复 iPhone 切换表情包时贴贴意外关闭、再次点选可能导致 QQ 闪退的问题，以及 iPad 点选后没有响应的问题。",
+      "调整连续切换表情包、旋转屏幕和刷新图库时的处理，避免上一个包的图片出现在当前包里。",
+      "在「设置 → 面板 → 主题设置」可选择跟随系统、亮色或暗色，用调色板自定义主题色，也可一键恢复默认。",
+      "开启「全局毛玻璃」后，可分别调节模糊和透明度（0% 至 100%）。背景能透出聊天内容，文字和贴纸保持清晰。",
+      "「关于贴贴」和错误日志底部按顺序显示当前系统版本、机型和 QQ 版本号。点击项目地址会优先用 Safari 打开 GitHub。"
+    ],
+    "verification": "snapshots/TieTieQQ/0.8.0-release/checks/summary.json"
   }
 ]
