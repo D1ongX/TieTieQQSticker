@@ -10958,5 +10958,157 @@
     "source_sha256": "0d507a99b55fdaa45ba7757959129ccdebdaf25b4afbed5053fcc087ccf4a5c3",
     "sha256": "0d507a99b55fdaa45ba7757959129ccdebdaf25b4afbed5053fcc087ccf4a5c3",
     "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/assets.py",
+    "source": "work/v072/assets.py",
+    "bytes": 3630,
+    "source_sha256": "e5bf8dabdb0307ecf242349fd32cec3a151ae35479556ce1162557606afc1b5d",
+    "sha256": "e5bf8dabdb0307ecf242349fd32cec3a151ae35479556ce1162557606afc1b5d",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/build.py",
+    "source": "work/v072/build.py",
+    "bytes": 10508,
+    "source_sha256": "a7edf4978331099c1cc2e0e4c401e7fde4b193886990404b7219761d5ed70cb4",
+    "sha256": "a7edf4978331099c1cc2e0e4c401e7fde4b193886990404b7219761d5ed70cb4",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/Catalog.inc",
+    "source": "work/v072/Catalog.inc",
+    "bytes": 5821,
+    "source_sha256": "7372a6c30504530b31a7b6dabd1b40a1f44b273af5bcfbb23b8fb1709e6b10d7",
+    "sha256": "7372a6c30504530b31a7b6dabd1b40a1f44b273af5bcfbb23b8fb1709e6b10d7",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/Compat.h",
+    "source": "work/v072/Compat.h",
+    "bytes": 16944,
+    "source_sha256": "db8fd0b61a53d0c1fd9905d01d4f1e38e71e170bcfd7915550fbae907c1b4c3b",
+    "sha256": "db8fd0b61a53d0c1fd9905d01d4f1e38e71e170bcfd7915550fbae907c1b4c3b",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/feature-test.cjs",
+    "source": "work/v072/feature-test.cjs",
+    "bytes": 9081,
+    "source_sha256": "208c0188828b8ad8f23c488ca02e521050144737ca7bb3ce9628f871e41ea73d",
+    "sha256": "208c0188828b8ad8f23c488ca02e521050144737ca7bb3ce9628f871e41ea73d",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/Host.inc",
+    "source": "work/v072/Host.inc",
+    "bytes": 8939,
+    "source_sha256": "f4c12bb51efc954ed7af7de8c445abb6c55b98799eb905480b89b562a3f11d18",
+    "sha256": "f4c12bb51efc954ed7af7de8c445abb6c55b98799eb905480b89b562a3f11d18",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/Import.inc",
+    "source": "work/v072/Import.inc",
+    "bytes": 10734,
+    "source_sha256": "c265f091e3d3ab7f2edb40693154d6ac1d362677ec0a81532d916b299c9c386a",
+    "sha256": "c265f091e3d3ab7f2edb40693154d6ac1d362677ec0a81532d916b299c9c386a",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/Library.inc",
+    "source": "work/v072/Library.inc",
+    "bytes": 7090,
+    "source_sha256": "89ba36596f46015934971d205fffb96008155a38c30c28e5c37273e7877d40de",
+    "sha256": "89ba36596f46015934971d205fffb96008155a38c30c28e5c37273e7877d40de",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/LibraryActions.inc",
+    "source": "work/v072/LibraryActions.inc",
+    "bytes": 5096,
+    "source_sha256": "d930e3884b82476e80cd2d55f241b4d1fefda56a25b6787333439e2929f1a22f",
+    "sha256": "d930e3884b82476e80cd2d55f241b4d1fefda56a25b6787333439e2929f1a22f",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/PadHost.inc",
+    "source": "work/v072/PadHost.inc",
+    "bytes": 10804,
+    "source_sha256": "c1833f020e7eff20dcaa4e0529cf2b7a20b374a090439ca81a550e63a526c5d2",
+    "sha256": "c1833f020e7eff20dcaa4e0529cf2b7a20b374a090439ca81a550e63a526c5d2",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/PadLayout.h",
+    "source": "work/v072/PadLayout.h",
+    "bytes": 1608,
+    "source_sha256": "0df06687b9940941a44b05bde191f36a6192f9afba08481fa9d0ca92b3da7112",
+    "sha256": "0df06687b9940941a44b05bde191f36a6192f9afba08481fa9d0ca92b3da7112",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/panel-test.cjs",
+    "source": "work/v072/panel-test.cjs",
+    "bytes": 24536,
+    "source_sha256": "a98876ba0b0d3f83e8b813c6fc052bb4ca597fd079497c221cf93fcf5396b97a",
+    "sha256": "a98876ba0b0d3f83e8b813c6fc052bb4ca597fd079497c221cf93fcf5396b97a",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/Panel.html",
+    "source": "work/v072/Panel.html",
+    "bytes": 68294,
+    "source_sha256": "a7dee87de6cc7c755c6c623854992c63b15bd2390ba855425e015e08e4bdb617",
+    "sha256": "a7dee87de6cc7c755c6c623854992c63b15bd2390ba855425e015e08e4bdb617",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/Storage.inc",
+    "source": "work/v072/Storage.inc",
+    "bytes": 3638,
+    "source_sha256": "785b7e888f2b67af152872463b474a6083e91a197546682b3e5eb08f15617053",
+    "sha256": "785b7e888f2b67af152872463b474a6083e91a197546682b3e5eb08f15617053",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/TieTieQQ.m",
+    "source": "work/v072/TieTieQQ.m",
+    "bytes": 24582,
+    "source_sha256": "49d11f7de3ba0cde7add388d0487102e5dfd2d5d553fc575e3e5abe6dd948483",
+    "sha256": "49d11f7de3ba0cde7add388d0487102e5dfd2d5d553fc575e3e5abe6dd948483",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/verify_pad.py",
+    "source": "work/v072/verify_pad.py",
+    "bytes": 12048,
+    "source_sha256": "f56e29818f62f0597477a8d36f5bb55c8f073a1b94003e470a766c0a5dd44d71",
+    "sha256": "f56e29818f62f0597477a8d36f5bb55c8f073a1b94003e470a766c0a5dd44d71",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/verify_real.py",
+    "source": "work/v072/verify_real.py",
+    "bytes": 4655,
+    "source_sha256": "1b9e852cc1d09c8a2672fb05d32c789b04d28f540eabab3f161c848174c7c0a3",
+    "sha256": "1b9e852cc1d09c8a2672fb05d32c789b04d28f540eabab3f161c848174c7c0a3",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/verify_storage.py",
+    "source": "work/v072/verify_storage.py",
+    "bytes": 5896,
+    "source_sha256": "6c0bbb0945af1bd03d927194c63c74f8957c5021fbb68e078e3f295f5c14b58f",
+    "sha256": "6c0bbb0945af1bd03d927194c63c74f8957c5021fbb68e078e3f295f5c14b58f",
+    "transformation": ""
+  },
+  {
+    "path": "snapshots/TieTieQQ/0.7.2-release/verify-arm64.py",
+    "source": "work/v072/verify-arm64.py",
+    "bytes": 21197,
+    "source_sha256": "451322df7e7e844dd264d5db12fb54a05e7d363cfa00d5a490233df7febeba46",
+    "sha256": "451322df7e7e844dd264d5db12fb54a05e7d363cfa00d5a490233df7febeba46",
+    "transformation": ""
   }
 ]

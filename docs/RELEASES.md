@@ -9,11 +9,21 @@
 | TieTieQQ 0.6.1 | [v0.6.1](https://github.com/D1ongX/TieTieQQSticker/releases/tag/v0.6.1) | 3 | 实测可用 |
 | TieTieQQ 0.7.0 | [v0.7.0](https://github.com/D1ongX/TieTieQQSticker/releases/tag/v0.7.0) | 3 | 实测可用 |
 | TieTieQQ 0.7.1 | [v0.7.1](https://github.com/D1ongX/TieTieQQSticker/releases/tag/v0.7.1) | 3 | 实测可用 |
+| TieTieQQ 0.7.2 | [v0.7.2](https://github.com/D1ongX/TieTieQQSticker/releases/tag/v0.7.2) | 3 | 模拟检查通过，待真机验证 |
 
-每版另附 SHA256SUMS.txt。0.6.0、0.6.1、0.7.0、0.7.1 各保留两种安装布局的 DEB 和对应独立 dylib。请按对应原始 README 选择安装布局，DEB 的 Architecture 字段不能单独作为动态库 CPU 指令集的判断依据。
+每版另附 `SHA256SUMS.txt`。TieTieQQ 从 0.6.0 起提供两种安装布局的 DEB 和独立 dylib。DEB 的 Architecture 字段用于区分安装布局，两种 0.7.2 包内的动态库均为 arm64。
 
-早期 Probe 标记为 pre-release。0.2.0 的原始后续说明要求不再安装旧包；0.2.1 用于独立自检应用，额外 Test.dylib 是不同哈希的测试变体。0.1 仅找到 dylib。
+## 0.7.2 下载
 
-0.7.2、0.7.3、0.7.4 仅保留源码和研究记录，不发布其成品。完整附件哈希及尺寸见 releases.json。
+| 用途 | 附件 |
+| --- | --- |
+| RootHide | [TieTieQQ_0.7.2_iphoneos-arm64e.deb](https://github.com/D1ongX/TieTieQQSticker/releases/download/v0.7.2/TieTieQQ_0.7.2_iphoneos-arm64e.deb) |
+| Rootless | [TieTieQQ_0.7.2_iphoneos-arm64.deb](https://github.com/D1ongX/TieTieQQSticker/releases/download/v0.7.2/TieTieQQ_0.7.2_iphoneos-arm64.deb) |
+| 独立动态库 | [TieTieQQ.dylib](https://github.com/D1ongX/TieTieQQSticker/releases/download/v0.7.2/TieTieQQ.dylib) |
+| 下载校验 | [SHA256SUMS.txt](https://github.com/D1ongX/TieTieQQSticker/releases/download/v0.7.2/SHA256SUMS.txt) |
 
-[测试环境及反馈来源](DEVICE-TESTS.md) · [0.7.0 / 0.7.1 更新详情](CHANGELOG.md)
+[0.7.2 发布源码](../snapshots/TieTieQQ/0.7.2-release)基于 0.7.1。历史实验版 [0.7.2](../snapshots/TieTieQQ/0.7.2)、0.7.3、0.7.4 仅保留源码和研究记录。
+
+早期 Probe 标记为 pre-release。0.2.0 的原始后续说明要求不再安装旧包。0.2.1 用于独立自检应用，额外的 Test.dylib 是不同哈希的测试变体。0.1 仅找到 dylib。
+
+[测试环境及反馈来源](DEVICE-TESTS.md) · [版本更新详情](CHANGELOG.md) · [全部附件的哈希与尺寸](releases.json)

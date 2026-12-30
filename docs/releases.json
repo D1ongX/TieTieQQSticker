@@ -264,5 +264,57 @@
       "iPad 入口按聊天分栏定位，横竖屏自动调整；笑脸旁空间不足时，显示在输入栏上方。",
       "表情包和贴纸排序均改为长按三条杠拖动，支持边缘自动滚动、松手保存。"
     ]
+  },
+  {
+    "tag": "v0.7.2",
+    "title": "TieTieQQ 0.7.2",
+    "version": "0.7.2",
+    "series": "TieTieQQ",
+    "prerelease": false,
+    "snapshot": "snapshots/TieTieQQ/0.7.2-release",
+    "notes": "docs/release-notes/v0.7.2.md",
+    "assets": [
+      {
+        "name": "TieTieQQ.dylib",
+        "bytes": 472320,
+        "sha256": "7da0e3d5a548a78a23e123e8de0e158c606cc114f0fddaaf7c690288d31ad51d"
+      },
+      {
+        "name": "TieTieQQ_0.7.2_iphoneos-arm64.deb",
+        "bytes": 279236,
+        "sha256": "41bafd939e521af479bdfc1405646b1812f725293b4baf94be39eeefcbc935a9",
+        "architecture": "iphoneos-arm64",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "TieTieQQ_0.7.2_iphoneos-arm64e.deb",
+        "bytes": 279236,
+        "sha256": "3ebdaaaa50dfb0c21139ad83b99333b8cea10eddf11585a8b9eaff072d7d780b",
+        "architecture": "iphoneos-arm64e",
+        "package": "local.tietie.qq607"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 285,
+        "sha256": "68f84b0204cc36e0053c8a94d95f9856938e996c3b00704a3fdc89d6e0f73877"
+      }
+    ],
+    "user_device_test": {
+      "status": "not-device-tested",
+      "summary": "尚未收到 0.7.2 的真机测试反馈。"
+    },
+    "device_test_record": "docs/DEVICE-TESTS.md",
+    "changes_reported_by_user": [
+      "贴纸默认保存到 Documents/贴贴/。首次打开时自动迁移旧目录 Documents/CustomFace/贴贴/，同名包分开保留。",
+      "在「设置 → 面板 → 贴纸保存目录」手填 QQ 的 Documents 相对路径，可只切换图库、同时迁移表情包或恢复默认目录。",
+      "按文件头识别 PNG、JPEG、GIF 和 WebP。后缀错误或没有后缀也能导入，只修正副本，原文件不变。",
+      "同名图片内容不同时自动编号保留，内容相同时跳过并记录原因。",
+      "取消单次导入 256 MB 的总量限制，分批处理并显示进度。单张图片仍限 20 MiB。",
+      "取消 2,400 张的固定上限。打开面板时先列出表情包，再按需分页加载贴纸。",
+      "导入结束后可查看失败文件名和原因，也可在「错误记录和日志」中回看导入详情及图片读取错误。",
+      "在「表情包排序」中左滑并确认，可删除整包及其目录下的所有文件，释放占用空间。",
+      "「最近使用上限」可设为 0 至 999 张，默认 40 张，设为 0 关闭记录。"
+    ],
+    "verification": "snapshots/TieTieQQ/0.7.2-release/checks/summary.json"
   }
 ]

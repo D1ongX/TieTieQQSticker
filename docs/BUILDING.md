@@ -2,6 +2,8 @@
 
 仓库保留多个历史工程。先选 snapshots 中相应版本并阅读原 README；projects 另有工作副本、研究脚本和历史检查结果。
 
+0.7.2 发布版请进入 [snapshots/TieTieQQ/0.7.2-release](../snapshots/TieTieQQ/0.7.2-release)，按目录内的 README 构建并运行检查。相邻的 `0.7.2/` 是早期实验快照。构建时 `assets.py` 从试用 IPA 和当前面板重新生成 `Assets.inc` 和样图。
+
 0.7.1 原说明记录的 Windows 环境为 Python 3.10、Pillow 11.3.0、ziglang 0.13.0、macholib 1.16.4、LLD 19.1.7；可选验证使用 lief 0.17.6、unicorn 2.1.4、Node.js、Playwright 1.66.1 及对应 Chromium/WebKit。以上为原项目记录，本次未重新安装验证。
 
 TIETIE_TOOLS 指向 ziglang 与 macholib 的共同上级目录，LLD 指向支持 Darwin 的 rust-lld.exe，TRIAL_IPA 指向 build-inputs/TieTieTrial-0.5.3-unsigned.ipa。进入所选版本目录执行 python build.py；测试命令以对应 README 为准。Swift 工程见 TieTieKit 快照。

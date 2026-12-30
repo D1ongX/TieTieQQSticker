@@ -1,0 +1,90 @@
+{
+  "tag": "v0.7.2",
+  "base_version": "0.7.1",
+  "target": "com.tencent.mqq 9.1.25.607",
+  "physical_device_tested": false,
+  "simulation": {
+    "runtime": "ARM64 with simulated Apple and QQ APIs",
+    "browsers": [
+      "WebKit",
+      "Chromium"
+    ],
+    "collection": {
+      "packs": 46,
+      "images": 2312,
+      "imported": 2312,
+      "bytes": 906457922,
+      "extensions_corrected": 733,
+      "filename_collisions_retained": 2,
+      "non_images_skipped": 3,
+      "source_paths_sizes_mtimes_and_sha256_unchanged": true
+    },
+    "stress": {
+      "images": 2601,
+      "imported": 2601,
+      "bytes": 998611056
+    },
+    "panel": {
+      "indexed_images": 10200,
+      "initial_image_requests": 30,
+      "cached_images_after_scrolling": 64
+    }
+  },
+  "artifacts": {
+    "TieTieQQ.dylib": {
+      "bytes": 472320,
+      "sha256": "7da0e3d5a548a78a23e123e8de0e158c606cc114f0fddaaf7c690288d31ad51d",
+      "installName": "@rpath/TieTieQQ.dylib",
+      "architecture": "arm64",
+      "platform": "iOS 16.0+",
+      "signaturePages": 115,
+      "pageBytes": 4096,
+      "embeddedImages": 4,
+      "panel_sha256": "a7dee87de6cc7c755c6c623854992c63b15bd2390ba855425e015e08e4bdb617"
+    },
+    "TieTieQQ_0.7.2_iphoneos-arm64.deb": {
+      "scheme": "Rootless",
+      "path": "./var/jb/Library/MobileSubstrate/DynamicLibraries/TieTieQQ.dylib",
+      "filter": {
+        "Filter": {
+          "Bundles": [
+            "com.tencent.mqq"
+          ]
+        }
+      },
+      "dylib": {
+        "bytes": 472320,
+        "sha256": "7da0e3d5a548a78a23e123e8de0e158c606cc114f0fddaaf7c690288d31ad51d",
+        "installName": "@rpath/TieTieQQ.dylib",
+        "architecture": "arm64",
+        "platform": "iOS 16.0+",
+        "signaturePages": 115,
+        "pageBytes": 4096,
+        "embeddedImages": 4,
+        "panel_sha256": "a7dee87de6cc7c755c6c623854992c63b15bd2390ba855425e015e08e4bdb617"
+      }
+    },
+    "TieTieQQ_0.7.2_iphoneos-arm64e.deb": {
+      "scheme": "RootHide",
+      "path": "./Library/MobileSubstrate/DynamicLibraries/TieTieQQ.dylib",
+      "filter": {
+        "Filter": {
+          "Bundles": [
+            "com.tencent.mqq"
+          ]
+        }
+      },
+      "dylib": {
+        "bytes": 472320,
+        "sha256": "613d090769c59fb2b69a4d2a3dcf472fd63fba9fd67ce88080152165b00dc7a7",
+        "installName": "@loader_path/.jbroot/Library/MobileSubstrate/DynamicLibraries/TieTieQQ.dylib",
+        "architecture": "arm64",
+        "platform": "iOS 16.0+",
+        "signaturePages": 115,
+        "pageBytes": 4096,
+        "embeddedImages": 4,
+        "panel_sha256": "a7dee87de6cc7c755c6c623854992c63b15bd2390ba855425e015e08e4bdb617"
+      }
+    }
+  }
+}
